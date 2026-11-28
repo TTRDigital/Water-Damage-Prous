@@ -1,12 +1,12 @@
 import "server-only";
 import { cache } from "react";
 import { sanityFetch } from "@/lib/sanity/fetch";
-import { merge } from "@/lib/merge";
+import { clean, merge } from "@/lib/merge";
 import { withFinalHrefs } from "@/lib/links";
 import { fallbackSettings } from "@/lib/data/site";
 import { fallbackPages } from "@/lib/data/pages";
 import { fallbackCategories, fallbackPosts, fallbackTextPages } from "@/lib/data/posts";
-import type { Category, Img, Page, Post, Section, SiteSettings, TextPage } from "@/lib/types";
+import type { Category, ContentPage, Img, Page, Post, Section, SiteSettings, TextPage } from "@/lib/types";
 
 /* ==========================================================================
    Content layer
@@ -155,4 +155,43 @@ const blankText: TextPage = { slug: "", title: "", body: [], seo: { title: "", d
 export const getTextPages = cache(async (): Promise<TextPage[]> => {
   const cms = await sanityFetch<Partial<TextPage>[]>(`*[_type == "textPage" && defined(slug)]{ "slug": slug.current, title, ${BODY}, wpId, ${SEO} }`, {}, ["textPage"]);
   return withFinalHrefs(mergeBySlug(fallbackTextPages, cms, blankText));
+});
+
+/* ---------- New pages (Sanity type "contentPage") ---------- */
+
+/**
+ * Pages added in Sanity after the move, shown at /<slug>/ in the main design (components/pages/ContentPageView.tsx).
+ * There is no built-in copy: with nothing in Sanity this is an empty list and the site is as it was.
+ * A document without a title or an address is left out.
+ */
+/** A Sanity photo as the components take it; nothing when no file is set. */
+const img = (v: unknown): Img | undefined => {
+  const o = (v ?? {}) as Loose;
+  return typeof o.src === "string" && o.src ? { src: o.src, alt: typeof o.alt === "string" ? o.alt : "", width: Number(o.width) || 0, height: Number(o.height) || 0 } : undefined;
+};
+
+export const getContentPages = cache(async (): Promise<ContentPage[]> => {
+  const cms = await sanityFetch<(Partial<ContentPage> | null)[]>(
+    `*[_type == "contentPage" && defined(slug.current) && defined(title)]{ "slug": slug.current, title, intro, "image": image${IMG}, ${BODY}, structuredData, ${SEO} }`,
+    {},
+    ["contentPage"],
+  );
+  const pages = arr<Loose>(cms)
+    .filter((c) => c && typeof c.slug === "string" && c.slug && typeof c.title === "string" && c.title.trim())
+    .map((c): ContentPage => {
+      const seo = clean((c.seo ?? {}) as Loose) as Partial<ContentPage["seo"]>;
+      const image = img(c.image);
+      const share = img(seo.image);
+      return {
+        slug: c.slug as string,
+        title: c.title as string,
+        ...(typeof c.intro === "string" && c.intro.trim() ? { intro: c.intro } : {}),
+        ...(image ? { image } : {}),
+        body: arr<ContentPage["body"][number]>(c.body).filter((b) => b && b._type === "block"),
+        ...(typeof c.structuredData === "string" && c.structuredData.trim() ? { structuredData: c.structuredData } : {}),
+        // The page title is the fallback for the browser title.
+        seo: { title: seo.title || (c.title as string), description: seo.description || "", ...(seo.noIndex ? { noIndex: true } : {}), ...(share ? { image: share } : {}) },
+      };
+    });
+  return withFinalHrefs(pages);
 });

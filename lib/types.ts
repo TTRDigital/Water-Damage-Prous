@@ -220,6 +220,23 @@ export type Category = { slug: string; title: string; wpId?: number; seo: Seo };
 /** Plain page with Portable Text (the Alexandria page). */
 export type TextPage = { slug: string; title: string; body: PtBlock[]; wpId?: number; seo: Seo };
 
+/**
+ * A new page made in Sanity (type "contentPage"), in the main design: the page hero with the title,
+ * then the text. None are built in: the old site's pages are Page, Post and TextPage above.
+ */
+export type ContentPage = {
+  slug: string;
+  title: string;
+  /** Line under the title in the hero. */
+  intro?: string;
+  /** Hero photo, also the share image. Without one the hero is the plain dark band the Contact page has. */
+  image?: Img;
+  body: PtBlock[];
+  /** Extra JSON-LD for this page, as written in Sanity (one object or a list). */
+  structuredData?: string;
+  seo: Seo;
+};
+
 /* ---------- Site settings ---------- */
 
 export type FooterColumn = { heading: string; ariaLabel: string; links: Link[] };

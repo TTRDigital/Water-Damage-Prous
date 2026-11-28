@@ -97,3 +97,17 @@ export function postFaqs(body: PtBlock[]) {
   }
   return out.filter((f) => f.answer);
 }
+
+/**
+ * Extra JSON-LD typed into Sanity for a new page (ContentPage.structuredData): one object or a list
+ * of objects. Anything that is not valid JSON is left out, so a typo never breaks the page.
+ */
+export function customSchemas(json?: string): Record<string, unknown>[] {
+  if (!json?.trim()) return [];
+  try {
+    const parsed: unknown = JSON.parse(json);
+    return (Array.isArray(parsed) ? parsed : [parsed]).filter((x): x is Record<string, unknown> => !!x && typeof x === "object" && !Array.isArray(x));
+  } catch {
+    return [];
+  }
+}
