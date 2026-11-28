@@ -20,6 +20,7 @@ Next.js 16 (App Router, static export) + Sanity Studio embedded at `/cms`, Tailw
 | `/water-damage-restoration-alexandria-va/` | the Alexandria page (`/alexandria/` 301s here, as on the old site) |
 | `/<post>/` (5) | blog posts, at the root as before |
 | `/category/water-damage-guides/`, `/category/uncategorized/` | category archives |
+| `/<address>/` | a new page made in Sanity ("New pages", type `contentPage`): none yet |
 | `/sitemap.xml`, `/robots.txt` | generated |
 | `/cms` | Sanity Studio |
 
@@ -92,6 +93,7 @@ Every form (all of them, so one workflow handles them) sends the same flat JSON,
 
 - **Site settings:** business details, header menu, logos, trust strip badges, footer (columns, badges, links).
 - **Pages:** Home / About / Contact, Services, Service areas: each a list of sections that can be edited, reordered, added or removed (heroes, proof bar, form, service cards, recent jobs, insurance band, reviews, city map, map, city links, FAQ, text + photo, numbers band, equipment band, contact cards, icon lists, steps, covered/not covered). In headings `*asterisks*` make the red accent words and `[text](/page/)` makes a link.
+- **New pages** (Sanity type `contentPage`): a page that did not exist on the old site. Title, address, an optional line under the title, an optional photo, the text, optional structured data (JSON-LD) and SEO. It shows at `/<address>/` in the main design (the page hero, then the text; `components/pages/ContentPageView.tsx`, styles under `.wdp-text` in `app/styles/fixes.css`). An address the site already uses keeps its existing page. TTR OS stages new pages as drafts of this type and previews them through `/api/preview`.
 - **Text pages** (the Alexandria page), **Blog posts** (text, photo, excerpt, the "Leave a Reply" switch, the post's own style block), **Blog categories**.
 - Photos: the built-in photos are the old site's files, printed with the old `<picture>` markup. Replacing a photo in Sanity serves the new one from Sanity's image CDN instead; changing only the alt text keeps the old file and markup.
 - Not in Sanity: the old template's header and footer (posts, categories, Alexandria, 404), kept as the old site printed them in `lib/data/legacy.ts`.
