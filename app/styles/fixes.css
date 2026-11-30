@@ -79,6 +79,17 @@
 .wdp-text {
   background: #fff;
 }
+/* The page's text is cut at its h2 headings into bands that alternate white and the design's grey, as the service pages' sections do. */
+.wdp-section.wdp-text {
+  padding-block: clamp(48px, 6vw, 80px);
+}
+.wdp-text--paper {
+  background: var(--wdp-paper);
+}
+/* The first part sits beside a photo in the service pages' split block: its heading is the split block's. */
+.kit .wdp-ctext .wdp-text__body h2 {
+  margin: 0 0 14px;
+}
 .wdp-text__body {
   max-width: 860px;
   font-family: var(--wdp-font-body);

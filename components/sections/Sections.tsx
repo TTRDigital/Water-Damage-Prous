@@ -704,10 +704,12 @@ function AreaMapBlock({ s }: { s: AreaMapSection }) {
 
 /* ---------- Renderer ---------- */
 
-export function Sections({ sections, settings, trackPage }: { sections: Section[]; settings: SiteSettings; trackPage: string }) {
+/** `startIndex`: where this list's numbering starts, so several lists on one page keep their heading ids apart. */
+export function Sections({ sections, settings, trackPage, startIndex = 0 }: { sections: Section[]; settings: SiteSettings; trackPage: string; startIndex?: number }) {
   return (
     <>
-      {sections.map((s, index) => {
+      {sections.map((s, i) => {
+        const index = startIndex + i;
         const ctx: Ctx = { index, settings, trackPage };
         const key = s._key ?? `${s._type}-${index}`;
         switch (s._type) {
