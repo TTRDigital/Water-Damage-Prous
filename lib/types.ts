@@ -221,8 +221,8 @@ export type Category = { slug: string; title: string; wpId?: number; seo: Seo };
 export type TextPage = { slug: string; title: string; body: PtBlock[]; wpId?: number; seo: Seo };
 
 /**
- * A new page made in Sanity (type "contentPage"), content first, from the site's own sections and
- * styles (components/pages/ContentPageView.tsx). None are built in: the old site's pages are Page,
+ * A new page made in Sanity (type "contentPage"), built like the Water Damage Restoration page from
+ * the site's own sections (components/pages/ContentPageView.tsx). None are built in: the old site's pages are Page,
  * Post and TextPage above.
  */
 export type ContentPage = {

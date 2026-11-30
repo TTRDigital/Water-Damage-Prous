@@ -20,7 +20,7 @@ Next.js 16 (App Router, static export) + Sanity Studio embedded at `/cms`, Tailw
 | `/water-damage-restoration-alexandria-va/` | the Alexandria page (`/alexandria/` 301s here, as on the old site) |
 | `/<post>/` (5) | blog posts, at the root as before |
 | `/category/water-damage-guides/`, `/category/uncategorized/` | category archives |
-| `/<address>/` | a new page made in Sanity ("New pages", type `contentPage`), content first: the site's photo hero, the trust strip, one centered reading column (opening card, thin dividers, FAQ accordion), the insurance band, the services grid |
+| `/<address>/` | a new page made in Sanity ("New pages", type `contentPage`), built like the Water Damage Restoration page from its own sections: photo hero, trust strip, the text as section bands with centered headings, the insurance band, the services grid, the FAQ band, the form |
 | `/sitemap.xml`, `/robots.txt` | generated |
 | `/cms` | Sanity Studio |
 
