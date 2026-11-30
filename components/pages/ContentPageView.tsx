@@ -1,7 +1,7 @@
 import { Fragment, type ReactNode } from "react";
-import type { ContentPage, PageHeroSection, PtBlock, Section, SiteSettings } from "@/lib/types";
+import type { Category, ContentPage, PageHeroSection, Post, PtBlock, Section, SiteSettings } from "@/lib/types";
 import { getPages, getSiteSettings } from "@/lib/content";
-import { breadcrumbSchema, customSchemas, faqSchema, postFaqs } from "@/lib/schema";
+import { articleSchema, breadcrumbSchema, customSchemas, faqSchema, postFaqs } from "@/lib/schema";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { Sections } from "@/components/sections/Sections";
 import { PortableBody } from "@/components/ui/PortableBody";
@@ -24,7 +24,14 @@ import { JsonLd } from "@/components/ui/JsonLd";
  * No photos in the body. The hero, insurance band and form are that page's, the services grid the
  * home page's, read through getPages() so an edit in Sanity shows here too. Anything missing there is
  * left out, never made up. A photo set on the page in Sanity is the hero.
+ *
+ * Posts TTR OS makes use it too (postAsPage below); the old site's own posts keep the old template.
  */
+
+/** A TTR OS post as a new page: same title, text, photo and SEO; it keeps its BlogPosting data and category crumb. */
+export function postAsPage(post: Post): ContentPage {
+  return { slug: post.slug, title: post.title, body: post.body, ...(post.image ? { image: post.image } : {}), seo: post.seo };
+}
 
 const SOURCE = "water-damage-restoration";
 
@@ -128,7 +135,7 @@ function FaqBand({ part, id }: { part: NonNullable<ReturnType<typeof faqPart>>; 
   );
 }
 
-export async function ContentPageView({ page }: { page: ContentPage }) {
+export async function ContentPageView({ page, post, category }: { page: ContentPage; post?: Post; category?: Category }) {
   const [settings, pages] = await Promise.all([getSiteSettings(), getPages()]);
   const srcHero = find(SOURCE, pages, "pageHero");
   const insurance = find(SOURCE, pages, "insurance");
@@ -140,7 +147,7 @@ export async function ContentPageView({ page }: { page: ContentPage }) {
     _type: "pageHero",
     variant: heroImage ? "default" : "contact",
     image: heroImage,
-    breadcrumb: [{ label: "Home", href: "/" }, { label: page.title }],
+    breadcrumb: [{ label: "Home", href: "/" }, ...(category ? [{ label: category.title, href: `/category/${category.slug}/` }] : []), { label: page.title }],
     heading: page.title,
     sub: page.intro ?? "",
     // The service page's buttons; "Get Help Now" only while the form it jumps to is on the page.
@@ -165,7 +172,14 @@ export async function ContentPageView({ page }: { page: ContentPage }) {
   const one = (s: Section, n: number) => <Sections sections={[s]} settings={settings} trackPage={page.slug} startIndex={n} />;
   return (
     <SiteShell>
-      <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: page.title, path: `/${page.slug}/` }])} />
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          ...(category ? [{ name: category.title, path: `/category/${category.slug}/` }] : []),
+          { name: page.title, path: `/${page.slug}/` },
+        ])}
+      />
+      {post ? <JsonLd data={articleSchema(post)} /> : null}
       {faqs.length ? <JsonLd data={faqSchema(faqs)} /> : null}
       {customSchemas(page.structuredData).map((data, i) => (
         <JsonLd key={i} data={data} />

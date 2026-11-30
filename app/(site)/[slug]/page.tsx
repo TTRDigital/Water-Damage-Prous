@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getCategories, getContentPages, getPages, getPosts, getTextPages } from "@/lib/content";
+import { getCategories, getContentPages, getPages, getPosts, getTextPages, isOldSitePost } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 import { articleSchema, breadcrumbSchema, faqSchema, postFaqs } from "@/lib/schema";
 import { SectionPage, pageImage } from "@/components/pages/SectionPage";
-import { ContentPageView } from "@/components/pages/ContentPageView";
+import { ContentPageView, postAsPage } from "@/components/pages/ContentPageView";
 import { LegacyShell } from "@/components/legacy/LegacyShell";
 import { CommentForm } from "@/components/legacy/CommentForm";
 import { PortableBody } from "@/components/ui/PortableBody";
@@ -12,8 +12,9 @@ import { JsonLd } from "@/components/ui/JsonLd";
 
 /*
  * Every page at the root, as on the old site: section pages (about, contact, services, service
- * areas), blog posts (/<post>/) and the Alexandria text page. Posts and the text page use the old
- * site's other template (components/legacy), as they did there. A new page made in Sanity (type
+ * areas), blog posts (/<post>/) and the Alexandria text page. The old site's own posts and the text
+ * page use the old site's other template (components/legacy), as they did there; posts made later in
+ * Sanity (TTR OS's) use the new-page design (ContentPageView). A new page made in Sanity (type
  * "contentPage") comes last, so it can never take the address of a page the site already has.
  */
 
@@ -71,6 +72,8 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
     const { post } = r;
     const categories = await getCategories();
     const cat = categories.find((c) => c.slug === post.category);
+    // A post TTR OS made uses the new-page design; the old site's own posts keep the old post template.
+    if (!isOldSitePost(post.slug)) return <ContentPageView page={postAsPage(post)} post={post} category={cat} />;
     const faqs = postFaqs(post.body);
     const id = post.wpId ? `post-${post.wpId} ` : "";
     return (
