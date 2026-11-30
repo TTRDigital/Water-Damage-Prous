@@ -244,6 +244,8 @@ export type SiteSettings = {
   trustBadges: string[];
   /** GoHighLevel reviews widget (the iframe src of its embed code); empty: each page's own Reviews section text. */
   reviewsWidget?: string;
+  /** Where "See more reviews" goes (the Google profile's reviews). */
+  reviewsLink?: string;
   footer: {
     ctaHeading: string;
     ctaText: string;

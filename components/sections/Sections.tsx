@@ -638,6 +638,15 @@ async function Reviews({ s, ctx }: { s: ReviewsSection; ctx: Ctx }) {
                   </div>
                 </article>
               ))}
+              {ctx.settings.reviewsLink ? (
+                <a className="wdp-rev wdp-rev--more" href={ctx.settings.reviewsLink} target="_blank" rel="noopener">
+                  <GoogleG />
+                  <span className="wdp-rev--more__label">See more reviews</span>
+                  <span className="wdp-rev--more__go" aria-hidden="true">
+                    →
+                  </span>
+                </a>
+              ) : null}
             </div>
             <div className="wdp-revbar" aria-hidden="true" />
           </>

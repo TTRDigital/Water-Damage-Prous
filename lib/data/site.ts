@@ -30,6 +30,8 @@ export const fallbackSettings: SiteSettings = {
   trustBadges: ["IICRC", "5.0 Google", "BBB A+", "Yelp", "Angi", "We Bill Insurance", "Licensed & Insured"],
   // The business's Google reviews, through GoHighLevel Reputation (client's embed code, Nov 2026).
   reviewsWidget: "https://reputationhub.site/reputation/widgets/review_widget/f6rMvtXNf1PrO8AG2SWY",
+  // "See more reviews": Google Maps search for the business (replace with the profile's own link in Site settings).
+  reviewsLink: "https://www.google.com/maps/search/?api=1&query=Water%20Damage%20Pro%2C%208858%20Glenridge%20Ct%2C%20Vienna%2C%20VA%2022182",
   footer: {
     ctaHeading: "Need help right now?",
     ctaText: "Certified technicians dispatched fast — 24/7 across the DMV.",
