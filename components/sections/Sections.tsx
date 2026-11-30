@@ -534,43 +534,57 @@ function Insurance({ s, ctx }: { s: InsuranceSection; ctx: Ctx }) {
   );
 }
 
-function Reviews({ s }: { s: ReviewsSection }) {
+/**
+ * Reviews: the business's real Google reviews through the GoHighLevel widget (Site settings → reviewsWidget),
+ * in a white panel on the navy band; its height follows the widget (SiteScripts). Without the setting, the
+ * reviews typed into this section are shown as cards.
+ */
+function Reviews({ s, ctx }: { s: ReviewsSection; ctx: Ctx }) {
+  const widget = ctx.settings.reviewsWidget;
   return (
     <section className="wdp-reviews wdp-section" id={s.anchor ?? "reviews"} aria-labelledby="wdp-reviews-heading">
       <div className="wdp-container">
         <h2 className="wdp-sr-only" id="wdp-reviews-heading">
           {s.heading}
         </h2>
-        <div className="wdp-reviews__head">
-          <span className="wdp-reviews__big">{s.rating}</span>
-          <span>
-            <span className="wdp-reviews__stars" aria-hidden="true">
-              ★★★★★
-            </span>
-            <span className="wdp-reviews__sub" style={{ display: "block" }}>
-              {s.sub}
-            </span>
-          </span>
-        </div>
-        <div className="wdp-rev-grid">
-          {s.items.map((r, i) => (
-            <article key={i} className="wdp-rev">
-              <div className="wdp-rev__stars" aria-label="5 out of 5 stars">
-                ★★★★★
-              </div>
-              <p>{r.text}</p>
-              <div className="wdp-rev__who">
-                <span className="wdp-rev__av" aria-hidden="true">
-                  {r.initial}
+        {widget ? (
+          <div className="wdp-reviews__panel">
+            <iframe className="wdp-reviews__frame" src={widget} title={`${ctx.settings.name} reviews on Google`} loading="lazy" height={1400} scrolling="no" />
+          </div>
+        ) : (
+          <>
+            <div className="wdp-reviews__head">
+              <span className="wdp-reviews__big">{s.rating}</span>
+              <span>
+                <span className="wdp-reviews__stars" aria-hidden="true">
+                  ★★★★★
                 </span>
-                <span>
-                  <b>{r.name}</b>
-                  <span>{r.meta}</span>
+                <span className="wdp-reviews__sub" style={{ display: "block" }}>
+                  {s.sub}
                 </span>
-              </div>
-            </article>
-          ))}
-        </div>
+              </span>
+            </div>
+            <div className="wdp-rev-grid">
+              {s.items.map((r, i) => (
+                <article key={i} className="wdp-rev">
+                  <div className="wdp-rev__stars" aria-label="5 out of 5 stars">
+                    ★★★★★
+                  </div>
+                  <p>{r.text}</p>
+                  <div className="wdp-rev__who">
+                    <span className="wdp-rev__av" aria-hidden="true">
+                      {r.initial}
+                    </span>
+                    <span>
+                      <b>{r.name}</b>
+                      <span>{r.meta}</span>
+                    </span>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </>
+        )}
       </div>
     </section>
   );
@@ -729,7 +743,7 @@ export function Sections({ sections, settings, trackPage }: { sections: Section[
           case "insurance":
             return <Insurance key={key} s={s} ctx={ctx} />;
           case "reviews":
-            return <Reviews key={key} s={s} />;
+            return <Reviews key={key} s={s} ctx={ctx} />;
           case "areaMap":
             // "Click your city" was removed at the client's request (Nov 2026): the city lists in the
             // footer carry the #locations anchor instead. The CMS type stays so existing content validates.

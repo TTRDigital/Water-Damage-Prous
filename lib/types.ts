@@ -242,6 +242,8 @@ export type SiteSettings = {
   menu: Link[];
   trustLabel: string;
   trustBadges: string[];
+  /** GoHighLevel reviews widget (the iframe src of its embed code); empty: each page's own Reviews section text. */
+  reviewsWidget?: string;
   footer: {
     ctaHeading: string;
     ctaText: string;

@@ -2636,6 +2636,26 @@ textarea.wdp-field {
   animation: wdp-drift 17s ease-in-out infinite alternate;
   pointer-events: none;
 }
+/* The Google reviews widget (GoHighLevel) in a white panel: its own text is dark, so it needs a light ground. */
+.wdp-reviews__panel {
+  padding: clamp(10px, 2.6vw, 36px);
+  border-radius: var(--wdp-radius-panel);
+  background: var(--wdp-white);
+  box-shadow: 0 50px 90px -60px rgba(0, 0, 0, 0.7);
+}
+.wdp-reviews__frame {
+  display: block;
+  width: 100%;
+  min-width: 100%;
+  border: 0;
+  transition: height 0.5s var(--wdp-ease);
+}
+@media (max-width: 600px) {
+  .wdp-reviews__panel {
+    margin-inline: calc(-0.5 * var(--wdp-gutter));
+    border-radius: var(--wdp-radius-card);
+  }
+}
 .wdp-reviews__head {
   display: flex;
   align-items: flex-end;

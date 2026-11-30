@@ -28,6 +28,8 @@ export const fallbackSettings: SiteSettings = {
   ],
   trustLabel: "As trusted & reviewed on",
   trustBadges: ["IICRC", "5.0 Google", "BBB A+", "Yelp", "Angi", "We Bill Insurance", "Licensed & Insured"],
+  // The business's Google reviews, through GoHighLevel Reputation (client's embed code, Nov 2026).
+  reviewsWidget: "https://reputationhub.site/reputation/widgets/review_widget/f6rMvtXNf1PrO8AG2SWY",
   footer: {
     ctaHeading: "Need help right now?",
     ctaText: "Certified technicians dispatched fast — 24/7 across the DMV.",

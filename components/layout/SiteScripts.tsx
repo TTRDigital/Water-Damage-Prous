@@ -94,6 +94,19 @@ export function SiteScripts() {
     });
     cleanups.push(() => faqHandlers.forEach((h) => h()));
 
+    /* Reviews widget (GoHighLevel, components/sections/Sections.tsx): it reports its height; the iframe follows it. */
+    const reviewFrames = Array.from(document.querySelectorAll<HTMLIFrameElement>("iframe.wdp-reviews__frame"));
+    if (reviewFrames.length) {
+      const onMessage = (e: MessageEvent) => {
+        if (e.origin !== "https://reputationhub.site" || !Array.isArray(e.data) || e.data[0] !== "lc.setHeight") return;
+        const height = Number((e.data[1] as { height?: unknown } | undefined)?.height);
+        const frame = reviewFrames.find((f) => f.contentWindow === e.source);
+        if (frame && height > 0) frame.height = String(Math.ceil(height));
+      };
+      window.addEventListener("message", onMessage);
+      cleanups.push(() => window.removeEventListener("message", onMessage));
+    }
+
     /* Swipe strips on phones (benefits, reviews) hold nothing focusable: make them reachable by keyboard. */
     document.querySelectorAll<HTMLElement>(".wdp-benefits__grid, .wdp-rev-grid").forEach((el) => {
       if (el.scrollWidth > el.clientWidth + 4) el.tabIndex = 0;
