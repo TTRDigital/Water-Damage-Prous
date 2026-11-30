@@ -1243,13 +1243,11 @@ a.wdp-btn[href^="tel:"]:hover {
   }
   @supports (animation-timeline: scroll()) {
     .wdp-benefits,
-    .wdp-services,
-    .wdp-reviews {
+    .wdp-services {
       timeline-scope: --wdp-x;
     }
     .wdp-benefits::after,
-    .wdp-services > .wdp-container::after,
-    .wdp-reviews > .wdp-container::after {
+    .wdp-services > .wdp-container::after {
       content: "";
       display: block;
       height: 2px;
@@ -1264,12 +1262,6 @@ a.wdp-btn[href^="tel:"]:hover {
     }
     .wdp-benefits::after {
       margin: -18px var(--wdp-gutter) 34px;
-    }
-    .wdp-reviews > .wdp-container::after {
-      background:
-        linear-gradient(var(--wdp-gold), var(--wdp-gold)) 0 0 / 20% 100%
-          no-repeat,
-        rgba(255, 255, 255, 0.16);
     }
   }
 }
@@ -2635,6 +2627,229 @@ textarea.wdp-field {
   );
   animation: wdp-drift 17s ease-in-out infinite alternate;
   pointer-events: none;
+}
+/* The real Google reviews (lib/reviews.ts): rating and summary on top, the reviews as a swipe rail with arrows. */
+.wdp-reviews__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+  gap: clamp(32px, 6vw, 96px);
+  align-items: end;
+  margin-bottom: clamp(28px, 4vw, 44px);
+}
+.wdp-reviews .wdp-kicker {
+  color: var(--wdp-gold);
+}
+.wdp-reviews__title {
+  max-width: 640px;
+  margin-top: 20px;
+  font-family: var(--wdp-font-display);
+  font-size: clamp(40px, 4.6vw, 68px);
+  line-height: 1;
+  color: #fff;
+  text-wrap: balance;
+}
+.wdp-reviews__score {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+.wdp-reviews__score .wdp-reviews__big {
+  font-size: clamp(68px, 7vw, 108px);
+}
+.wdp-reviews__score .wdp-reviews__sub {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.wdp-reviews__aside {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+.wdp-reviews__summary {
+  padding: 24px 26px;
+  border-radius: var(--wdp-radius-card);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+.wdp-reviews__summary-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--wdp-gold);
+}
+.wdp-reviews__summary-label svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+.wdp-reviews__summary p:last-child {
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.86);
+}
+.wdp-revnav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.wdp-revnav__btn,
+.wdp-revnav__btn:hover,
+.wdp-revnav__btn:focus {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  background: transparent;
+  color: #fff;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+.wdp-revnav__btn {
+  transition:
+    background 0.25s var(--wdp-ease),
+    color 0.25s var(--wdp-ease),
+    border-color 0.25s var(--wdp-ease),
+    opacity 0.25s;
+}
+.wdp-revnav__btn:hover:not(:disabled) {
+  background: var(--wdp-gold);
+  border-color: var(--wdp-gold);
+  color: var(--wdp-navy);
+}
+.wdp-revnav__btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.wdp-revrail {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-bottom: 6px;
+  scroll-timeline: --wdp-rail inline;
+}
+.wdp-revrail::-webkit-scrollbar {
+  display: none;
+}
+.wdp-revrail .wdp-rev::before {
+  display: none;
+}
+.wdp-revrail > .wdp-rev {
+  flex: 0 0 min(400px, 86%);
+  scroll-snap-align: start;
+}
+.wdp-rev__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.wdp-rev__top time {
+  font-size: 12.5px;
+  color: var(--wdp-on-dark-muted);
+}
+.wdp-revrail .wdp-rev p.wdp-rev__text {
+  margin: 18px 0 8px;
+  font-size: clamp(19px, 1.5vw, 21px);
+  line-height: 1.4;
+}
+.js-clamp .wdp-rev__text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+  overflow: hidden;
+}
+.js-clamp .wdp-rev.is-open .wdp-rev__text {
+  display: block;
+  -webkit-line-clamp: unset;
+}
+.wdp-rev__more,
+.wdp-rev__more:hover,
+.wdp-rev__more:focus {
+  align-self: flex-start;
+  padding: 4px 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--wdp-gold);
+  font-family: var(--wdp-font-body);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.wdp-rev__more[hidden] {
+  display: none;
+}
+.wdp-revrail .wdp-rev__who {
+  padding-top: 20px;
+}
+.wdp-revrail .wdp-rev__who b {
+  color: #fff;
+}
+.wdp-rev__g {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+.wdp-revrail .wdp-rev__g {
+  margin-left: auto;
+}
+.wdp-reviews__sub .wdp-rev__g {
+  width: 14px;
+  height: 14px;
+}
+.wdp-revbar {
+  height: 2px;
+  margin-top: 26px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.16);
+}
+@supports (animation-timeline: scroll()) {
+  .wdp-reviews {
+    timeline-scope: --wdp-rail;
+  }
+  .wdp-revbar {
+    background:
+      linear-gradient(var(--wdp-gold), var(--wdp-gold)) 0 0 / 20% 100% no-repeat,
+      rgba(255, 255, 255, 0.16);
+    animation: wdp-swipebar linear both;
+    animation-timeline: --wdp-rail;
+  }
+}
+@media (max-width: 900px) {
+  .wdp-reviews__top {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+}
+@media (max-width: 760px) {
+  .wdp-revnav {
+    display: none;
+  }
+  .wdp-revrail {
+    margin-inline: calc(-1 * var(--wdp-gutter));
+    padding-inline: var(--wdp-gutter);
+    scroll-padding-inline: var(--wdp-gutter);
+  }
 }
 /* The Google reviews widget (GoHighLevel) in a white panel: its own text is dark, so it needs a light ground. */
 .wdp-reviews__panel {

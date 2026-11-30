@@ -107,8 +107,50 @@ export function SiteScripts() {
       cleanups.push(() => window.removeEventListener("message", onMessage));
     }
 
+    /* Real reviews rail (components/sections/Sections.tsx): arrows, and "More" on reviews too long for the card. */
+    document.querySelectorAll<HTMLElement>(".wdp-revnav").forEach((nav) => {
+      const rail = document.getElementById(nav.dataset.for ?? "");
+      if (!rail) return;
+      const [prev, next] = Array.from(nav.querySelectorAll<HTMLButtonElement>("button"));
+      const sync = () => {
+        prev.disabled = rail.scrollLeft < 4;
+        next.disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 4;
+      };
+      const go = (dir: number) => rail.scrollBy({ left: dir * rail.clientWidth * 0.9, behavior: reduce ? "auto" : "smooth" });
+      const onPrev = () => go(-1);
+      const onNext = () => go(1);
+      prev.addEventListener("click", onPrev);
+      next.addEventListener("click", onNext);
+      rail.addEventListener("scroll", sync, { passive: true });
+      sync();
+      cleanups.push(() => {
+        prev.removeEventListener("click", onPrev);
+        next.removeEventListener("click", onNext);
+        rail.removeEventListener("scroll", sync);
+      });
+    });
+    document.querySelectorAll<HTMLElement>(".wdp-revrail").forEach((rail) => {
+      rail.classList.add("js-clamp");
+      const cards = Array.from(rail.querySelectorAll<HTMLElement>(".wdp-rev"));
+      // Measure all, then show the buttons (no layout per card).
+      const long = cards.map((c) => {
+        const p = c.querySelector<HTMLElement>(".wdp-rev__text");
+        return !!p && p.scrollHeight > p.clientHeight + 2;
+      });
+      cards.forEach((card, i) => {
+        const btn = card.querySelector<HTMLButtonElement>(".wdp-rev__more");
+        if (!btn || !long[i]) return;
+        btn.hidden = false;
+        btn.addEventListener("click", () => {
+          const open = card.classList.toggle("is-open");
+          btn.setAttribute("aria-expanded", open ? "true" : "false");
+          btn.textContent = (open ? btn.dataset.less : btn.dataset.more) ?? btn.textContent;
+        });
+      });
+    });
+
     /* Swipe strips on phones (benefits, reviews) hold nothing focusable: make them reachable by keyboard. */
-    document.querySelectorAll<HTMLElement>(".wdp-benefits__grid, .wdp-rev-grid").forEach((el) => {
+    document.querySelectorAll<HTMLElement>(".wdp-benefits__grid, .wdp-rev-grid, .wdp-revrail").forEach((el) => {
       if (el.scrollWidth > el.clientWidth + 4) el.tabIndex = 0;
     });
 

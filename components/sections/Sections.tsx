@@ -30,13 +30,13 @@ import { LeadForm } from "@/components/forms/LeadForm";
 import { HeroSlides } from "@/components/sections/HeroSlides";
 import { mapEmbedUrl } from "@/lib/maps";
 import { statement } from "@/lib/text";
+import { getWidgetReviews } from "@/lib/reviews";
 
 /*
  * The page sections, each a CMS section type (lib/types.ts), drawn by the design system
  * (app/styles/design.css). Behavior (slideshow, FAQ, reveal, header) is in
  * components/layout/SiteScripts.tsx.
  */
-
 
 type Ctx = { index: number; settings: SiteSettings; trackPage: string };
 
@@ -534,55 +534,156 @@ function Insurance({ s, ctx }: { s: InsuranceSection; ctx: Ctx }) {
   );
 }
 
+const reviewDate = (iso: string) => {
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime()) ? "" : d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+};
+const initials = (name: string) =>
+  name
+    .split(/\s+/)
+    .map((w) => w[0])
+    .join("")
+    .slice(0, 2)
+    .toUpperCase();
+const GoogleG = () => (
+  <svg className="wdp-rev__g" viewBox="0 0 24 24" aria-hidden="true">
+    <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.2-2.1 3.5-5.1 3.5-8.8z" />
+    <path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z" />
+    <path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.3a12 12 0 0 0 0 10.8l4-3.1z" />
+    <path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z" />
+  </svg>
+);
+
 /**
- * Reviews: the business's real Google reviews through the GoHighLevel widget (Site settings → reviewsWidget),
- * in a white panel on the navy band; its height follows the widget (SiteScripts). Without the setting, the
- * reviews typed into this section are shown as cards.
+ * Reviews: the business's real Google reviews (GoHighLevel Reputation, Site settings → reviewsWidget), read on
+ * the server (lib/reviews.ts) and shown in the site's design: the rating, the summary, the five-star reviews as a
+ * swipe rail with arrows. If that read fails, the widget itself is shown in a white panel; without the setting,
+ * the reviews typed into this section.
  */
-function Reviews({ s, ctx }: { s: ReviewsSection; ctx: Ctx }) {
+async function Reviews({ s, ctx }: { s: ReviewsSection; ctx: Ctx }) {
   const widget = ctx.settings.reviewsWidget;
+  const data = await getWidgetReviews(widget);
+  const railId = `s${ctx.index}-rail`;
   return (
     <section className="wdp-reviews wdp-section" id={s.anchor ?? "reviews"} aria-labelledby="wdp-reviews-heading">
       <div className="wdp-container">
-        <h2 className="wdp-sr-only" id="wdp-reviews-heading">
-          {s.heading}
-        </h2>
-        {widget ? (
-          <div className="wdp-reviews__panel">
-            <iframe className="wdp-reviews__frame" src={widget} title={`${ctx.settings.name} reviews on Google`} loading="lazy" height={1400} scrolling="no" />
-          </div>
-        ) : (
+        {data ? (
           <>
-            <div className="wdp-reviews__head">
-              <span className="wdp-reviews__big">{s.rating}</span>
-              <span>
-                <span className="wdp-reviews__stars" aria-hidden="true">
-                  ★★★★★
-                </span>
-                <span className="wdp-reviews__sub" style={{ display: "block" }}>
-                  {s.sub}
-                </span>
-              </span>
-            </div>
-            <div className="wdp-rev-grid">
-              {s.items.map((r, i) => (
-                <article key={i} className="wdp-rev">
-                  <div className="wdp-rev__stars" aria-label="5 out of 5 stars">
-                    ★★★★★
+            <div className="wdp-reviews__top">
+              <div className="wdp-reviews__intro">
+                <h2 className="wdp-kicker" id="wdp-reviews-heading">
+                  {s.heading}
+                </h2>
+                {data.title ? <p className="wdp-reviews__title">{data.title}</p> : null}
+                <div className="wdp-reviews__score">
+                  <span className="wdp-reviews__big">{data.rating.toFixed(1)}</span>
+                  <span>
+                    <span className="wdp-reviews__stars" role="img" aria-label={`${data.rating.toFixed(1)} out of 5 stars`}>
+                      ★★★★★
+                    </span>
+                    <span className="wdp-reviews__sub">
+                      <GoogleG /> {data.basedOn} {data.total} {data.reviewsWord}
+                    </span>
+                  </span>
+                </div>
+              </div>
+              <div className="wdp-reviews__aside">
+                {data.summary ? (
+                  <div className="wdp-reviews__summary">
+                    {data.summaryLabel ? (
+                      <p className="wdp-reviews__summary-label">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M12 3l1.8 4.9L19 9.7l-5.2 1.8L12 16.4l-1.8-4.9L5 9.7l5.2-1.8zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z" />
+                        </svg>
+                        {data.summaryLabel}
+                      </p>
+                    ) : null}
+                    <p>{data.summary}</p>
                   </div>
-                  <p>{r.text}</p>
+                ) : null}
+                {data.writeLabel && data.writeLink ? (
+                  <a className="wdp-btn wdp-btn--primary wdp-reviews__write" href={data.writeLink} target="_blank" rel="noopener">
+                    {data.writeLabel}
+                  </a>
+                ) : null}
+              </div>
+            </div>
+            <div className="wdp-revnav" data-for={railId}>
+              <button type="button" className="wdp-revnav__btn" data-dir="-1" aria-controls={railId} aria-label="Previous reviews" disabled>
+                ←
+              </button>
+              <button type="button" className="wdp-revnav__btn" data-dir="1" aria-controls={railId} aria-label="Next reviews">
+                →
+              </button>
+            </div>
+            <div className="wdp-revrail" id={railId} role="region" aria-label={`${s.heading}: ${data.items.length}`}>
+              {data.items.map((r) => (
+                <article key={r.id} className="wdp-rev">
+                  <div className="wdp-rev__top">
+                    <span className="wdp-rev__stars" role="img" aria-label="5 out of 5 stars">
+                      ★★★★★
+                    </span>
+                    {reviewDate(r.date) ? <time dateTime={r.date}>{reviewDate(r.date)}</time> : null}
+                  </div>
+                  <p className="wdp-rev__text">{r.text}</p>
+                  <button type="button" className="wdp-rev__more" aria-expanded="false" data-more={data.moreLabel} data-less={data.lessLabel} hidden>
+                    {data.moreLabel}
+                  </button>
                   <div className="wdp-rev__who">
                     <span className="wdp-rev__av" aria-hidden="true">
-                      {r.initial}
+                      {initials(r.name)}
                     </span>
-                    <span>
-                      <b>{r.name}</b>
-                      <span>{r.meta}</span>
-                    </span>
+                    <b>{r.name}</b>
+                    <GoogleG />
                   </div>
                 </article>
               ))}
             </div>
+            <div className="wdp-revbar" aria-hidden="true" />
+          </>
+        ) : (
+          <>
+            <h2 className="wdp-sr-only" id="wdp-reviews-heading">
+              {s.heading}
+            </h2>
+            {widget ? (
+              <div className="wdp-reviews__panel">
+                <iframe className="wdp-reviews__frame" src={widget} title={`${ctx.settings.name} reviews on Google`} loading="lazy" height={1400} scrolling="no" />
+              </div>
+            ) : (
+              <>
+                <div className="wdp-reviews__head">
+                  <span className="wdp-reviews__big">{s.rating}</span>
+                  <span>
+                    <span className="wdp-reviews__stars" aria-hidden="true">
+                      ★★★★★
+                    </span>
+                    <span className="wdp-reviews__sub" style={{ display: "block" }}>
+                      {s.sub}
+                    </span>
+                  </span>
+                </div>
+                <div className="wdp-rev-grid">
+                  {s.items.map((r, i) => (
+                    <article key={i} className="wdp-rev">
+                      <div className="wdp-rev__stars" aria-label="5 out of 5 stars">
+                        ★★★★★
+                      </div>
+                      <p>{r.text}</p>
+                      <div className="wdp-rev__who">
+                        <span className="wdp-rev__av" aria-hidden="true">
+                          {r.initial}
+                        </span>
+                        <span>
+                          <b>{r.name}</b>
+                          <span>{r.meta}</span>
+                        </span>
+                      </div>
+                    </article>
+                  ))}
+                </div>
+              </>
+            )}
           </>
         )}
       </div>
@@ -701,7 +802,10 @@ function Faq({ s, ctx }: { s: FaqSection; ctx: Ctx }) {
           {s.items.map((q, i) => (
             <div key={i} className="wdp-qa">
               <button type="button" className="wdp-qa__q" aria-expanded="false" aria-controls={`${id}-a${i}`}>
-                {q.question} <span className="pl" aria-hidden="true">+</span>
+                {q.question}{" "}
+                <span className="pl" aria-hidden="true">
+                  +
+                </span>
               </button>
               <div className="wdp-qa__a" id={`${id}-a${i}`} role="region">
                 <div>{q.answer}</div>
@@ -713,7 +817,6 @@ function Faq({ s, ctx }: { s: FaqSection; ctx: Ctx }) {
     </section>
   );
 }
-
 
 /* ---------- Renderer ---------- */
 
