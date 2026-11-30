@@ -143,6 +143,14 @@ export const getPosts = cache(async (): Promise<Post[]> => {
   return withFinalHrefs(mergeBySlug(fallbackPosts, localizeAll(cms, fallbackPosts), blankPost)).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : rank(a.slug) - rank(b.slug)));
 });
 
+/**
+ * True for the old site's own posts (the built-in ones in lib/data), which keep the old post template.
+ * Any other post was made later in Sanity (TTR OS's pieces) and uses the new-page design.
+ */
+export function isOldSitePost(slug: string): boolean {
+  return fallbackPosts.some((p) => p.slug === slug);
+}
+
 export const getCategories = cache(async (): Promise<Category[]> => {
   const cms = await sanityFetch<Partial<Category>[]>(`*[_type == "category" && defined(slug)]{ "slug": slug.current, title, wpId, ${SEO} }`, {}, ["category"]);
   return mergeBySlug(fallbackCategories, cms, { slug: "", title: "", seo: { title: "", description: "" } });
