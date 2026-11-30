@@ -52,14 +52,6 @@ export const siteSettings = defineType({
       group: "trust",
     }),
     defineField({
-      name: "reviewsLink",
-      title: "“See more reviews” link",
-      description: "Where the “See more reviews” card at the end of the reviews goes: the Google Business Profile’s link (Google Maps → the business → Share → Copy link).",
-      type: "url",
-      validation: (r) => r.uri({ scheme: ["https"] }),
-      group: "trust",
-    }),
-    defineField({
       name: "footer",
       type: "object",
       group: "footer",
