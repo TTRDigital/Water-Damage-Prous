@@ -18,9 +18,9 @@ export const fallbackPages: Page[] = [
             "width": 1440,
             "height": 1080,
             "picture": {
-              "webp": "/images/uploads/2026/12/wdp-flood-house-800.webp 800w, /images/uploads/2026/12/wdp-flood-house-1440.webp 1440w",
+              "webp": "/images/uploads/2026/12/wdp-flood-house-480.webp 480w, /images/uploads/2026/12/wdp-flood-house-640.webp 640w, /images/uploads/2026/12/wdp-flood-house-800.webp 800w, /images/uploads/2026/12/wdp-flood-house-1440.webp 1440w",
               "webpSizes": "100vw",
-              "srcset": "/images/uploads/2026/12/wdp-flood-house-800.jpg 800w, /images/uploads/2026/12/wdp-flood-house-1440.jpg 1440w",
+              "srcset": "/images/uploads/2026/12/wdp-flood-house-480.jpg 480w, /images/uploads/2026/12/wdp-flood-house-640.jpg 640w, /images/uploads/2026/12/wdp-flood-house-800.jpg 800w, /images/uploads/2026/12/wdp-flood-house-1440.jpg 1440w",
               "sizes": "100vw",
               "fetchPriority": "high",
               "decoding": "async"
@@ -34,9 +34,9 @@ export const fallbackPages: Page[] = [
             "width": 2400,
             "height": 1800,
             "picture": {
-              "webp": "/images/uploads/2026/12/wdp-fire-house-800.webp 800w, /images/uploads/2026/12/wdp-fire-house-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-house-2400.webp 2400w",
+              "webp": "/images/uploads/2026/12/wdp-fire-house-480.webp 480w, /images/uploads/2026/12/wdp-fire-house-640.webp 640w, /images/uploads/2026/12/wdp-fire-house-800.webp 800w, /images/uploads/2026/12/wdp-fire-house-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-house-2400.webp 2400w",
               "webpSizes": "100vw",
-              "srcset": "/images/uploads/2026/12/wdp-fire-house-800.jpg 800w, /images/uploads/2026/12/wdp-fire-house-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-house-2400.jpg 2400w",
+              "srcset": "/images/uploads/2026/12/wdp-fire-house-480.jpg 480w, /images/uploads/2026/12/wdp-fire-house-640.jpg 640w, /images/uploads/2026/12/wdp-fire-house-800.jpg 800w, /images/uploads/2026/12/wdp-fire-house-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-house-2400.jpg 2400w",
               "sizes": "auto, 100vw",
               "loading": "lazy",
               "decoding": "async"
@@ -50,9 +50,9 @@ export const fallbackPages: Page[] = [
             "width": 2400,
             "height": 1800,
             "picture": {
-              "webp": "/images/uploads/2026/12/wdp-storm-tree-800.webp 800w, /images/uploads/2026/12/wdp-storm-tree-1600.webp 1600w, /images/uploads/2026/12/wdp-storm-tree-2400.webp 2400w",
+              "webp": "/images/uploads/2026/12/wdp-storm-tree-480.webp 480w, /images/uploads/2026/12/wdp-storm-tree-640.webp 640w, /images/uploads/2026/12/wdp-storm-tree-800.webp 800w, /images/uploads/2026/12/wdp-storm-tree-1600.webp 1600w, /images/uploads/2026/12/wdp-storm-tree-2400.webp 2400w",
               "webpSizes": "100vw",
-              "srcset": "/images/uploads/2026/12/wdp-storm-tree-800.jpg 800w, /images/uploads/2026/12/wdp-storm-tree-1600.jpg 1600w, /images/uploads/2026/12/wdp-storm-tree-2400.jpg 2400w",
+              "srcset": "/images/uploads/2026/12/wdp-storm-tree-480.jpg 480w, /images/uploads/2026/12/wdp-storm-tree-640.jpg 640w, /images/uploads/2026/12/wdp-storm-tree-800.jpg 800w, /images/uploads/2026/12/wdp-storm-tree-1600.jpg 1600w, /images/uploads/2026/12/wdp-storm-tree-2400.jpg 2400w",
               "sizes": "auto, 100vw",
               "loading": "lazy",
               "decoding": "async"
@@ -243,9 +243,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -268,9 +268,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -293,9 +293,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -461,9 +461,9 @@ export const fallbackPages: Page[] = [
           "width": 1520,
           "height": 1520,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-team-760.webp 760w, /images/uploads/2026/12/wdp-team-1520.webp 1520w",
+            "webp": "/images/uploads/2026/12/wdp-team-480.webp 480w, /images/uploads/2026/12/wdp-team-640.webp 640w, /images/uploads/2026/12/wdp-team-760.webp 760w, /images/uploads/2026/12/wdp-team-1520.webp 1520w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-team-760.jpg 760w, /images/uploads/2026/12/wdp-team-1520.jpg 1520w",
+            "srcset": "/images/uploads/2026/12/wdp-team-480.jpg 480w, /images/uploads/2026/12/wdp-team-640.jpg 640w, /images/uploads/2026/12/wdp-team-760.jpg 760w, /images/uploads/2026/12/wdp-team-1520.jpg 1520w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -547,9 +547,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 480px",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 480px",
             "loading": "lazy",
             "decoding": "async"
@@ -960,9 +960,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -1050,9 +1050,9 @@ export const fallbackPages: Page[] = [
           "width": 1440,
           "height": 1080,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-flood-house-800.webp 800w, /images/uploads/2026/12/wdp-flood-house-1440.webp 1440w",
+            "webp": "/images/uploads/2026/12/wdp-flood-house-480.webp 480w, /images/uploads/2026/12/wdp-flood-house-640.webp 640w, /images/uploads/2026/12/wdp-flood-house-800.webp 800w, /images/uploads/2026/12/wdp-flood-house-1440.webp 1440w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-flood-house-800.jpg 800w, /images/uploads/2026/12/wdp-flood-house-1440.jpg 1440w",
+            "srcset": "/images/uploads/2026/12/wdp-flood-house-480.jpg 480w, /images/uploads/2026/12/wdp-flood-house-640.jpg 640w, /images/uploads/2026/12/wdp-flood-house-800.jpg 800w, /images/uploads/2026/12/wdp-flood-house-1440.jpg 1440w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -1195,9 +1195,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -1220,9 +1220,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -1245,9 +1245,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -1413,9 +1413,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-kitchen-extract-800.webp 800w, /images/uploads/2026/12/wdp-kitchen-extract-1440.webp 1440w, /images/uploads/2026/12/wdp-kitchen-extract-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-kitchen-extract-480.webp 480w, /images/uploads/2026/12/wdp-kitchen-extract-640.webp 640w, /images/uploads/2026/12/wdp-kitchen-extract-800.webp 800w, /images/uploads/2026/12/wdp-kitchen-extract-1440.webp 1440w, /images/uploads/2026/12/wdp-kitchen-extract-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-kitchen-extract-800.jpg 800w, /images/uploads/2026/12/wdp-kitchen-extract-1440.jpg 1440w, /images/uploads/2026/12/wdp-kitchen-extract-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-kitchen-extract-480.jpg 480w, /images/uploads/2026/12/wdp-kitchen-extract-640.jpg 640w, /images/uploads/2026/12/wdp-kitchen-extract-800.jpg 800w, /images/uploads/2026/12/wdp-kitchen-extract-1440.jpg 1440w, /images/uploads/2026/12/wdp-kitchen-extract-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -1503,9 +1503,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -1648,9 +1648,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -1673,9 +1673,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -1698,9 +1698,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -1866,9 +1866,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-fire-house-800.webp 800w, /images/uploads/2026/12/wdp-fire-house-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-house-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-fire-house-480.webp 480w, /images/uploads/2026/12/wdp-fire-house-640.webp 640w, /images/uploads/2026/12/wdp-fire-house-800.webp 800w, /images/uploads/2026/12/wdp-fire-house-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-house-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-fire-house-800.jpg 800w, /images/uploads/2026/12/wdp-fire-house-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-house-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-fire-house-480.jpg 480w, /images/uploads/2026/12/wdp-fire-house-640.jpg 640w, /images/uploads/2026/12/wdp-fire-house-800.jpg 800w, /images/uploads/2026/12/wdp-fire-house-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-house-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -1956,9 +1956,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -2101,9 +2101,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -2126,9 +2126,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -2151,9 +2151,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -2319,9 +2319,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-storm-tree-800.webp 800w, /images/uploads/2026/12/wdp-storm-tree-1600.webp 1600w, /images/uploads/2026/12/wdp-storm-tree-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-storm-tree-480.webp 480w, /images/uploads/2026/12/wdp-storm-tree-640.webp 640w, /images/uploads/2026/12/wdp-storm-tree-800.webp 800w, /images/uploads/2026/12/wdp-storm-tree-1600.webp 1600w, /images/uploads/2026/12/wdp-storm-tree-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-storm-tree-800.jpg 800w, /images/uploads/2026/12/wdp-storm-tree-1600.jpg 1600w, /images/uploads/2026/12/wdp-storm-tree-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-storm-tree-480.jpg 480w, /images/uploads/2026/12/wdp-storm-tree-640.jpg 640w, /images/uploads/2026/12/wdp-storm-tree-800.jpg 800w, /images/uploads/2026/12/wdp-storm-tree-1600.jpg 1600w, /images/uploads/2026/12/wdp-storm-tree-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -2409,9 +2409,9 @@ export const fallbackPages: Page[] = [
           "width": 1440,
           "height": 960,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+            "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+            "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -2554,9 +2554,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -2579,9 +2579,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -2604,9 +2604,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -2772,9 +2772,9 @@ export const fallbackPages: Page[] = [
           "width": 1920,
           "height": 1440,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-office-dry-800.webp 800w, /images/uploads/2026/12/wdp-office-dry-1600.webp 1600w, /images/uploads/2026/12/wdp-office-dry-1920.webp 1920w",
+            "webp": "/images/uploads/2026/12/wdp-office-dry-480.webp 480w, /images/uploads/2026/12/wdp-office-dry-640.webp 640w, /images/uploads/2026/12/wdp-office-dry-800.webp 800w, /images/uploads/2026/12/wdp-office-dry-1600.webp 1600w, /images/uploads/2026/12/wdp-office-dry-1920.webp 1920w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-office-dry-800.jpg 800w, /images/uploads/2026/12/wdp-office-dry-1600.jpg 1600w, /images/uploads/2026/12/wdp-office-dry-1920.jpg 1920w",
+            "srcset": "/images/uploads/2026/12/wdp-office-dry-480.jpg 480w, /images/uploads/2026/12/wdp-office-dry-640.jpg 640w, /images/uploads/2026/12/wdp-office-dry-800.jpg 800w, /images/uploads/2026/12/wdp-office-dry-1600.jpg 1600w, /images/uploads/2026/12/wdp-office-dry-1920.jpg 1920w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -2862,9 +2862,9 @@ export const fallbackPages: Page[] = [
           "width": 1440,
           "height": 1080,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-containment-800.webp 800w, /images/uploads/2026/12/wdp-containment-1440.webp 1440w",
+            "webp": "/images/uploads/2026/12/wdp-containment-480.webp 480w, /images/uploads/2026/12/wdp-containment-640.webp 640w, /images/uploads/2026/12/wdp-containment-800.webp 800w, /images/uploads/2026/12/wdp-containment-1440.webp 1440w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-containment-800.jpg 800w, /images/uploads/2026/12/wdp-containment-1440.jpg 1440w",
+            "srcset": "/images/uploads/2026/12/wdp-containment-480.jpg 480w, /images/uploads/2026/12/wdp-containment-640.jpg 640w, /images/uploads/2026/12/wdp-containment-800.jpg 800w, /images/uploads/2026/12/wdp-containment-1440.jpg 1440w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -2918,9 +2918,9 @@ export const fallbackPages: Page[] = [
           "width": 1600,
           "height": 1066,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-equipment-800.webp 800w, /images/uploads/2026/12/wdp-equipment-1600.webp 1600w",
+            "webp": "/images/uploads/2026/12/wdp-equipment-480.webp 480w, /images/uploads/2026/12/wdp-equipment-640.webp 640w, /images/uploads/2026/12/wdp-equipment-800.webp 800w, /images/uploads/2026/12/wdp-equipment-1600.webp 1600w",
             "webpSizes": "(max-width:860px) 100vw, 48vw",
-            "srcset": "/images/uploads/2026/12/wdp-equipment-800.jpg 800w, /images/uploads/2026/12/wdp-equipment-1600.jpg 1600w",
+            "srcset": "/images/uploads/2026/12/wdp-equipment-480.jpg 480w, /images/uploads/2026/12/wdp-equipment-640.jpg 640w, /images/uploads/2026/12/wdp-equipment-800.jpg 800w, /images/uploads/2026/12/wdp-equipment-1600.jpg 1600w",
             "sizes": "auto, (max-width:860px) 100vw, 48vw",
             "loading": "lazy",
             "decoding": "async"
@@ -3053,9 +3053,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 1080,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-hall-dry-800.webp 800w, /images/uploads/2026/12/wdp-hall-dry-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-hall-dry-480.webp 480w, /images/uploads/2026/12/wdp-hall-dry-640.webp 640w, /images/uploads/2026/12/wdp-hall-dry-800.webp 800w, /images/uploads/2026/12/wdp-hall-dry-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-hall-dry-800.jpg 800w, /images/uploads/2026/12/wdp-hall-dry-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-hall-dry-480.jpg 480w, /images/uploads/2026/12/wdp-hall-dry-640.jpg 640w, /images/uploads/2026/12/wdp-hall-dry-800.jpg 800w, /images/uploads/2026/12/wdp-hall-dry-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -3078,9 +3078,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1066,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-equipment-800.webp 800w, /images/uploads/2026/12/wdp-equipment-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-equipment-480.webp 480w, /images/uploads/2026/12/wdp-equipment-640.webp 640w, /images/uploads/2026/12/wdp-equipment-800.webp 800w, /images/uploads/2026/12/wdp-equipment-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-equipment-800.jpg 800w, /images/uploads/2026/12/wdp-equipment-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-equipment-480.jpg 480w, /images/uploads/2026/12/wdp-equipment-640.jpg 640w, /images/uploads/2026/12/wdp-equipment-800.jpg 800w, /images/uploads/2026/12/wdp-equipment-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -3103,9 +3103,9 @@ export const fallbackPages: Page[] = [
               "width": 1920,
               "height": 1440,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-office-dry-800.webp 800w, /images/uploads/2026/12/wdp-office-dry-1600.webp 1600w, /images/uploads/2026/12/wdp-office-dry-1920.webp 1920w",
+                "webp": "/images/uploads/2026/12/wdp-office-dry-480.webp 480w, /images/uploads/2026/12/wdp-office-dry-640.webp 640w, /images/uploads/2026/12/wdp-office-dry-800.webp 800w, /images/uploads/2026/12/wdp-office-dry-1600.webp 1600w, /images/uploads/2026/12/wdp-office-dry-1920.webp 1920w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-office-dry-800.jpg 800w, /images/uploads/2026/12/wdp-office-dry-1600.jpg 1600w, /images/uploads/2026/12/wdp-office-dry-1920.jpg 1920w",
+                "srcset": "/images/uploads/2026/12/wdp-office-dry-480.jpg 480w, /images/uploads/2026/12/wdp-office-dry-640.jpg 640w, /images/uploads/2026/12/wdp-office-dry-800.jpg 800w, /images/uploads/2026/12/wdp-office-dry-1600.jpg 1600w, /images/uploads/2026/12/wdp-office-dry-1920.jpg 1920w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -3271,9 +3271,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -3361,9 +3361,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-kitchen-extract-800.webp 800w, /images/uploads/2026/12/wdp-kitchen-extract-1440.webp 1440w, /images/uploads/2026/12/wdp-kitchen-extract-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-kitchen-extract-480.webp 480w, /images/uploads/2026/12/wdp-kitchen-extract-640.webp 640w, /images/uploads/2026/12/wdp-kitchen-extract-800.webp 800w, /images/uploads/2026/12/wdp-kitchen-extract-1440.webp 1440w, /images/uploads/2026/12/wdp-kitchen-extract-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-kitchen-extract-800.jpg 800w, /images/uploads/2026/12/wdp-kitchen-extract-1440.jpg 1440w, /images/uploads/2026/12/wdp-kitchen-extract-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-kitchen-extract-480.jpg 480w, /images/uploads/2026/12/wdp-kitchen-extract-640.jpg 640w, /images/uploads/2026/12/wdp-kitchen-extract-800.jpg 800w, /images/uploads/2026/12/wdp-kitchen-extract-1440.jpg 1440w, /images/uploads/2026/12/wdp-kitchen-extract-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -3621,9 +3621,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-inspect-800.webp 800w, /images/uploads/2026/12/wdp-inspect-1600.webp 1600w, /images/uploads/2026/12/wdp-inspect-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-inspect-480.webp 480w, /images/uploads/2026/12/wdp-inspect-640.webp 640w, /images/uploads/2026/12/wdp-inspect-800.webp 800w, /images/uploads/2026/12/wdp-inspect-1600.webp 1600w, /images/uploads/2026/12/wdp-inspect-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-inspect-800.jpg 800w, /images/uploads/2026/12/wdp-inspect-1600.jpg 1600w, /images/uploads/2026/12/wdp-inspect-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-inspect-480.jpg 480w, /images/uploads/2026/12/wdp-inspect-640.jpg 640w, /images/uploads/2026/12/wdp-inspect-800.jpg 800w, /images/uploads/2026/12/wdp-inspect-1600.jpg 1600w, /images/uploads/2026/12/wdp-inspect-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -3711,9 +3711,9 @@ export const fallbackPages: Page[] = [
           "width": 1440,
           "height": 1080,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-consult-800.webp 800w, /images/uploads/2026/12/wdp-consult-1440.webp 1440w",
+            "webp": "/images/uploads/2026/12/wdp-consult-480.webp 480w, /images/uploads/2026/12/wdp-consult-640.webp 640w, /images/uploads/2026/12/wdp-consult-800.webp 800w, /images/uploads/2026/12/wdp-consult-1440.webp 1440w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-consult-800.jpg 800w, /images/uploads/2026/12/wdp-consult-1440.jpg 1440w",
+            "srcset": "/images/uploads/2026/12/wdp-consult-480.jpg 480w, /images/uploads/2026/12/wdp-consult-640.jpg 640w, /images/uploads/2026/12/wdp-consult-800.jpg 800w, /images/uploads/2026/12/wdp-consult-1440.jpg 1440w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -3975,9 +3975,9 @@ export const fallbackPages: Page[] = [
           "width": 1600,
           "height": 1200,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+            "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -4065,9 +4065,9 @@ export const fallbackPages: Page[] = [
           "width": 1440,
           "height": 1080,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-containment-800.webp 800w, /images/uploads/2026/12/wdp-containment-1440.webp 1440w",
+            "webp": "/images/uploads/2026/12/wdp-containment-480.webp 480w, /images/uploads/2026/12/wdp-containment-640.webp 640w, /images/uploads/2026/12/wdp-containment-800.webp 800w, /images/uploads/2026/12/wdp-containment-1440.webp 1440w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-containment-800.jpg 800w, /images/uploads/2026/12/wdp-containment-1440.jpg 1440w",
+            "srcset": "/images/uploads/2026/12/wdp-containment-480.jpg 480w, /images/uploads/2026/12/wdp-containment-640.jpg 640w, /images/uploads/2026/12/wdp-containment-800.jpg 800w, /images/uploads/2026/12/wdp-containment-1440.jpg 1440w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -4210,9 +4210,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -4235,9 +4235,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -4260,9 +4260,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -4428,9 +4428,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -4518,9 +4518,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -4676,9 +4676,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -4701,9 +4701,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -4726,9 +4726,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -4875,9 +4875,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -4965,9 +4965,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -5123,9 +5123,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -5148,9 +5148,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -5173,9 +5173,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -5328,9 +5328,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -5418,9 +5418,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -5576,9 +5576,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -5601,9 +5601,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -5626,9 +5626,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -5781,9 +5781,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -5871,9 +5871,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -6029,9 +6029,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -6054,9 +6054,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -6079,9 +6079,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -6234,9 +6234,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -6324,9 +6324,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -6482,9 +6482,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -6507,9 +6507,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -6532,9 +6532,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -6687,9 +6687,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -6777,9 +6777,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -6935,9 +6935,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -6960,9 +6960,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -6985,9 +6985,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -7140,9 +7140,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -7230,9 +7230,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -7388,9 +7388,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -7413,9 +7413,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -7438,9 +7438,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -7593,9 +7593,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -7683,9 +7683,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -7841,9 +7841,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -7866,9 +7866,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -7891,9 +7891,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -8046,9 +8046,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -8136,9 +8136,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -8294,9 +8294,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -8319,9 +8319,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -8344,9 +8344,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -8499,9 +8499,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -8589,9 +8589,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -8747,9 +8747,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -8772,9 +8772,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -8797,9 +8797,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -8952,9 +8952,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -9042,9 +9042,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -9200,9 +9200,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -9225,9 +9225,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -9250,9 +9250,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -9405,9 +9405,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -9495,9 +9495,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -9653,9 +9653,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -9678,9 +9678,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -9703,9 +9703,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -9858,9 +9858,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -9948,9 +9948,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -10106,9 +10106,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -10131,9 +10131,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -10156,9 +10156,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -10311,9 +10311,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -10401,9 +10401,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -10559,9 +10559,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -10584,9 +10584,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -10609,9 +10609,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -10764,9 +10764,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -10854,9 +10854,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -11012,9 +11012,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -11037,9 +11037,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -11062,9 +11062,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -11217,9 +11217,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -11307,9 +11307,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -11465,9 +11465,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -11490,9 +11490,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -11515,9 +11515,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -11670,9 +11670,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
@@ -11760,9 +11760,9 @@ export const fallbackPages: Page[] = [
           "width": 2400,
           "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
@@ -11918,9 +11918,9 @@ export const fallbackPages: Page[] = [
               "width": 1600,
               "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -11943,9 +11943,9 @@ export const fallbackPages: Page[] = [
               "width": 1440,
               "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
@@ -11968,9 +11968,9 @@ export const fallbackPages: Page[] = [
               "width": 2400,
               "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"

@@ -42,8 +42,8 @@ const ORDER: PhotoKey[] = [
   "fire-house",
 ];
 
-export function photoKeysFor(titles: string[]): PhotoKey[] {
-  const used = new Set<PhotoKey>();
+export function photoKeysFor(titles: string[], exclude: PhotoKey[] = []): PhotoKey[] {
+  const used = new Set<PhotoKey>(exclude);
   return titles.map((t) => {
     const candidates = RULES.filter(([re]) => re.test(t)).flatMap(([, keys]) => keys);
     const key = candidates.find((k) => !used.has(k)) ?? ORDER.find((k) => !used.has(k)) ?? candidates[0] ?? "extract-navy";
@@ -52,6 +52,7 @@ export function photoKeysFor(titles: string[]): PhotoKey[] {
   });
 }
 
-export function photosFor(titles: string[], sizes: string): Img[] {
-  return photoKeysFor(titles).map((k) => photo(k, { sizes }));
+/** `exclude`: photos a neighbouring section already shows (e.g. the inquiry band's crew at night). */
+export function photosFor(titles: string[], sizes: string, exclude: PhotoKey[] = []): Img[] {
+  return photoKeysFor(titles, exclude).map((k) => photo(k, { sizes }));
 }

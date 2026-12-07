@@ -263,15 +263,23 @@ export function Trust({ settings }: { settings: SiteSettings }) {
 }
 
 function Benefits({ s }: { s: BenefitsSection }) {
+  const pics = photosFor(
+    s.items.map((it) => it.title),
+    "(max-width:760px) 78vw, (max-width:1000px) 33vw, 250px",
+    ["night-van"],
+  );
   return (
     <section className="wdp-benefits" aria-label={s.ariaLabel}>
       <div className="wdp-container wdp-benefits__grid">
         {s.items.map((it, i) => (
           <div key={i} className="wdp-benefit">
-            <span className="wdp-benefit__ico" aria-hidden="true">
-              <Icon name={it.icon} />
-            </span>
-            <div>
+            <div className="wdp-benefit__pic" aria-hidden="true">
+              <Photo img={{ ...pics[i], alt: "" }} sizes="250px" />
+              <span className="wdp-benefit__ico">
+                <Icon name={it.icon} />
+              </span>
+            </div>
+            <div className="wdp-benefit__body">
               {/* Level 2 for assistive tech: the strip sits right under the page's h1. Kept as h3 so it looks the same. */}
               <h3 aria-level={2}>{it.title}</h3>
               <p>{it.text}</p>
@@ -345,57 +353,50 @@ function Help({ s, ctx }: { s: HelpSection; ctx: Ctx }) {
 
 function Services({ s, ctx }: { s: ServicesSection; ctx: Ctx }) {
   const id = `s${ctx.index}-h`;
-  // A "why choose us" list (no links, e.g. About) is a checklist; services (with or without links) get photos.
+  // A "why choose us" list (no links, e.g. About) is a checklist; services are stacked photo cards.
   if (!s.items.some((it) => it.href) && /why|trust|choose/i.test(`${s.kicker ?? ""} ${s.heading ?? ""}`)) return <Why s={s} id={id} />;
   const pics = photosFor(
     s.items.map((it) => it.title),
-    "(max-width:900px) 100vw, 46vw",
+    "(max-width:1300px) 100vw, 1240px",
   );
   return (
-    <section className="wdp-services wdp-section" id={s.anchor} aria-labelledby={id} style={paper(s)}>
+    <section className="wdp-services wdp-section" id={s.anchor} aria-labelledby={id}>
       <div className="wdp-container">
         <Head s={s} id={id} />
-        {/* Each service with its own photo: on phones above the service, on wide screens in one frame that follows the list. */}
-        <div className="wdp-flow">
-          <div className="wdp-flow__list">
-            {s.items.map((it, i) => (
-              <article key={i} className="wdp-svc" data-i={i}>
-                <div className="wdp-svc__pic">
-                  <Photo img={pics[i]} sizes="100vw" />
-                </div>
-                <span className="wdp-svc__n" aria-hidden="true" data-design="number">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <div className="wdp-svc__body">
-                  <h3>{it.title}</h3>
-                  <p>
-                    <Rich text={it.text} />
-                  </p>
-                  {it.more ? (
-                    <span className="wdp-svc__more" aria-hidden="true">
-                      {it.more}
+        {/* Each service is a photo card; the cards stick one below the other as you scroll, so each slides over the last. */}
+        <ol className="wdp-stack" style={{ "--n": s.items.length } as CSSProperties}>
+          {s.items.map((it, i) => (
+            <li key={i} className="wdp-stack__item" style={{ "--i": i } as CSSProperties}>
+              <article className="wdp-card">
+                <Photo img={pics[i]} sizes="(max-width:1300px) 100vw, 1240px" />
+                <div className="wdp-card__in">
+                  <div className="wdp-card__title">
+                    <span className="wdp-card__bar" aria-hidden="true" />
+                    <span className="wdp-card__n" aria-hidden="true" data-design="number">
+                      {String(i + 1).padStart(2, "0")}
                     </span>
-                  ) : null}
+                    <h3>{it.title}</h3>
+                  </div>
+                  <div className="wdp-card__box">
+                    <p>
+                      <Rich text={it.text} />
+                    </p>
+                    {it.more ? (
+                      <span className="wdp-card__more" aria-hidden="true">
+                        {it.more}
+                      </span>
+                    ) : null}
+                  </div>
                 </div>
-                <span className="wdp-svc__ico" aria-hidden="true">
-                  <Icon name={it.icon} />
-                </span>
                 {it.href ? (
-                  <a className="wdp-svc__link" href={it.href}>
+                  <a className="wdp-card__link" href={it.href}>
                     <span>{it.linkLabel ?? it.title}</span>
                   </a>
                 ) : null}
               </article>
-            ))}
-          </div>
-          <div className="wdp-flow__stage" aria-hidden="true">
-            {pics.map((p, i) => (
-              <div key={i} className="wdp-flow__pic" data-i={i} data-active={i === 0 ? "true" : "false"}>
-                <Photo img={{ ...p, alt: "" }} sizes="46vw" />
-              </div>
-            ))}
-          </div>
-        </div>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
   );
