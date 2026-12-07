@@ -1,4 +1,5 @@
 import { preload } from "react-dom";
+import { LaterPicture } from "./LaterPicture";
 import type { Category, ContentPage, InsuranceSection, Page, Post, PtBlock, ReviewsSection, Section, ServicesSection, AreaMapSection, FaqSection, HelpSection, SiteSettings } from "@/lib/types";
 
 /*
@@ -114,16 +115,16 @@ export type JobPhoto = { key: string; alt: string; w: number; h: number; widths:
  * The alt text describes what each photo shows (the old library's names and alt text do not always match the photo).
  */
 export const PHOTOS: Record<string, JobPhoto> = {
-  arrival: { key: "crew-arrival", alt: "Water Damage Pro technician arriving at a home at dusk with drying equipment", w: 1448, h: 966, widths: [480, 800, 1200], caption: "On the way, day or night" },
-  extract: { key: "extract-living-room", alt: "Water Damage Pro technician extracting water from a living room floor", w: 1448, h: 1086, widths: [480, 800, 1200], caption: "Extracting standing water" },
-  hardwood: { key: "extract-hardwood", alt: "Technician extracting water from a hardwood floor with air movers running", w: 1448, h: 1086, widths: [480, 800, 1200], caption: "Water out, air movers on" },
-  claim: { key: "claim-help", alt: "Water Damage Pro specialist going over a claim with a homeowner at the kitchen table", w: 1448, h: 1086, widths: [480, 800, 1200], caption: "Help with the claim" },
-  team: { key: "team-storefront", alt: "The Water Damage Pro team in uniform in front of their storefront and truck in Vienna, VA", w: 760, h: 760, widths: [480, 760], caption: "Our team in Vienna, VA" },
-  fleet: { key: "equipment-warehouse", alt: "Water Damage Pro warehouse stocked with air movers and dehumidifiers ready to go", w: 1200, h: 900, widths: [480, 800, 1200], caption: "Drying equipment, ready to go" },
-  hallway: { key: "hallway-drying", alt: "Hallway floor protected with plastic while air movers dry it", w: 1448, h: 1086, widths: [480, 800, 1200], caption: "Drying, with the floor protected" },
-  storm: { key: "storm-van", alt: "Water Damage Pro van at a home where a tree fell on the roof", w: 1448, h: 965, widths: [480, 800, 1200], caption: "On site after a storm" },
-  office: { key: "office-drying", alt: "Office corridor with air movers and a dehumidifier drying the carpet", w: 800, h: 600, widths: [480, 800], caption: "Commercial drying" },
-  cubicles: { key: "cubicle-drying", alt: "Office cubicles being dried with air movers after a water loss", w: 1448, h: 966, widths: [480, 800, 1200], caption: "Drying an office floor" },
+  arrival: { key: "crew-arrival", alt: "Water Damage Pro technician arriving at a home at dusk with drying equipment", w: 1448, h: 966, widths: [480, 640, 800, 1200], caption: "On the way, day or night" },
+  extract: { key: "extract-living-room", alt: "Water Damage Pro technician extracting water from a living room floor", w: 1448, h: 1086, widths: [480, 640, 800, 1200], caption: "Extracting standing water" },
+  hardwood: { key: "extract-hardwood", alt: "Technician extracting water from a hardwood floor with air movers running", w: 1448, h: 1086, widths: [480, 640, 800, 1200], caption: "Water out, air movers on" },
+  claim: { key: "claim-help", alt: "Water Damage Pro specialist going over a claim with a homeowner at the kitchen table", w: 1448, h: 1086, widths: [480, 640, 800, 1200], caption: "Help with the claim" },
+  team: { key: "team-storefront", alt: "The Water Damage Pro team in uniform in front of their storefront and truck in Vienna, VA", w: 760, h: 760, widths: [480, 640, 760], caption: "Our team in Vienna, VA" },
+  fleet: { key: "equipment-warehouse", alt: "Water Damage Pro warehouse stocked with air movers and dehumidifiers ready to go", w: 1200, h: 900, widths: [480, 640, 800, 1200], caption: "Drying equipment, ready to go" },
+  hallway: { key: "hallway-drying", alt: "Hallway floor protected with plastic while air movers dry it", w: 1448, h: 1086, widths: [480, 640, 800, 1200], caption: "Drying, with the floor protected" },
+  storm: { key: "storm-van", alt: "Water Damage Pro van at a home where a tree fell on the roof", w: 1448, h: 965, widths: [480, 640, 800, 1200], caption: "On site after a storm" },
+  office: { key: "office-drying", alt: "Office corridor with air movers and a dehumidifier drying the carpet", w: 800, h: 600, widths: [480, 640, 800], caption: "Commercial drying" },
+  cubicles: { key: "cubicle-drying", alt: "Office cubicles being dried with air movers after a water loss", w: 1448, h: 966, widths: [480, 640, 800, 1200], caption: "Drying an office floor" },
 };
 
 /** The photos for a page, by its topic: the hero first, then the ones shown between sections. */
@@ -140,7 +141,8 @@ export function photosFor(title: string): { hero: JobPhoto; inline: JobPhoto[] }
 /** A job photo as <picture>; the hero is preloaded with high priority (it is the page's largest paint). */
 export function JobPicture({ photo, sizes, hero = false, preloadHero = true, className }: { photo: JobPhoto; sizes: string; hero?: boolean; preloadHero?: boolean; className?: string }) {
   const srcSet = photo.widths.map((w) => `/images/v2/${photo.key}-${w}.webp ${w}w`).join(", ");
-  if (hero && preloadHero) preload(`/images/v2/${photo.key}-${photo.widths[1] ?? photo.widths[0]}.webp`, { as: "image", fetchPriority: "high", imageSrcSet: srcSet, imageSizes: sizes, type: "image/webp" });
+  if (hero && preloadHero) preload(`/images/v2/${photo.key}-640.webp`, { as: "image", fetchPriority: "high", imageSrcSet: srcSet, imageSizes: sizes, type: "image/webp" });
+  if (!hero) return <LaterPicture srcSet={srcSet} sizes={sizes} src={`/images/v2/${photo.key}-800.jpg`} alt={photo.alt} width={photo.w} height={photo.h} className={className} />;
   return (
     <picture>
       <source type="image/webp" srcSet={srcSet} sizes={sizes} />
@@ -226,3 +228,17 @@ export function niceDate(d?: string) {
 export const stripRich = (s: string) => s.replace(/\*/g, "");
 
 export type Settings = SiteSettings;
+
+/**
+ * The design's stylesheet is printed in a <style> tag by ContentPageView, not imported: an imported
+ * stylesheet would be bundled into every page on the same route (old posts, service and area pages).
+ * Comments and extra spaces are taken out once, when the module loads.
+ */
+export function minifyCss(css: string) {
+  return css
+    .replace(/\/\*[\s\S]*?\*\//g, "")
+    .replace(/\s+/g, " ")
+    .replace(/\s*([{};:,>])\s*/g, "$1")
+    .replace(/;}/g, "}")
+    .trim();
+}

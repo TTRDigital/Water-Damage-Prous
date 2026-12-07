@@ -8,7 +8,7 @@ import { PortableBody } from "@/components/ui/PortableBody";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { CallIcon, CheckIcon, ClockIcon, Icon, PinIcon, ShieldIcon } from "@/components/ui/Icon";
 import { JobPicture, TTR_DESIGN, areaHref, crumbs, faqForSchema, niceDate, photosFor, relatedServices, siteBlocks, splitBody, stripRich } from "@/components/pages/v2/shared";
-import "./v2/direction-a.css";
+import { directionA } from "./v2/direction-a.styles";
 
 export { postAsPage } from "@/components/pages/v2/shared";
 
@@ -52,6 +52,7 @@ export async function ContentPageView({ page, post, category }: { page: ContentP
         <JsonLd key={i} data={data} />
       ))}
 
+      <style dangerouslySetInnerHTML={{ __html: directionA }} />
       <div className="v2a">
         {/* Hero */}
         <section className="v2a-hero" aria-labelledby="v2a-title">
@@ -162,9 +163,9 @@ export async function ContentPageView({ page, post, category }: { page: ContentP
                   {pics && pics.length > 1 ? (
                     <figure className="v2a-jobs">
                       <div className="v2a-jobs__grid">
-                        {pics.map((ph) => (
+                        {pics.map((ph, k) => (
                           <div key={ph.key} className="v2a-jobs__item">
-                            <JobPicture photo={ph} sizes="(max-width: 760px) 100vw, 260px" />
+                            <JobPicture photo={ph} sizes={k ? "(max-width: 640px) calc(50vw - 25px), 260px" : "(max-width: 640px) calc(100vw - 40px), 500px"} />
                             <span>{ph.caption}</span>
                           </div>
                         ))}
@@ -173,7 +174,7 @@ export async function ContentPageView({ page, post, category }: { page: ContentP
                     </figure>
                   ) : pics ? (
                     <figure className="v2a-photo">
-                      <JobPicture photo={pics[0]} sizes="(max-width: 760px) 100vw, 760px" />
+                      <JobPicture photo={pics[0]} sizes="(max-width: 800px) calc(100vw - 40px), 760px" />
                       <figcaption>{pics[0].caption}</figcaption>
                     </figure>
                   ) : null}

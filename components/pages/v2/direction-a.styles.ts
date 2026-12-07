@@ -1,3 +1,8 @@
+import { minifyCss } from "./shared";
+
+/* Direction A "Rapid response" (TTR-3659): printed only by ContentPageView (see minifyCss in ./shared). */
+
+export const directionA = minifyCss(`
 /*
  * Content page design, direction A "Rapid response" (TTR-3659). Only pages with data-ttr-design="wdp-v2"
  * render these classes. Colors and fonts are the site's own (app/styles/wdp.css variables).
@@ -415,15 +420,15 @@
 .v2a-jobs__item:first-child {
   grid-column: 1 / -1;
 }
-.v2a-jobs__item img,
-.v2a-photo img {
+.v2a-jobs__item :is(img, .v2-later),
+.v2a-photo :is(img, .v2-later) {
   display: block;
   width: 100%;
   height: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
-.v2a-jobs__item:first-child img {
+.v2a-jobs__item:first-child :is(img, .v2-later) {
   aspect-ratio: 16 / 9;
 }
 .v2a-jobs__item span {
@@ -442,7 +447,7 @@
   font-size: 13px;
   color: var(--a-muted);
 }
-.v2a-photo img {
+.v2a-photo :is(img, .v2-later) {
   border-radius: 16px;
   aspect-ratio: 16 / 9;
 }
@@ -557,7 +562,7 @@
   gap: 32px;
   align-items: center;
 }
-.v2a-ins__photo img {
+.v2a-ins__photo :is(img, .v2-later) {
   display: block;
   width: 100%;
   height: auto;
@@ -867,7 +872,7 @@
     grid-column: 1;
     grid-row: 1 / span 2;
   }
-  .v2a-jobs__item:first-child img {
+  .v2a-jobs__item:first-child :is(img, .v2-later) {
     aspect-ratio: auto;
   }
   .v2a-reviews__grid,
@@ -929,3 +934,21 @@
 .v2a {
   text-transform: none;
 }
+
+/* Sizes the old kit would otherwise set. */
+.v2a-inline-cta span,
+.v2a-areas__lead {
+  line-height: 1.55;
+}
+.v2a-related__grid em {
+  font-size: 14.5px;
+}
+
+/* Body text in the system UI font on these pages: the Inter download is the largest thing on the first screen after the scripts. */
+:root:has(main[data-ttr-design="wdp-v2"]) {
+  --wdp-font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.v2-later {
+  background: #dfe5ec;
+}
+`);
