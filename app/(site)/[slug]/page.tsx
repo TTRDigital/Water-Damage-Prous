@@ -15,9 +15,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
  * areas), blog posts (/<post>/) and the Alexandria text page. The old site's own posts and the text
  * page use the old site's other template (components/legacy), as they did there; posts made later in
  * Sanity (TTR OS's) use the new-page design (ContentPageView). A new page made in Sanity (type
- * "contentPage") comes last, so it can never take the address of a page the site already has, except a
- * TTR OS page (ttr-seo-...): it is the engine's new version of an old post or text page at its address
- * and comes right after the section pages.
+ * "contentPage") comes last, so it can never take the address of a page the site already has.
  */
 
 // A slug that was not built ahead is rendered on request: in draft preview (lib/preview.ts) that is how an
@@ -32,17 +30,14 @@ type Resolved =
   | { kind: "content"; content: Awaited<ReturnType<typeof getContentPages>>[number] };
 
 async function resolve(slug: string): Promise<Resolved | null> {
-  const [pages, posts, texts, added] = await Promise.all([getPages(), getPosts(), getTextPages(), getContentPages()]);
+  const [pages, posts, texts] = await Promise.all([getPages(), getPosts(), getTextPages()]);
   const page = pages.find((p) => p.slug === slug && slug !== "");
   if (page) return { kind: "page", page };
-  // A TTR OS page (ttr-seo-...) is the engine's new version of an old post or text page at the same address, so it comes first.
-  const ttr = added.find((c) => c.ttrOs && c.slug === slug);
-  if (ttr) return { kind: "content", content: ttr };
   const post = posts.find((p) => p.slug === slug);
   if (post) return { kind: "post", post };
   const text = texts.find((t) => t.slug === slug);
   if (text) return { kind: "text", text };
-  const content = added.find((c) => c.slug === slug);
+  const content = (await getContentPages()).find((c) => c.slug === slug);
   if (content) return { kind: "content", content };
   return null;
 }

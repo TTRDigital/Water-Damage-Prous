@@ -180,7 +180,7 @@ const img = (v: unknown): Img | undefined => {
 
 export const getContentPages = cache(async (): Promise<ContentPage[]> => {
   const cms = await sanityFetch<(Partial<ContentPage> | null)[]>(
-    `*[_type == "contentPage" && defined(slug.current) && defined(title)]{ _id, _originalId, "slug": slug.current, title, intro, "image": image${IMG}, ${BODY}, structuredData, ${SEO} }`,
+    `*[_type == "contentPage" && defined(slug.current) && defined(title)]{ "slug": slug.current, title, intro, "image": image${IMG}, ${BODY}, structuredData, ${SEO} }`,
     {},
     ["contentPage"],
   );
@@ -193,8 +193,6 @@ export const getContentPages = cache(async (): Promise<ContentPage[]> => {
       return {
         slug: c.slug as string,
         title: c.title as string,
-        // Written by TTR OS (document id ttr-seo-..., or its draft): see ContentPage.ttrOs.
-        ...([c._id, c._originalId].some((id) => typeof id === "string" && /^(drafts\.)?ttr-seo-/.test(id)) ? { ttrOs: true } : {}),
         ...(typeof c.intro === "string" && c.intro.trim() ? { intro: c.intro } : {}),
         ...(image ? { image } : {}),
         body: arr<ContentPage["body"][number]>(c.body).filter((b) => b && b._type === "block"),
