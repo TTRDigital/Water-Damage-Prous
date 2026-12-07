@@ -1,203 +1,404 @@
-import { Fragment, type ReactNode } from "react";
-import type { Category, ContentPage, PageHeroSection, Post, PtBlock, Section, SiteSettings } from "@/lib/types";
+import { Fragment } from "react";
+import type { Category, ContentPage, Post } from "@/lib/types";
 import { getPages, getSiteSettings } from "@/lib/content";
-import { articleSchema, breadcrumbSchema, customSchemas, faqSchema, postFaqs } from "@/lib/schema";
+import { articleSchema, breadcrumbSchema, customSchemas, faqSchema } from "@/lib/schema";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { Sections } from "@/components/sections/Sections";
 import { PortableBody } from "@/components/ui/PortableBody";
 import { JsonLd } from "@/components/ui/JsonLd";
+import { CallIcon, CheckIcon, ClockIcon, Icon, PinIcon, ShieldIcon } from "@/components/ui/Icon";
+import { JobPicture, TTR_DESIGN, areaHref, crumbs, faqForSchema, niceDate, photosFor, relatedServices, siteBlocks, splitBody, stripRich } from "@/components/pages/v2/shared";
+import "./v2/direction-a.css";
+
+export { postAsPage } from "@/components/pages/v2/shared";
 
 /*
- * A new page made in Sanity (type "contentPage"), built like the site's Water Damage Restoration
- * service page (/water-damage-restoration/), with its own wdp-* sections and styles:
+ * TTR OS content pages, direction A "Rapid response" (TTR-3659, mark wdp-v2). Built for someone
+ * with water on the floor right now:
  *
- *   that page's photo hero (call button with the pulse, "Get Help Now", the three ticks)
- *   > the trust strip (without the "5.0 Google" badge on these pages)
- *   > the text as the service page's section bands: each h2 is a centered section heading over a
- *     readable column, the bands alternate white and the design's grey; the insurance band
- *     (without "so most homeowners only pay their deductible") sits halfway
- *   > the home page's services grid (related services)
- *   > an FAQ part as the service page's FAQ band and accordion
- *   > the "Tell us what happened" form (without its 5.0 stars line on these pages)
- *   > the footer with its call band.
+ *   dark photo hero with the 24/7 call button and the short answer, plus a "right now" card
+ *   > trust row > "On this page" > the text in sections, beside a sticky call card (desktop)
+ *   > the site's own job photos between sections > insurance help > reviews > FAQ
+ *   > service areas > related services > the site's form > closing call band.
+ *   Phones get a call bar fixed to the bottom of the screen.
  *
- * No photos in the body. The hero, insurance band and form are that page's, the services grid the
- * home page's, read through getPages() so an edit in Sanity shows here too. Anything missing there is
- * left out, never made up. A photo set on the page in Sanity is the hero.
- *
- * Posts TTR OS makes use it too (postAsPage below); the old site's own posts keep the old template.
+ * Used by new pages (contentPage), posts TTR OS makes, and the old site's posts once TTR OS sets
+ * ttrDesign "v2" on them (an approved update, so the page switches when it is published).
  */
-
-/** A TTR OS post as a new page: same title, text, photo and SEO; it keeps its BlogPosting data and category crumb. */
-/** The mark TTR OS's design check looks for: only pages this template renders carry it. */
-export const TTR_DESIGN = "wdp-v1";
-
-export function postAsPage(post: Post): ContentPage {
-  return { slug: post.slug, title: post.title, body: post.body, ...(post.image ? { image: post.image } : {}), seo: post.seo };
-}
-
-const SOURCE = "water-damage-restoration";
-
-const text = (b: PtBlock) => (b.children ?? []).map((c) => c.text ?? "").join("");
-const isH2 = (b: PtBlock) => b.style === "h2" && !b.listItem;
-
-/** The text cut before each h2: the part before the first h2 (if any), then one part per h2. */
-function chunks(body: PtBlock[]): { opening: PtBlock[]; parts: PtBlock[][] } {
-  const opening: PtBlock[] = [];
-  const parts: PtBlock[][] = [];
-  for (const b of body) {
-    if (isH2(b)) parts.push([b]);
-    else if (parts.length) parts[parts.length - 1].push(b);
-    else opening.push(b);
-  }
-  return { opening, parts };
-}
-
-/** A note after the answers (a quote box or small print) is not part of the last answer. */
-const isNote = (b: PtBlock) => b.style === "blockquote" || b.style === "small";
-
-/**
- * An FAQ part: an h2 with "frequently asked questions" or "FAQ" and h3 questions. Every block is
- * kept: the text before the first question, each question with its answer (links and lists too),
- * and any notes after the last answer.
- */
-function faqPart(part: PtBlock[]) {
-  const [head, ...rest] = part;
-  if (!head || !isH2(head) || !/frequently asked questions|\bfaqs?\b/i.test(text(head))) return null;
-  const first = rest.findIndex((b) => b.style === "h3" && !b.listItem);
-  if (first < 0) return null;
-  const items: { q: PtBlock; a: PtBlock[] }[] = [];
-  let i = first;
-  for (; i < rest.length; i++) {
-    const b = rest[i];
-    if (b.style === "h3" && !b.listItem) items.push({ q: b, a: [] });
-    else if (isNote(b)) break;
-    else items[items.length - 1].a.push(b);
-  }
-  return { head, before: rest.slice(0, first), items, after: rest.slice(i) };
-}
-
-function find<T extends Section["_type"]>(slug: string, pages: Awaited<ReturnType<typeof getPages>>, type: T) {
-  return pages.find((p) => p.slug === slug)?.sections.find((s): s is Extract<Section, { _type: T }> => s._type === type);
-}
-
-/** A service-page section band: the h2 as the centered section heading, then the text in a readable column. */
-function Band({ blocks, id, paper, className = "", children }: { blocks: PtBlock[]; id: string; paper: boolean; className?: string; children?: ReactNode }) {
-  const head = blocks[0] && isH2(blocks[0]) ? blocks[0] : null;
-  const rest = head ? blocks.slice(1) : blocks;
-  return (
-    <section className={`wdp-section wdp-cband${paper ? " wdp-cband--paper" : ""} ${className}`.trim()} aria-labelledby={head ? id : undefined}>
-      <div className="wdp-container">
-        {head ? (
-          <div className="wdp-section-head">
-            <h2 id={id}>{text(head)}</h2>
-          </div>
-        ) : null}
-        <div className="wdp-text__body wdp-cband__col">
-          {rest.length ? <PortableBody blocks={rest} /> : null}
-          {children}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function FaqBand({ part, id }: { part: NonNullable<ReturnType<typeof faqPart>>; id: string }) {
-  return (
-    <section className="wdp-faqwrap wdp-section wdp-cfaq" aria-labelledby={id}>
-      <div className="wdp-container">
-        <div className="wdp-section-head">
-          <h2 id={id}>{text(part.head)}</h2>
-        </div>
-        {part.before.length ? (
-          <div className="wdp-text__body wdp-cband__col">
-            <PortableBody blocks={part.before} />
-          </div>
-        ) : null}
-        <div className="wdp-faq">
-          {part.items.map((it, i) => (
-            <div key={it.q._key ?? i} className="wdp-qa">
-              <button type="button" className="wdp-qa__q" aria-expanded="false" aria-controls={`${id}-a${i}`}>
-                {text(it.q)} <span className="pl" aria-hidden="true">+</span>
-              </button>
-              <div className="wdp-qa__a" id={`${id}-a${i}`} role="region">
-                <div className="wdp-text__body">
-                  <PortableBody blocks={it.a} />
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-        {part.after.length ? (
-          <div className="wdp-text__body wdp-cband__col wdp-cfaq__after">
-            <PortableBody blocks={part.after} />
-          </div>
-        ) : null}
-      </div>
-    </section>
-  );
-}
-
 export async function ContentPageView({ page, post, category }: { page: ContentPage; post?: Post; category?: Category }) {
   const [settings, pages] = await Promise.all([getSiteSettings(), getPages()]);
-  const srcHero = find(SOURCE, pages, "pageHero");
-  const insurance = find(SOURCE, pages, "insurance");
-  const help = find(SOURCE, pages, "help");
-  const services = find("", pages, "services");
+  const blocks = siteBlocks(pages);
+  const { answer, intro, parts, faq: ownFaq } = splitBody(page.body);
+  const photos = photosFor(page.title);
+  const related = relatedServices(blocks, page).slice(0, 4);
+  const faq = ownFaq;
+  // The site's own "before you even call" questions when the text has no FAQ of its own (shown, not marked up).
+  const fallbackFaq = !faq && blocks.homeFaq ? blocks.homeFaq : null;
+  const faqs = faqForSchema(faq);
+  const date = niceDate(post?.date);
+  const phone = settings.phone;
+  const call = settings.phoneHref;
+  // A job photo after the 2nd section, and every 3 sections after that.
+  const photoAfter = (i: number) => (i === 1 ? photos.inline.slice(0, 3) : i > 1 && (i - 1) % 3 === 0 ? [photos.inline[((i - 1) / 3 + 2) % photos.inline.length]] : null);
 
-  const heroImage = page.image ?? srcHero?.image;
-  const hero: PageHeroSection = {
-    _type: "pageHero",
-    variant: heroImage ? "default" : "contact",
-    image: heroImage,
-    breadcrumb: [{ label: "Home", href: "/" }, ...(category ? [{ label: category.title, href: `/category/${category.slug}/` }] : []), { label: page.title }],
-    heading: page.title,
-    sub: page.intro ?? "",
-    // The service page's buttons; "Get Help Now" only while the form it jumps to is on the page.
-    buttons: (srcHero?.buttons.length ? srcHero.buttons : [{ label: settings.phone, href: settings.phoneHref, style: "primary" as const, phoneIcon: true }]).filter(
-      (b) => b.href !== "#help" || !!help,
-    ),
-    ticks: srcHero?.ticks ?? [],
-  };
-  // The trust strip without the Google rating badge on these pages.
-  const trustSettings: SiteSettings = { ...settings, trustBadges: settings.trustBadges.filter((b) => !/google/i.test(b)) };
-  const band = insurance ? { ...insurance, lead: insurance.lead.replace(/,?\s*[—–-]?\s*so most homeowners only pay their deductible/i, "") } : null;
-
-  const { opening, parts } = chunks(page.body);
-  const faqIndex = parts.findIndex((p) => faqPart(p));
-  const faq = faqIndex >= 0 ? faqPart(parts[faqIndex]) : null;
-  const textParts = faq ? parts.filter((_, i) => i !== faqIndex) : parts;
-  // The opening text is the first band; the insurance band goes halfway through a long text, else after it.
-  const bands = opening.length ? [opening, ...textParts] : textParts;
-  const bandAt = bands.length >= 4 ? Math.ceil(bands.length / 2) : bands.length;
-
-  const faqs = postFaqs(page.body);
-  const one = (s: Section, n: number) => <Sections sections={[s]} settings={settings} trackPage={page.slug} startIndex={n} />;
   return (
     <SiteShell ttrDesign={TTR_DESIGN}>
       <JsonLd
-        data={breadcrumbSchema([
-          { name: "Home", path: "/" },
-          ...(category ? [{ name: category.title, path: `/category/${category.slug}/` }] : []),
-          { name: page.title, path: `/${page.slug}/` },
-        ])}
+        data={breadcrumbSchema(crumbs(page, category).map((c) => ({ name: c.label, path: c.href ?? `/${page.slug}/` })))}
       />
       {post ? <JsonLd data={articleSchema(post)} /> : null}
       {faqs.length ? <JsonLd data={faqSchema(faqs)} /> : null}
       {customSchemas(page.structuredData).map((data, i) => (
         <JsonLd key={i} data={data} />
       ))}
-      <Sections sections={[hero, { _type: "trust" }]} settings={trustSettings} trackPage={page.slug} />
-      {bands.map((blocks, i) => (
-        <Fragment key={blocks[0]?._key ?? i}>
-          {band && i === bandAt ? one(band, 2) : null}
-          <Band blocks={blocks} id={`cb${i}-h`} paper={i % 2 === 1} className={i === 0 && blocks === opening ? "wdp-cband--lead" : ""} />
-        </Fragment>
-      ))}
-      {band && bandAt === bands.length ? one(band, 2) : null}
-      {services ? one({ ...services, anchor: undefined }, 3) : null}
-      {faq ? <FaqBand part={faq} id="cfaq-h" /> : null}
-      {help ? <div className="wdp-cpage-form">{one(help, 4)}</div> : null}
+
+      <div className="v2a">
+        {/* Hero */}
+        <section className="v2a-hero" aria-labelledby="v2a-title">
+          <div className="v2a-hero__media">
+            <JobPicture photo={photos.hero} sizes="(max-width: 640px) 160px, 100vw" hero preloadHero={false} className="v2a-hero__img" />
+          </div>
+          <div className="v2a-wrap v2a-hero__grid">
+            <div className="v2a-hero__copy">
+              <nav className="v2a-crumbs" aria-label="Breadcrumb">
+                {crumbs(page, category).map((c, i) => (
+                  <Fragment key={i}>
+                    {i ? <span aria-hidden="true">/</span> : null}
+                    {c.href ? <a href={c.href}>{c.label}</a> : <span aria-current="page">{c.label}</span>}
+                  </Fragment>
+                ))}
+              </nav>
+              <p className="v2a-live">
+                <span className="v2a-live__dot" aria-hidden="true" /> 24/7 emergency water damage help
+              </p>
+              <h1 id="v2a-title">{page.title}</h1>
+              {page.intro ? <p className="v2a-hero__intro">{page.intro}</p> : null}
+              <div className="v2a-hero__ctas">
+                <a className="v2a-btn v2a-btn--call" href={call} data-track="click_to_call">
+                  <CallIcon /> Call {phone}
+                </a>
+                {blocks.help ? (
+                  <a className="v2a-btn v2a-btn--ghost" href="#v2a-form">
+                    Tell us what happened
+                  </a>
+                ) : null}
+              </div>
+              <ul className="v2a-ticks">
+                {blocks.ticks.map((t) => (
+                  <li key={t}>
+                    <CheckIcon /> {t}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            {answer ? (
+              <aside className="v2a-answer" aria-label="The short answer">
+                <p className="v2a-answer__label">The short answer</p>
+                <div className="v2a-prose">
+                  <PortableBody blocks={[answer]} />
+                </div>
+                <p className="v2a-answer__by">
+                  Water Damage Pro, {settings.city}, {settings.region}
+                  {date ? <> · Updated {date}</> : null}
+                </p>
+              </aside>
+            ) : null}
+          </div>
+        </section>
+
+        {/* Trust row */}
+        <div className="v2a-trust">
+          <div className="v2a-wrap v2a-trust__in">
+            <span>
+              <ClockIcon /> Open 24/7, every day
+            </span>
+            <span>
+              <ShieldIcon /> {blocks.ticks[0] ?? "IICRC Certified"}
+            </span>
+            <span>
+              <CheckIcon /> {blocks.ticks[2] ?? "Insurance Billed Directly"}
+            </span>
+            <span>
+              <PinIcon /> Based in {settings.city}, {settings.region}
+            </span>
+          </div>
+        </div>
+
+        {/* Text + sticky call card */}
+        <div className="v2a-wrap v2a-main">
+          <article className="v2a-article">
+            {parts.length > 2 ? (
+              <nav className="v2a-toc" aria-label="On this page">
+                <p className="v2a-toc__label">On this page</p>
+                <ol>
+                  {parts.map((p) => (
+                    <li key={p.id}>
+                      <a href={`#${p.id}`}>{p.title}</a>
+                    </li>
+                  ))}
+                  {faq ? (
+                    <li>
+                      <a href="#v2a-faq">{faq.title}</a>
+                    </li>
+                  ) : null}
+                </ol>
+              </nav>
+            ) : null}
+            {intro.length ? (
+              <div className="v2a-prose v2a-intro">
+                <PortableBody blocks={intro} />
+              </div>
+            ) : null}
+            {parts.map((p, i) => {
+              const pics = photoAfter(i);
+              return (
+                <Fragment key={p.id}>
+                  <section className="v2a-part" aria-labelledby={p.id}>
+                    <h2 id={p.id}>{p.title}</h2>
+                    <div className="v2a-prose">
+                      <PortableBody blocks={p.blocks} />
+                    </div>
+                  </section>
+                  {pics && pics.length > 1 ? (
+                    <figure className="v2a-jobs">
+                      <div className="v2a-jobs__grid">
+                        {pics.map((ph) => (
+                          <div key={ph.key} className="v2a-jobs__item">
+                            <JobPicture photo={ph} sizes="(max-width: 760px) 100vw, 260px" />
+                            <span>{ph.caption}</span>
+                          </div>
+                        ))}
+                      </div>
+                      <figcaption>From the Water Damage Pro team&apos;s own photos</figcaption>
+                    </figure>
+                  ) : pics ? (
+                    <figure className="v2a-photo">
+                      <JobPicture photo={pics[0]} sizes="(max-width: 760px) 100vw, 760px" />
+                      <figcaption>{pics[0].caption}</figcaption>
+                    </figure>
+                  ) : null}
+                  {i === Math.min(2, parts.length - 1) ? (
+                    <aside className="v2a-inline-cta" aria-label="Call now">
+                      <div>
+                        <strong>Water still coming in?</strong>
+                        <span>Call now. We&apos;ll walk you through the next steps while our team heads your way.</span>
+                      </div>
+                      <a className="v2a-btn v2a-btn--call" href={call} data-track="click_to_call">
+                        <CallIcon /> {phone}
+                      </a>
+                    </aside>
+                  ) : null}
+                </Fragment>
+              );
+            })}
+          </article>
+
+          <aside className="v2a-side" aria-label="Call Water Damage Pro">
+            <div className="v2a-callcard">
+              <p className="v2a-callcard__live">
+                <span className="v2a-live__dot" aria-hidden="true" /> Crews on call 24/7
+              </p>
+              <p className="v2a-callcard__h">Water in your home right now?</p>
+              <a className="v2a-btn v2a-btn--call v2a-btn--block" href={call} data-track="click_to_call">
+                <CallIcon /> {phone}
+              </a>
+              {blocks.homeFaq?.items[2] ? (
+                <div className="v2a-callcard__now">
+                  <p className="v2a-callcard__sub">{blocks.homeFaq.items[2].question}</p>
+                  <p>{blocks.homeFaq.items[2].answer}</p>
+                </div>
+              ) : null}
+              <ul className="v2a-callcard__list">
+                {blocks.ticks.map((t) => (
+                  <li key={t}>
+                    <CheckIcon /> {t}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            {blocks.reviews?.items[0] ? (
+              <figure className="v2a-sidequote">
+                <p className="v2a-stars" aria-label="5 stars">
+                  ★★★★★
+                </p>
+                <blockquote>{blocks.reviews.items[0].text}</blockquote>
+                <figcaption>
+                  {blocks.reviews.items[0].name}, {blocks.reviews.items[0].meta}
+                </figcaption>
+              </figure>
+            ) : null}
+          </aside>
+        </div>
+
+        {/* Insurance help */}
+        {blocks.insurance ? (
+          <section className="v2a-ins" aria-labelledby="v2a-ins-h">
+            <div className="v2a-wrap v2a-ins__grid">
+              <div className="v2a-ins__photo">
+                <JobPicture photo={photosFor("insurance").hero} sizes="(max-width: 900px) 100vw, 520px" />
+              </div>
+              <div>
+                <p className="v2a-kicker v2a-kicker--light">Insurance help</p>
+                <h2 id="v2a-ins-h">{stripRich(blocks.insurance.heading)}</h2>
+                <p className="v2a-ins__lead">{stripRich(blocks.insurance.lead)}</p>
+                <ol className="v2a-ins__steps">
+                  {blocks.insurance.steps.map((s) => (
+                    <li key={s.label}>
+                      <span>{s.label}</span>
+                      <strong>{s.title}</strong>
+                      <p>{s.text}</p>
+                    </li>
+                  ))}
+                </ol>
+                <p className="v2a-ins__carriers">
+                  {blocks.insurance.carriersLabel} {blocks.insurance.carriers}
+                </p>
+              </div>
+            </div>
+          </section>
+        ) : null}
+
+        {/* Reviews */}
+        {blocks.reviews?.items.length ? (
+          <section className="v2a-reviews" aria-labelledby="v2a-rev-h">
+            <div className="v2a-wrap">
+              <div className="v2a-head">
+                <p className="v2a-kicker">{blocks.reviews.sub}</p>
+                <h2 id="v2a-rev-h">What homeowners say</h2>
+              </div>
+              <div className="v2a-reviews__grid">
+                {blocks.reviews.items.map((r) => (
+                  <figure key={r.name} className="v2a-review">
+                    <p className="v2a-stars" aria-label="5 stars">
+                      ★★★★★
+                    </p>
+                    <blockquote>{r.text}</blockquote>
+                    <figcaption>
+                      <span className="v2a-review__i" aria-hidden="true">
+                        {r.initial}
+                      </span>
+                      <span>
+                        <strong>{r.name}</strong>
+                        <small>{r.meta}</small>
+                      </span>
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            </div>
+          </section>
+        ) : null}
+
+        {/* FAQ */}
+        {faq || fallbackFaq ? (
+          <section className="v2a-faq" id="v2a-faq" aria-labelledby="v2a-faq-h">
+            <div className="v2a-wrap v2a-narrow">
+              <div className="v2a-head">
+                <p className="v2a-kicker">Questions</p>
+                <h2 id="v2a-faq-h">{faq ? faq.title : stripRich(fallbackFaq!.heading ?? "Questions")}</h2>
+              </div>
+              {faq?.before.length ? (
+                <div className="v2a-prose">
+                  <PortableBody blocks={faq.before} />
+                </div>
+              ) : null}
+              <div className="v2a-faq__list">
+                {faq
+                  ? faq.items.map((it, i) => (
+                      <details key={i} className="v2a-qa" open={i === 0}>
+                        <summary>{it.q}</summary>
+                        <div className="v2a-prose">
+                          <PortableBody blocks={it.a} />
+                        </div>
+                      </details>
+                    ))
+                  : fallbackFaq!.items.map((it, i) => (
+                      <details key={i} className="v2a-qa" open={i === 0}>
+                        <summary>{it.question}</summary>
+                        <div className="v2a-prose">
+                          <p>{it.answer}</p>
+                        </div>
+                      </details>
+                    ))}
+              </div>
+              {faq?.after.length ? (
+                <div className="v2a-prose v2a-faq__after">
+                  <PortableBody blocks={faq.after} />
+                </div>
+              ) : null}
+            </div>
+          </section>
+        ) : null}
+
+        {/* Service areas */}
+        {blocks.areas ? (
+          <section className="v2a-areas" aria-labelledby="v2a-areas-h">
+            <div className="v2a-wrap v2a-areas__grid">
+              <div>
+                <p className="v2a-kicker">Service areas</p>
+                <h2 id="v2a-areas-h">On call across VA, DC, MD and the WV Panhandle</h2>
+                <p className="v2a-areas__lead">{stripRich(blocks.areas.lead ?? "").replace(/\s*Tap a city to see it on the map\.?/i, "")}</p>
+                <a className="v2a-btn v2a-btn--call" href={call} data-track="click_to_call">
+                  <CallIcon /> {phone}
+                </a>
+              </div>
+              <div className="v2a-areas__groups">
+                {blocks.areas.groups.map((g) => (
+                  <div key={g.label}>
+                    <p className="v2a-areas__label">{g.label}</p>
+                    <ul>
+                      {g.cities.map((c) => {
+                        const href = areaHref(blocks, c);
+                        return <li key={c}>{href ? <a href={href}>{c}</a> : <span>{c}</span>}</li>;
+                      })}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        ) : null}
+
+        {/* Related services */}
+        {related.length ? (
+          <section className="v2a-related" aria-labelledby="v2a-rel-h">
+            <div className="v2a-wrap">
+              <div className="v2a-head">
+                <p className="v2a-kicker">Related services</p>
+                <h2 id="v2a-rel-h">{stripRich(blocks.services?.heading ?? "Our services")}</h2>
+              </div>
+              <ul className="v2a-related__grid">
+                {related.map((s) => (
+                  <li key={s.href}>
+                    <a href={s.href}>
+                      <span className="v2a-related__icon" aria-hidden="true">
+                        <Icon name={s.icon} />
+                      </span>
+                      <strong>{s.title}</strong>
+                      <span>{stripRich(s.text)}</span>
+                      <em>Learn more</em>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        ) : null}
+
+        {/* The site's form */}
+        {blocks.help ? (
+          <div id="v2a-form" className="v2a-form">
+            <Sections sections={[blocks.help]} settings={settings} trackPage={page.slug} startIndex={7} />
+          </div>
+        ) : null}
+
+        {/* Phones: call bar fixed to the bottom of the screen */}
+        <div className="v2a-mbar">
+          <a href={call} data-track="click_to_call">
+            <CallIcon /> Call 24/7: {phone}
+          </a>
+        </div>
+      </div>
     </SiteShell>
   );
 }

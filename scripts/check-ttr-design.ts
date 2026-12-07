@@ -2,7 +2,7 @@
  * Checks TTR OS's design mark against a running copy of the site (local `next start` or a Vercel preview):
  * - the old site's built-in posts without ttrDesign "v2" keep the old post template and carry no data-ttr-design;
  * - the home page and a service page carry no data-ttr-design;
- * - every page the TTR OS template renders (published TTR OS pages and posts) carries data-ttr-design="wdp-v1".
+ * - every page the TTR OS template renders (published TTR OS pages and posts) carries data-ttr-design="wdp-v2".
  *
  *   npm run check-ttr-design -- http://localhost:3000
  *   npm run check-ttr-design -- https://<preview host>
@@ -12,7 +12,7 @@
 import { fallbackPosts } from "../lib/data/posts.ts";
 
 const base = (process.argv[2] || "http://localhost:3000").replace(/\/$/, "");
-const MARK = 'data-ttr-design="wdp-v1"';
+const MARK = 'data-ttr-design="wdp-v2"';
 const { dataset, projectId, apiVersion } = await import("../sanity/env.ts");
 
 async function html(path: string): Promise<string> {
