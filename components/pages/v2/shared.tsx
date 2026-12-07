@@ -214,8 +214,10 @@ export function relatedServices(blocks: SiteBlocks, page: ContentPage) {
   return [...items].sort((a, b) => score(b.title) - score(a.title));
 }
 
+/** Home › (the post's category) › the page. "Uncategorized" is left out: it is WordPress's default bucket, not a real section. */
 export function crumbs(page: ContentPage, category?: Category) {
-  return [{ label: "Home", href: "/" }, ...(category ? [{ label: category.title, href: `/category/${category.slug}/` }] : []), { label: page.title }];
+  const cat = category && category.slug !== "uncategorized" ? category : undefined;
+  return [{ label: "Home", href: "/" }, ...(cat ? [{ label: cat.title, href: `/category/${cat.slug}/` }] : []), { label: page.title }];
 }
 
 /** "December 2, 2026" from a post date. */
