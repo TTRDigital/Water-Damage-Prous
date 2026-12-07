@@ -31,6 +31,8 @@ import { HeroSlides } from "@/components/sections/HeroSlides";
 import { mapEmbedUrl } from "@/lib/maps";
 import { statement } from "@/lib/text";
 import { getWidgetReviews } from "@/lib/reviews";
+import { photo } from "@/lib/photos";
+import { photosFor } from "@/lib/sectionPhotos";
 
 /*
  * The page sections, each a CMS section type (lib/types.ts), drawn by the design system
@@ -81,6 +83,13 @@ function Head({ s, id }: { s: { kicker?: string; heading?: string; intro?: strin
 
 /* ---------- Heroes ---------- */
 
+/** Design only: the water line at the bottom of the photo heroes (two identical periods, so it can glide). */
+const Wave = () => (
+  <svg className="wdp-wave" viewBox="0 0 2880 90" preserveAspectRatio="none" aria-hidden="true" data-design="wave" focusable="false">
+    <path d="M0 45 C180 5 540 5 720 45 C900 85 1260 85 1440 45 C1620 5 1980 5 2160 45 C2340 85 2700 85 2880 45 V90 H0 Z" />
+  </svg>
+);
+
 function HomeHero({ s }: { s: HomeHeroSection }) {
   return (
     <section className="wdp-hero" aria-label={s.ariaLabel}>
@@ -125,6 +134,7 @@ function HomeHero({ s }: { s: HomeHeroSection }) {
           ))}
         </div>
       ) : null}
+      <Wave />
     </section>
   );
 }
@@ -180,6 +190,7 @@ function PageHero({ s, ctx }: { s: PageHeroSection; ctx: Ctx }) {
           </div>
         ) : null}
       </div>
+      {s.image && s.variant !== "contact" ? <Wave /> : null}
     </section>
   );
 }
@@ -301,6 +312,10 @@ function Stats({ s }: { s: StatsSection }) {
 function Help({ s, ctx }: { s: HelpSection; ctx: Ctx }) {
   return (
     <section className="wdp-help" id={s.anchor ?? "help"} aria-labelledby="wdp-help-heading">
+      {/* The crew arriving at night: "we respond fast, day or night". */}
+      <div className="wdp-help__media" aria-hidden="true">
+        <Photo img={photo("night-van", { sizes: "(max-width:900px) 100vw, 60vw", alt: "" })} sizes="60vw" />
+      </div>
       <div className="wdp-container wdp-help__grid">
         <div>
           {s.kicker ? <p className="wdp-kicker">{s.kicker}</p> : null}
@@ -330,30 +345,92 @@ function Help({ s, ctx }: { s: HelpSection; ctx: Ctx }) {
 
 function Services({ s, ctx }: { s: ServicesSection; ctx: Ctx }) {
   const id = `s${ctx.index}-h`;
+  // A "why choose us" list (no links, e.g. About) is a checklist; services (with or without links) get photos.
+  if (!s.items.some((it) => it.href) && /why|trust|choose/i.test(`${s.kicker ?? ""} ${s.heading ?? ""}`)) return <Why s={s} id={id} />;
+  const pics = photosFor(
+    s.items.map((it) => it.title),
+    "(max-width:900px) 100vw, 46vw",
+  );
   return (
     <section className="wdp-services wdp-section" id={s.anchor} aria-labelledby={id} style={paper(s)}>
       <div className="wdp-container">
         <Head s={s} id={id} />
-        <div className="wdp-svc-grid">
-          {s.items.map((it, i) => (
-            <article key={i} className="wdp-svc">
-              <span className="wdp-svc__ico" aria-hidden="true">
-                <Icon name={it.icon} />
-              </span>
-              <h3>{it.title}</h3>
-              <p>
-                <Rich text={it.text} />
-              </p>
-              {it.more ? (
-                <span className="wdp-svc__more" aria-hidden="true">
-                  {it.more}
+        {/* Each service with its own photo: on phones above the service, on wide screens in one frame that follows the list. */}
+        <div className="wdp-flow">
+          <div className="wdp-flow__list">
+            {s.items.map((it, i) => (
+              <article key={i} className="wdp-svc" data-i={i}>
+                <div className="wdp-svc__pic">
+                  <Photo img={pics[i]} sizes="100vw" />
+                </div>
+                <span className="wdp-svc__n" aria-hidden="true" data-design="number">
+                  {String(i + 1).padStart(2, "0")}
                 </span>
-              ) : null}
-              {it.href ? (
-                <a className="wdp-svc__link" href={it.href}>
-                  <span>{it.linkLabel ?? it.title}</span>
-                </a>
-              ) : null}
+                <div className="wdp-svc__body">
+                  <h3>{it.title}</h3>
+                  <p>
+                    <Rich text={it.text} />
+                  </p>
+                  {it.more ? (
+                    <span className="wdp-svc__more" aria-hidden="true">
+                      {it.more}
+                    </span>
+                  ) : null}
+                </div>
+                <span className="wdp-svc__ico" aria-hidden="true">
+                  <Icon name={it.icon} />
+                </span>
+                {it.href ? (
+                  <a className="wdp-svc__link" href={it.href}>
+                    <span>{it.linkLabel ?? it.title}</span>
+                  </a>
+                ) : null}
+              </article>
+            ))}
+          </div>
+          <div className="wdp-flow__stage" aria-hidden="true">
+            {pics.map((p, i) => (
+              <div key={i} className="wdp-flow__pic" data-i={i} data-active={i === 0 ? "true" : "false"}>
+                <Photo img={{ ...p, alt: "" }} sizes="46vw" />
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** "Why choose us": the reasons as a checklist that ticks as you read it, with a ring counting them. */
+function Why({ s, id }: { s: ServicesSection; id: string }) {
+  const n = s.items.length;
+  return (
+    <section className="wdp-why wdp-section" id={s.anchor} aria-labelledby={id}>
+      <div className="wdp-container wdp-why__grid">
+        <div className="wdp-why__side">
+          <Head s={s} id={id} />
+          <div className="wdp-why__ring" aria-hidden="true" data-design="ring" style={{ "--n": n } as CSSProperties}>
+            <svg viewBox="0 0 120 120" focusable="false">
+              <circle cx="60" cy="60" r="54" />
+              <circle className="wdp-why__arc" cx="60" cy="60" r="54" pathLength={100} />
+            </svg>
+            <span>
+              <b className="wdp-why__count">{String(n).padStart(2, "0")}</b>/{String(n).padStart(2, "0")}
+            </span>
+          </div>
+        </div>
+        <div className="wdp-why__list">
+          {s.items.map((it, i) => (
+            <article key={i} className="wdp-why__item" data-i={i}>
+              <span className="wdp-why__tick" aria-hidden="true">
+                <CheckIcon />
+              </span>
+              <div>
+                <h3>{it.title}</h3>
+                <p>
+                  <Rich text={it.text} />
+                </p>
+              </div>
             </article>
           ))}
         </div>
@@ -365,18 +442,23 @@ function Services({ s, ctx }: { s: ServicesSection; ctx: Ctx }) {
 function Projects({ s, ctx }: { s: ProjectsSection; ctx: Ctx }) {
   const id = `s${ctx.index}-h`;
   return (
-    <section className="wdp-projects wdp-section" id={s.anchor} aria-labelledby={id} style={paper(s)}>
+    <section className="wdp-projects wdp-section" id={s.anchor} aria-labelledby={id}>
       <div className="wdp-container">
         <Head s={s} id={id} />
-        <div className="wdp-proj-grid">
+        {/* Wide screens: panels that open on hover or focus (the open one shows its story). Phones: a swipe rail. */}
+        <div className="wdp-panels">
           {s.items.map((it, i) => (
-            <article key={i} className="wdp-project">
+            <article key={i} className="wdp-project" data-active={i === 0 ? "true" : "false"} tabIndex={0}>
               <div className="wdp-project__img">
-                <Photo img={it.image} sizes="(max-width:600px) 100vw, (max-width:900px) 50vw, 400px" />
+                <Photo img={it.image} sizes="(max-width:900px) 86vw, 60vw" />
                 <div className="wdp-project__glass">
                   <span className="wdp-project__badge">{it.badge}</span>
                 </div>
               </div>
+              <span className="wdp-project__tab" aria-hidden="true" data-design="tab">
+                <b>{String(i + 1).padStart(2, "0")}</b>
+                {it.title}
+              </span>
               <div className="wdp-project__body">
                 <h3>{it.title}</h3>
                 <p>{it.text}</p>
@@ -422,18 +504,37 @@ function Causes({ s, ctx }: { s: CausesSection; ctx: Ctx }) {
 
 function Steps({ s, ctx }: { s: StepsSection; ctx: Ctx }) {
   const id = `s${ctx.index}-h`;
+  const pics = photosFor(
+    s.items.map((it) => it.title),
+    "(max-width:900px) 100vw, 44vw",
+  );
   return (
-    <section className="wdp-section" id={s.anchor} aria-labelledby={id} style={paper(s)}>
+    <section className="wdp-section wdp-process" id={s.anchor} aria-labelledby={id} style={paper(s)}>
       <div className="wdp-container">
         <Head s={s} id={id} />
-        <div className="wdp-steps" style={s.columns === 4 ? { gridTemplateColumns: "repeat(4,1fr)" } : undefined}>
-          {s.items.map((it, i) => (
-            <div key={i} className="wdp-step">
-              <div className="wdp-step__n">{i + 1}</div>
-              <h3>{it.title}</h3>
-              <p>{it.text}</p>
-            </div>
-          ))}
+        {/* The steps as a numbered timeline; each step's photo shows beside it (wide screens) or with it (phones). */}
+        <div className="wdp-flow wdp-flow--steps">
+          <div className="wdp-flow__list wdp-steps">
+            {s.items.map((it, i) => (
+              <div key={i} className="wdp-step" data-i={i}>
+                <div className="wdp-step__thumb" aria-hidden="true">
+                  <Photo img={{ ...pics[i], alt: "" }} sizes="96px" />
+                </div>
+                <div className="wdp-step__n">{i + 1}</div>
+                <div className="wdp-step__body">
+                  <h3>{it.title}</h3>
+                  <p>{it.text}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="wdp-flow__stage" aria-hidden="true">
+            {pics.map((p, i) => (
+              <div key={i} className="wdp-flow__pic" data-i={i} data-active={i === 0 ? "true" : "false"}>
+                <Photo img={{ ...p, alt: "" }} sizes="44vw" />
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
@@ -511,6 +612,10 @@ function Insurance({ s, ctx }: { s: InsuranceSection; ctx: Ctx }) {
   return (
     <section className="wdp-insurance" id={s.anchor} aria-labelledby={id}>
       <div className="wdp-container wdp-insurance__in">
+        {/* Going over the claim with the homeowner: "we work with all insurance companies". */}
+        <div className="wdp-insurance__media">
+          <Photo img={photo("consult", { sizes: "(max-width:900px) 100vw, 40vw" })} sizes="40vw" />
+        </div>
         <h2 id={id} className={statement(s.heading)}>
           <Rich text={s.heading} />
         </h2>

@@ -155,6 +155,74 @@ export function SiteScripts() {
     });
 
     /*
+     * Services and process steps ("flow"): the item crossing the middle of the screen (or hovered, or focused)
+     * is the one being read; its photo shows in the frame beside the list (wide screens).
+     */
+    document.querySelectorAll<HTMLElement>(".wdp-flow").forEach((flow) => {
+      const items = Array.from(flow.querySelectorAll<HTMLElement>(".wdp-flow__list > [data-i]"));
+      const pics = Array.from(flow.querySelectorAll<HTMLElement>(".wdp-flow__pic"));
+      if (!items.length || !pics.length) return;
+      let current = -1;
+      const set = (i: number) => {
+        if (i < 0 || i === current) return;
+        current = i;
+        items.forEach((el, k) => el.classList.toggle("is-active", k === i));
+        pics.forEach((p, k) => (p.dataset.active = k === i ? "true" : "false"));
+      };
+      flow.classList.add("is-live");
+      set(0);
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) if (e.isIntersecting) set(items.indexOf(e.target as HTMLElement));
+        },
+        { rootMargin: "-45% 0px -50% 0px" },
+      );
+      items.forEach((el, k) => {
+        io.observe(el);
+        el.addEventListener("mouseenter", () => set(k));
+        el.addEventListener("focusin", () => set(k));
+      });
+      cleanups.push(() => io.disconnect());
+    });
+
+    /* "Why choose us": the reasons tick as they are read; the ring counts them. */
+    document.querySelectorAll<HTMLElement>(".wdp-why").forEach((why) => {
+      const items = Array.from(why.querySelectorAll<HTMLElement>(".wdp-why__item"));
+      const ring = why.querySelector<HTMLElement>(".wdp-why__ring");
+      const count = why.querySelector<HTMLElement>(".wdp-why__count");
+      if (!items.length || !ring) return;
+      const set = (i: number) => {
+        items.forEach((el, k) => {
+          el.classList.toggle("is-done", k <= i);
+          el.classList.toggle("is-current", k === i);
+        });
+        ring.style.setProperty("--p", String((i + 1) / items.length));
+        if (count) count.textContent = String(i + 1).padStart(2, "0");
+      };
+      why.classList.add("is-live");
+      set(0);
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) if (e.isIntersecting) set(items.indexOf(e.target as HTMLElement));
+        },
+        { rootMargin: "-40% 0px -50% 0px" },
+      );
+      items.forEach((el) => io.observe(el));
+      cleanups.push(() => io.disconnect());
+    });
+
+    /* Recent projects (wide screens): a panel opens on hover, focus or tap. */
+    document.querySelectorAll<HTMLElement>(".wdp-panels").forEach((wrap) => {
+      const panels = Array.from(wrap.querySelectorAll<HTMLElement>(".wdp-project"));
+      const open = (p: HTMLElement) => panels.forEach((x) => (x.dataset.active = x === p ? "true" : "false"));
+      panels.forEach((p) => {
+        p.addEventListener("mouseenter", () => open(p));
+        p.addEventListener("focus", () => open(p));
+        p.addEventListener("click", () => open(p));
+      });
+    });
+
+    /*
      * Motion, below the first screen only, and never on anything a visitor acts on: a form, a button,
      * a phone link or any link is on screen from the first frame (a panicking visitor never waits for
      * a call action). Without JS or with reduced motion everything is simply there.
@@ -237,19 +305,19 @@ export function SiteScripts() {
         });
       };
       pick(".wdp-section-head", ["wdp-reveal", "wdp-reveal--head"], false);
-      pick(".wdp-project__img, .wdp-split__img, .wdp-capacity__media", ["wdp-reveal", "wdp-reveal--photo"], false);
+      pick(".wdp-split__img, .wdp-capacity__media, .wdp-insurance__media, .wdp-flow__stage", ["wdp-reveal", "wdp-reveal--photo"], false);
       pick(
         [
-          ".wdp-benefit, .wdp-rev, .wdp-istep, .wdp-step, .wdp-cause, .wdp-cstat, .wdp-abstat, .wdp-proof__item",
+          ".wdp-benefit, .wdp-rev, .wdp-istep, .wdp-step, .wdp-cause, .wdp-cstat, .wdp-abstat, .wdp-proof__item, .wdp-why__item",
           ".wdp-cover2__head, .wdp-cover2__list li, .wdp-help__ticks li, .wdp-help .wdp-kicker, .wdp-help h2, .wdp-help__lead",
-          ".wdp-project__body, .wdp-insurance h2, .wdp-insurance__lead, .wdp-insurance__carriers, .wdp-reviews__head",
+          ".wdp-insurance h2, .wdp-insurance__lead, .wdp-insurance__carriers, .wdp-reviews__intro",
           ".wdp-split__body > *, .wdp-capacity__body > :not(.wdp-capacity__stats), .wdp-footer__top h2",
         ].join(", "),
         ["wdp-reveal"],
         true,
-        ".wdp-section-head, .wdp-project__img, .wdp-split__img, .wdp-capacity__media",
+        ".wdp-section-head, .wdp-split__img, .wdp-capacity__media, .wdp-insurance__media, .wdp-flow__stage",
       );
-      pick(".wdp-benefits__grid, .wdp-svc-grid, .wdp-causes, .wdp-cmethods, .wdp-steps, .wdp-insurance__steps", ["wdp-stage"], false, "", true);
+      pick(".wdp-benefits__grid, .wdp-causes, .wdp-cmethods, .wdp-steps, .wdp-insurance__steps", ["wdp-stage"], false, "", true);
       document.querySelectorAll<HTMLElement>(".wdp-proof__num, .wdp-abstat b, .wdp-cstat b, .wdp-reviews__big").forEach((el) => {
         if (el.getBoundingClientRect().top > fold * 0.95) jobs.push({ el, count: true });
       });
@@ -277,26 +345,6 @@ export function SiteScripts() {
         row.appendChild(track);
         row.classList.add("is-marquee");
       });
-
-      /* Recent projects stack as you scroll: each panel settles back as the next one slides over it. */
-      const stack = Array.from(document.querySelectorAll<HTMLElement>(".wdp-proj-grid > .wdp-project"));
-      if (stack.length > 1) {
-        let raf = 0;
-        const update = () => {
-          raf = 0;
-          const rects = stack.map((el) => el.getBoundingClientRect());
-          stack.forEach((el, i) => {
-            const next = rects[i + 1];
-            const p = next ? Math.min(1, Math.max(0, 1 - (next.top - rects[i].top) / rects[i].height)) : 0;
-            el.style.setProperty("--stack", p.toFixed(3));
-          });
-        };
-        const onScroll = () => {
-          if (!raf) raf = requestAnimationFrame(update);
-        };
-        window.addEventListener("scroll", onScroll, { passive: true });
-        cleanups.push(() => window.removeEventListener("scroll", onScroll));
-      }
     }
 
     return () => cleanups.forEach((c) => c());

@@ -7,7 +7,7 @@
  */
 export type Picture = { webp?: string; webpSizes?: string; srcset?: string; sizes?: string; loading?: "lazy" | "eager"; fetchPriority?: "high" | "low" | "auto"; decoding?: "async" | "sync" | "auto" };
 
-export type Img = { src: string; alt: string; width: number; height: number; picture?: Picture };
+export type Img = { src: string; alt: string; width: number; height: number; picture?: Picture; /** The media-library file this photo replaced (lib/photos.ts): Sanity's seeded copy of that file maps here. */ was?: string };
 export type Link = { label: string; href: string };
 export type Seo = { title: string; description: string; noIndex?: boolean; image?: Img };
 
