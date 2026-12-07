@@ -29,6 +29,9 @@ import { JsonLd } from "@/components/ui/JsonLd";
  */
 
 /** A TTR OS post as a new page: same title, text, photo and SEO; it keeps its BlogPosting data and category crumb. */
+/** The mark TTR OS's design check looks for: only pages this template renders carry it. */
+export const TTR_DESIGN = "wdp-v1";
+
 export function postAsPage(post: Post): ContentPage {
   return { slug: post.slug, title: post.title, body: post.body, ...(post.image ? { image: post.image } : {}), seo: post.seo };
 }
@@ -171,7 +174,7 @@ export async function ContentPageView({ page, post, category }: { page: ContentP
   const faqs = postFaqs(page.body);
   const one = (s: Section, n: number) => <Sections sections={[s]} settings={settings} trackPage={page.slug} startIndex={n} />;
   return (
-    <SiteShell>
+    <SiteShell ttrDesign={TTR_DESIGN}>
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },

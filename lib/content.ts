@@ -131,7 +131,7 @@ const blankPost: Post = { slug: "", title: "", date: "", category: "uncategorize
 
 export const getPosts = cache(async (): Promise<Post[]> => {
   const cms = await sanityFetch<Partial<Post>[]>(
-    `*[_type == "post" && defined(slug)]{ "slug": slug.current, title, date, "category": category->slug.current, excerpt, "image": image${IMG}, ${BODY}, css, comments, wpId, ${SEO} }`,
+    `*[_type == "post" && defined(slug)]{ "slug": slug.current, title, date, "category": category->slug.current, excerpt, "image": image${IMG}, ${BODY}, css, comments, wpId, ttrDesign, ${SEO} }`,
     {},
     ["post"],
   );
@@ -149,6 +149,15 @@ export const getPosts = cache(async (): Promise<Post[]> => {
  */
 export function isOldSitePost(slug: string): boolean {
   return fallbackPosts.some((p) => p.slug === slug);
+}
+
+/**
+ * True when a post shows in the new content page design: every post TTR OS made, and an old site post
+ * once TTR OS has set its hidden `ttrDesign` field to "v2" (an approved rewrite, published from Sanity).
+ * Old site posts without it keep the old post template.
+ */
+export function usesNewDesign(post: Pick<Post, "slug" | "ttrDesign">): boolean {
+  return post.ttrDesign === "v2" || !isOldSitePost(post.slug);
 }
 
 export const getCategories = cache(async (): Promise<Category[]> => {

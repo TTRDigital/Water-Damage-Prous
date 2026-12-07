@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getCategories, getContentPages, getPages, getPosts, getTextPages, isOldSitePost } from "@/lib/content";
+import { getCategories, getContentPages, getPages, getPosts, getTextPages, usesNewDesign } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 import { articleSchema, breadcrumbSchema, faqSchema, postFaqs } from "@/lib/schema";
 import { SectionPage, pageImage } from "@/components/pages/SectionPage";
@@ -72,8 +72,8 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
     const { post } = r;
     const categories = await getCategories();
     const cat = categories.find((c) => c.slug === post.category);
-    // A post TTR OS made uses the new-page design; the old site's own posts keep the old post template.
-    if (!isOldSitePost(post.slug)) return <ContentPageView page={postAsPage(post)} post={post} category={cat} />;
+    // A post TTR OS made, or an old one TTR OS marked (ttrDesign "v2"), uses the new-page design; the old site's other posts keep the old post template.
+    if (usesNewDesign(post)) return <ContentPageView page={postAsPage(post)} post={post} category={cat} />;
     const faqs = postFaqs(post.body);
     const id = post.wpId ? `post-${post.wpId} ` : "";
     return (

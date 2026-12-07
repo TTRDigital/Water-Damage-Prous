@@ -212,6 +212,8 @@ export type Post = {
   comments?: boolean;
   /** WordPress post ID: the old page's post-<id> classes and the comment form's post ID. */
   wpId?: number;
+  /** Set by TTR OS ("v2", hidden in the Studio): this post shows in the new content page design, even an old site post. */
+  ttrDesign?: string;
   seo: Seo;
 };
 
