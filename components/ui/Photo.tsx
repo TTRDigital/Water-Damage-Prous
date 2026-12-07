@@ -28,6 +28,7 @@ export function Photo({ img, sizes, hero = false, className }: { img: Img; sizes
       <img
         alt={img.alt}
         className={className}
+        style={img.pos ? { objectPosition: img.pos } : undefined}
         decoding={p.decoding}
         fetchPriority={p.fetchPriority}
         height={img.height}
@@ -55,6 +56,7 @@ export function Photo({ img, sizes, hero = false, className }: { img: Img; sizes
       height={img.height}
       sizes={sizes}
       className={className}
+      style={img.pos ? { objectPosition: img.pos } : undefined}
       preload={hero}
       loading={hero ? undefined : "lazy"}
       fetchPriority={hero ? "high" : undefined}

@@ -32,7 +32,7 @@ import { mapEmbedUrl } from "@/lib/maps";
 import { statement } from "@/lib/text";
 import { getWidgetReviews } from "@/lib/reviews";
 import { photo } from "@/lib/photos";
-import { photosFor } from "@/lib/sectionPhotos";
+import { photoKeysFor, photosFor } from "@/lib/sectionPhotos";
 
 /*
  * The page sections, each a CMS section type (lib/types.ts), drawn by the design system
@@ -357,7 +357,7 @@ function Services({ s, ctx }: { s: ServicesSection; ctx: Ctx }) {
   if (!s.items.some((it) => it.href) && /why|trust|choose/i.test(`${s.kicker ?? ""} ${s.heading ?? ""}`)) return <Why s={s} id={id} />;
   const pics = photosFor(
     s.items.map((it) => it.title),
-    "(max-width:1300px) 100vw, 1240px",
+    "(max-width:767px) 200vw, (max-width:1300px) 100vw, 1240px",
   );
   return (
     <section className="wdp-services wdp-section" id={s.anchor} aria-labelledby={id}>
@@ -368,7 +368,7 @@ function Services({ s, ctx }: { s: ServicesSection; ctx: Ctx }) {
           {s.items.map((it, i) => (
             <li key={i} className="wdp-stack__item" style={{ "--i": i } as CSSProperties}>
               <article className="wdp-card">
-                <Photo img={pics[i]} sizes="(max-width:1300px) 100vw, 1240px" />
+                <Photo img={pics[i]} sizes="(max-width:767px) 200vw, (max-width:1300px) 100vw, 1240px" />
                 <div className="wdp-card__in">
                   <div className="wdp-card__title">
                     <span className="wdp-card__bar" aria-hidden="true" />
@@ -505,10 +505,8 @@ function Causes({ s, ctx }: { s: CausesSection; ctx: Ctx }) {
 
 function Steps({ s, ctx }: { s: StepsSection; ctx: Ctx }) {
   const id = `s${ctx.index}-h`;
-  const pics = photosFor(
-    s.items.map((it) => it.title),
-    "(max-width:900px) 100vw, 44vw",
-  );
+  const keys = photoKeysFor(s.items.map((it) => it.title));
+  const pics = keys.map((k) => photo(k, { sizes: "(max-width:900px) 100vw, 44vw" }));
   return (
     <section className="wdp-section wdp-process" id={s.anchor} aria-labelledby={id} style={paper(s)}>
       <div className="wdp-container">
@@ -519,7 +517,7 @@ function Steps({ s, ctx }: { s: StepsSection; ctx: Ctx }) {
             {s.items.map((it, i) => (
               <div key={i} className="wdp-step" data-i={i}>
                 <div className="wdp-step__thumb" aria-hidden="true">
-                  <Photo img={{ ...pics[i], alt: "" }} sizes="96px" />
+                  <Photo img={photo(keys[i], { sizes: "84px", alt: "" })} sizes="84px" />
                 </div>
                 <div className="wdp-step__n">{i + 1}</div>
                 <div className="wdp-step__body">

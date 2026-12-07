@@ -132,21 +132,38 @@ export function SiteScripts() {
     document.querySelectorAll<HTMLElement>(".wdp-revrail").forEach((rail) => {
       rail.classList.add("js-clamp");
       const cards = Array.from(rail.querySelectorAll<HTMLElement>(".wdp-rev"));
-      // Measure all, then show the buttons (no layout per card).
-      const long = cards.map((c) => {
-        const p = c.querySelector<HTMLElement>(".wdp-rev__text");
-        return !!p && p.scrollHeight > p.clientHeight + 2;
-      });
-      cards.forEach((card, i) => {
+      cards.forEach((card) => {
         const btn = card.querySelector<HTMLButtonElement>(".wdp-rev__more");
-        if (!btn || !long[i]) return;
-        btn.hidden = false;
-        btn.addEventListener("click", () => {
+        btn?.addEventListener("click", () => {
           const open = card.classList.toggle("is-open");
           btn.setAttribute("aria-expanded", open ? "true" : "false");
           btn.textContent = (open ? btn.dataset.less : btn.dataset.more) ?? btn.textContent;
         });
       });
+      // Which reviews are cut short depends on the width and the font: measure all, then show their buttons
+      // (no layout per card); again once the fonts are in and when the width changes. An open review stays open.
+      const measure = () => {
+        const long = cards.map((c) => {
+          if (c.classList.contains("is-open")) return true;
+          const p = c.querySelector<HTMLElement>(".wdp-rev__text");
+          return !!p && p.scrollHeight > p.clientHeight + 2;
+        });
+        cards.forEach((card, i) => {
+          const btn = card.querySelector<HTMLButtonElement>(".wdp-rev__more");
+          if (btn) btn.hidden = !long[i];
+        });
+      };
+      measure();
+      document.fonts?.ready.then(measure);
+      let w = window.innerWidth;
+      const onResize = () => {
+        if (window.innerWidth !== w) {
+          w = window.innerWidth;
+          measure();
+        }
+      };
+      window.addEventListener("resize", onResize);
+      cleanups.push(() => window.removeEventListener("resize", onResize));
     });
 
     /* Swipe strips on phones (benefits, reviews) hold nothing focusable: make them reachable by keyboard. */

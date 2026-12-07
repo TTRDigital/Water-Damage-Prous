@@ -26,7 +26,8 @@ export const fallbackPages: Page[] = [
               "decoding": "async"
             },
             "label": "Flood damage",
-            "was": "hero-flood-1448.jpg"
+            "was": "hero-flood-1448.jpg",
+            "pos": "50% 45%"
           },
           {
             "src": "/images/uploads/2026/12/wdp-fire-house-2400.jpg",
@@ -42,7 +43,8 @@ export const fallbackPages: Page[] = [
               "decoding": "async"
             },
             "label": "Fire damage",
-            "was": "hero-fire-1448.jpg"
+            "was": "hero-fire-1448.jpg",
+            "pos": "60% 45%"
           },
           {
             "src": "/images/uploads/2026/12/wdp-storm-tree-2400.jpg",
@@ -58,7 +60,8 @@ export const fallbackPages: Page[] = [
               "decoding": "async"
             },
             "label": "Storm damage",
-            "was": "hero-storm-1448.jpg"
+            "was": "hero-storm-1448.jpg",
+            "pos": "40% 50%"
           }
         ],
         "eyebrow": "⚡ 24/7 Emergency · IICRC Certified",
@@ -250,7 +253,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -275,7 +279,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
             "location": "Alexandria, VA",
@@ -300,7 +305,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
             "location": "Fairfax, VA",
@@ -468,7 +474,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-about-1448.jpg"
+          "was": "phero-about-1448.jpg",
+          "pos": "50% 70%"
         },
         "breadcrumb": [
           {
@@ -554,7 +561,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "team-760.jpg"
+          "was": "team-760.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -967,7 +975,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -1057,7 +1066,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "50% 45%"
         }
       },
       {
@@ -1202,7 +1212,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -1227,7 +1238,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
             "location": "Alexandria, VA",
@@ -1252,7 +1264,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
             "location": "Fairfax, VA",
@@ -1420,7 +1433,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-extract-1448.jpg"
+          "was": "phero-extract-1448.jpg",
+          "pos": "40% 50%"
         },
         "breadcrumb": [
           {
@@ -1510,7 +1524,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-extract-1448.jpg"
+          "was": "split-extract-1448.jpg",
+          "pos": "35% 50%"
         }
       },
       {
@@ -1655,7 +1670,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -1680,7 +1696,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
             "location": "Alexandria, VA",
@@ -1705,7 +1722,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
             "location": "Fairfax, VA",
@@ -1873,7 +1891,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-fire-1448.jpg"
+          "was": "phero-fire-1448.jpg",
+          "pos": "60% 45%"
         },
         "breadcrumb": [
           {
@@ -1963,7 +1982,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-fire-1448.jpg"
+          "was": "split-fire-1448.jpg",
+          "pos": "55% 45%"
         }
       },
       {
@@ -2108,7 +2128,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -2133,7 +2154,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
             "location": "Alexandria, VA",
@@ -2158,7 +2180,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
             "location": "Fairfax, VA",
@@ -2326,7 +2349,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-storm-1448.jpg"
+          "was": "phero-storm-1448.jpg",
+          "pos": "40% 50%"
         },
         "breadcrumb": [
           {
@@ -2416,7 +2440,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-storm-1448.jpg"
+          "was": "split-storm-1448.jpg",
+          "pos": "30% 60%"
         }
       },
       {
@@ -2561,7 +2586,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -2586,7 +2612,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
             "location": "Alexandria, VA",
@@ -2611,7 +2638,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
             "location": "Fairfax, VA",
@@ -2779,7 +2807,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-commercial-1448.jpg"
+          "was": "phero-commercial-1448.jpg",
+          "pos": "40% 60%"
         },
         "breadcrumb": [
           {
@@ -2869,7 +2898,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-commercial-1448.jpg"
+          "was": "split-commercial-1448.jpg",
+          "pos": "25% 55%"
         }
       },
       {
@@ -2925,7 +2955,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "capacity-fleet-1200.jpg"
+          "was": "capacity-fleet-1200.jpg",
+          "pos": "50% 60%"
         },
         "kicker": "Built for Big Jobs",
         "heading": "Equipment and crews to dry an entire building.",
@@ -3060,7 +3091,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-comm-1-800.jpg"
+              "was": "proj-comm-1-800.jpg",
+              "pos": "50% 60%"
             },
             "badge": "Office · Water Loss",
             "location": "Tysons, VA",
@@ -3085,7 +3117,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-comm-2-800.jpg"
+              "was": "proj-comm-2-800.jpg",
+              "pos": "50% 60%"
             },
             "badge": "Warehouse · Large Loss",
             "location": "Sterling, VA",
@@ -3110,7 +3143,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-comm-3-800.jpg"
+              "was": "proj-comm-3-800.jpg",
+              "pos": "40% 60%"
             },
             "badge": "Corporate Office · Reopened",
             "location": "Reston, VA",
@@ -3278,7 +3312,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-emergency-1448.jpg"
+          "was": "phero-emergency-1448.jpg",
+          "pos": "78% 60%"
         },
         "breadcrumb": [
           {
@@ -3368,7 +3403,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-emergency-1448.jpg"
+          "was": "split-emergency-1448.jpg",
+          "pos": "40% 50%"
         }
       },
       {
@@ -3628,7 +3664,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-insurance-1448.jpg"
+          "was": "phero-insurance-1448.jpg",
+          "pos": "62% 45%"
         },
         "breadcrumb": [
           {
@@ -3718,7 +3755,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-insurance-1448.jpg"
+          "was": "split-insurance-1448.jpg",
+          "pos": "50% 40%"
         }
       },
       {
@@ -3982,7 +4020,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-sewage-1448.jpg"
+          "was": "phero-sewage-1448.jpg",
+          "pos": "45% 50%"
         },
         "breadcrumb": [
           {
@@ -4072,7 +4111,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-sewage-1448.jpg"
+          "was": "split-sewage-1448.jpg",
+          "pos": "25% 55%"
         }
       },
       {
@@ -4217,7 +4257,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -4242,7 +4283,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
             "location": "Alexandria, VA",
@@ -4267,7 +4309,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
             "location": "Fairfax, VA",
@@ -4435,7 +4478,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -4525,7 +4569,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -4683,7 +4728,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Vienna, VA",
@@ -4708,7 +4754,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Oakton, VA",
@@ -4733,7 +4780,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Dunn Loring, VA",
@@ -4882,7 +4930,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -4972,7 +5021,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -5130,7 +5180,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -5155,7 +5206,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Tysons, VA",
@@ -5180,7 +5232,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Falls Church, VA",
@@ -5335,7 +5388,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -5425,7 +5479,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -5583,7 +5638,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Tysons, VA",
@@ -5608,7 +5664,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "McLean, VA",
@@ -5633,7 +5690,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Vienna, VA",
@@ -5788,7 +5846,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -5878,7 +5937,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -6036,7 +6096,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Falls Church, VA",
@@ -6061,7 +6122,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Annandale, VA",
@@ -6086,7 +6148,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Arlington, VA",
@@ -6241,7 +6304,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -6331,7 +6395,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -6489,7 +6554,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Fairfax, VA",
@@ -6514,7 +6580,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Oakton, VA",
@@ -6539,7 +6606,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Fairfax Station, VA",
@@ -6694,7 +6762,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -6784,7 +6853,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -6942,7 +7012,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Reston, VA",
@@ -6967,7 +7038,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Herndon, VA",
@@ -6992,7 +7064,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Oakton, VA",
@@ -7147,7 +7220,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -7237,7 +7311,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -7395,7 +7470,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Arlington, VA",
@@ -7420,7 +7496,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Alexandria, VA",
@@ -7445,7 +7522,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Falls Church, VA",
@@ -7600,7 +7678,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -7690,7 +7769,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -7848,7 +7928,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Ashburn, VA",
@@ -7873,7 +7954,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Brambleton, VA",
@@ -7898,7 +7980,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Sterling, VA",
@@ -8053,7 +8136,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -8143,7 +8227,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -8301,7 +8386,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Leesburg, VA",
@@ -8326,7 +8412,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Lansdowne, VA",
@@ -8351,7 +8438,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Ashburn, VA",
@@ -8506,7 +8594,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -8596,7 +8685,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -8754,7 +8844,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Washington, DC",
@@ -8779,7 +8870,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Capitol Hill, DC",
@@ -8804,7 +8896,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Georgetown, DC",
@@ -8959,7 +9052,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -9049,7 +9143,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -9207,7 +9302,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Bethesda, MD",
@@ -9232,7 +9328,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Chevy Chase, MD",
@@ -9257,7 +9354,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Potomac, MD",
@@ -9412,7 +9510,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -9502,7 +9601,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -9660,7 +9760,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Rockville, MD",
@@ -9685,7 +9786,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "North Bethesda, MD",
@@ -9710,7 +9812,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Gaithersburg, MD",
@@ -9865,7 +9968,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -9955,7 +10059,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -10113,7 +10218,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Silver Spring, MD",
@@ -10138,7 +10244,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Takoma Park, MD",
@@ -10163,7 +10270,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Wheaton, MD",
@@ -10318,7 +10426,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -10408,7 +10517,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -10566,7 +10676,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Frederick, MD",
@@ -10591,7 +10702,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Urbana, MD",
@@ -10616,7 +10728,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Walkersville, MD",
@@ -10771,7 +10884,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -10861,7 +10975,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -11019,7 +11134,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Winchester, VA",
@@ -11044,7 +11160,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Stephens City, VA",
@@ -11069,7 +11186,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Berryville, VA",
@@ -11224,7 +11342,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -11314,7 +11433,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -11472,7 +11592,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Fredericksburg, VA",
@@ -11497,7 +11618,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Stafford, VA",
@@ -11522,7 +11644,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Spotsylvania, VA",
@@ -11677,7 +11800,8 @@ export const fallbackPages: Page[] = [
             "fetchPriority": "high",
             "decoding": "async"
           },
-          "was": "phero-water-1448.jpg"
+          "was": "phero-water-1448.jpg",
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -11767,7 +11891,8 @@ export const fallbackPages: Page[] = [
             "loading": "lazy",
             "decoding": "async"
           },
-          "was": "split-flood-1448.jpg"
+          "was": "split-flood-1448.jpg",
+          "pos": "78% 60%"
         }
       },
       {
@@ -11925,7 +12050,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-water-800.jpg"
+              "was": "proj-water-800.jpg",
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Martinsburg, WV",
@@ -11950,7 +12076,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-storm-800.jpg"
+              "was": "proj-storm-800.jpg",
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Inwood, WV",
@@ -11975,7 +12102,8 @@ export const fallbackPages: Page[] = [
                 "loading": "lazy",
                 "decoding": "async"
               },
-              "was": "proj-fire-800.jpg"
+              "was": "proj-fire-800.jpg",
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Hedgesville, WV",

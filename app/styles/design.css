@@ -1265,7 +1265,7 @@ a.wdp-btn[href^="tel:"]:hover {
 }
 .wdp-benefit__pic {
   position: relative;
-  aspect-ratio: 5 / 4;
+  aspect-ratio: 1;
   border-radius: var(--wdp-radius-card);
   overflow: hidden;
   background: var(--wdp-mist);
@@ -1905,6 +1905,15 @@ textarea.wdp-field {
 }
 .wdp-flow__pic img {
   object-fit: cover;
+}
+/* Phones: one column; each item carries its own photo, so the frame is not shown. */
+@media (max-width: 900px) {
+  .wdp-flow {
+    grid-template-columns: 1fr;
+  }
+  .wdp-flow__stage {
+    display: none;
+  }
 }
 /* =====================================================================
    SERVICES: photo cards that stack as you scroll (after Alpha). Each card sticks a step lower than the one
