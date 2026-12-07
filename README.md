@@ -20,7 +20,7 @@ Next.js 16 (App Router, static export) + Sanity Studio embedded at `/cms`, Tailw
 | `/water-damage-restoration-alexandria-va/` | the Alexandria page (`/alexandria/` 301s here, as on the old site) |
 | `/<post>/` (5) | blog posts, at the root as before; a post made later in Sanity (TTR OS's) uses the new-page design below |
 | `/category/water-damage-guides/`, `/category/uncategorized/` | category archives |
-| `/<address>/` | a new page made in Sanity ("New pages", type `contentPage`), built like the Water Damage Restoration page from its own sections: photo hero, trust strip, the text as section bands with centered headings, the insurance band, the services grid, the FAQ band, the form |
+| `/<address>/` | a new page made in Sanity ("New pages", type `contentPage`), drawn with the Water Damage Restoration page's own components (TTR-3659): its photo hero with the call button and ticks, the proof and trust strips (no rating), the text as its split blocks beside the site's own job photos and its centered section bands, its insurance band, the services grid, its city links, the FAQ accordion and its form (`components/pages/ContentPageView.tsx`; extra styles printed only on these pages, `components/pages/v2/template.styles.ts`). Marked `data-ttr-design="wdp-v2"` on `<main>` |
 | `/sitemap.xml`, `/robots.txt` | generated |
 | `/cms` | Sanity Studio |
 

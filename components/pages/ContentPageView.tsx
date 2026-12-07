@@ -1,100 +1,92 @@
 import { Fragment, type ReactNode } from "react";
-import type { Category, ContentPage, PageHeroSection, Post, PtBlock, Section, SiteSettings } from "@/lib/types";
+import type { Category, ContentPage, Img, PageHeroSection, Post, PtBlock, Section, SiteSettings } from "@/lib/types";
 import { getPages, getSiteSettings } from "@/lib/content";
-import { articleSchema, breadcrumbSchema, customSchemas, faqSchema, postFaqs } from "@/lib/schema";
+import { articleSchema, breadcrumbSchema, customSchemas, faqSchema } from "@/lib/schema";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { Sections } from "@/components/sections/Sections";
 import { PortableBody } from "@/components/ui/PortableBody";
 import { JsonLd } from "@/components/ui/JsonLd";
+import { JobPicture, TTR_DESIGN, crumbs, faqForSchema, photosFor, splitBody, text, type Faq, type JobPhoto, type Part } from "@/components/pages/v2/shared";
+import { templateCss } from "@/components/pages/v2/template.styles";
+
+export { postAsPage } from "@/components/pages/v2/shared";
 
 /*
- * A new page made in Sanity (type "contentPage"), built like the site's Water Damage Restoration
- * service page (/water-damage-restoration/), with its own wdp-* sections and styles:
+ * TTR OS content pages (TTR-3659, mark wdp-v2), drawn with the site's own service page: the live
+ * Water Damage Restoration page (/water-damage-restoration/), its components and its wdp-* styles, so a
+ * new page looks like it was always part of the site:
  *
- *   that page's photo hero (call button with the pulse, "Get Help Now", the three ticks)
- *   > the trust strip (without the "5.0 Google" badge on these pages)
- *   > the text as the service page's section bands: each h2 is a centered section heading over a
- *     readable column, the bands alternate white and the design's grey; the insurance band
- *     (without "so most homeowners only pay their deductible") sits halfway
+ *   that page's photo hero (title, call button with the pulse, "Get Help Now", the three ticks)
+ *   > its proof strip and the trust strip
+ *   > the text: the opening and every other section as its split block (text beside a job photo from
+ *     the site's own library), the rest as its centered section bands, white and grey in turn
+ *   > its insurance band, halfway through a long text
  *   > the home page's services grid (related services)
- *   > an FAQ part as the service page's FAQ band and accordion
- *   > the "Tell us what happened" form (without its 5.0 stars line on these pages)
+ *   > its "Serving your city" links > the FAQ as its accordion > its "Tell us what happened" form
  *   > the footer with its call band.
  *
- * No photos in the body. The hero, insurance band and form are that page's, the services grid the
- * home page's, read through getPages() so an edit in Sanity shows here too. Anything missing there is
- * left out, never made up. A photo set on the page in Sanity is the hero.
- *
- * Posts TTR OS makes use it too (postAsPage below); the old site's own posts keep the old template.
+ * Everything shown comes from the site's pages (read through getPages(), so a Sanity edit shows here too)
+ * or the page's own text; a missing part is left out, never made up. No rating claims on these pages
+ * (the "5.0 Google" badges and the form's stars are left out), as in PR 16.
+ * Used by new pages (contentPage), posts TTR OS makes, and the old site's posts once TTR OS sets
+ * ttrDesign "v2" on them (an approved update, so the page switches only when it is published).
  */
-
-/** A TTR OS post as a new page: same title, text, photo and SEO; it keeps its BlogPosting data and category crumb. */
-/** The mark TTR OS's design check looks for: only pages this template renders carry it. */
-export const TTR_DESIGN = "wdp-v1";
-
-export function postAsPage(post: Post): ContentPage {
-  return { slug: post.slug, title: post.title, body: post.body, ...(post.image ? { image: post.image } : {}), seo: post.seo };
-}
 
 const SOURCE = "water-damage-restoration";
 
-const text = (b: PtBlock) => (b.children ?? []).map((c) => c.text ?? "").join("");
-const isH2 = (b: PtBlock) => b.style === "h2" && !b.listItem;
-
-/** The text cut before each h2: the part before the first h2 (if any), then one part per h2. */
-function chunks(body: PtBlock[]): { opening: PtBlock[]; parts: PtBlock[][] } {
-  const opening: PtBlock[] = [];
-  const parts: PtBlock[][] = [];
-  for (const b of body) {
-    if (isH2(b)) parts.push([b]);
-    else if (parts.length) parts[parts.length - 1].push(b);
-    else opening.push(b);
-  }
-  return { opening, parts };
-}
-
-/** A note after the answers (a quote box or small print) is not part of the last answer. */
-const isNote = (b: PtBlock) => b.style === "blockquote" || b.style === "small";
-
-/**
- * An FAQ part: an h2 with "frequently asked questions" or "FAQ" and h3 questions. Every block is
- * kept: the text before the first question, each question with its answer (links and lists too),
- * and any notes after the last answer.
- */
-function faqPart(part: PtBlock[]) {
-  const [head, ...rest] = part;
-  if (!head || !isH2(head) || !/frequently asked questions|\bfaqs?\b/i.test(text(head))) return null;
-  const first = rest.findIndex((b) => b.style === "h3" && !b.listItem);
-  if (first < 0) return null;
-  const items: { q: PtBlock; a: PtBlock[] }[] = [];
-  let i = first;
-  for (; i < rest.length; i++) {
-    const b = rest[i];
-    if (b.style === "h3" && !b.listItem) items.push({ q: b, a: [] });
-    else if (isNote(b)) break;
-    else items[items.length - 1].a.push(b);
-  }
-  return { head, before: rest.slice(0, first), items, after: rest.slice(i) };
-}
-
-function find<T extends Section["_type"]>(slug: string, pages: Awaited<ReturnType<typeof getPages>>, type: T) {
+function find<T extends Section["_type"]>(pages: Awaited<ReturnType<typeof getPages>>, slug: string, type: T) {
   return pages.find((p) => p.slug === slug)?.sections.find((s): s is Extract<Section, { _type: T }> => s._type === type);
 }
 
-/** A service-page section band: the h2 as the centered section heading, then the text in a readable column. */
-function Band({ blocks, id, paper, className = "", children }: { blocks: PtBlock[]; id: string; paper: boolean; className?: string; children?: ReactNode }) {
-  const head = blocks[0] && isH2(blocks[0]) ? blocks[0] : null;
-  const rest = head ? blocks.slice(1) : blocks;
+/** A job photo as the site's Photo component takes it (WebP srcset, the hero preloaded with high priority). */
+function asImg(p: JobPhoto): Img {
+  return {
+    src: `/images/v2/${p.key}-800.jpg`,
+    alt: p.alt,
+    width: p.w,
+    height: p.h,
+    picture: {
+      webp: p.widths.map((w) => `/images/v2/${p.key}-${w}.webp ${w}w`).join(", "),
+      // Behind the hero's dark scrim a lighter file is enough on phones (the 640 px copy), the LCP image there.
+      webpSizes: "(max-width: 640px) 70vw, 100vw",
+      srcset: `/images/v2/${p.key}-800.jpg 800w`,
+      sizes: "100vw",
+      fetchPriority: "high",
+      decoding: "async",
+    },
+  };
+}
+
+/** The service page's split block: a section of the text beside a job photo. */
+function SplitPart({ id, title, blocks, photo, flip, lead, kicker }: { id: string; title?: string; blocks: PtBlock[]; photo: JobPhoto; flip: boolean; lead?: boolean; kicker?: string }) {
   return (
-    <section className={`wdp-section wdp-cband${paper ? " wdp-cband--paper" : ""} ${className}`.trim()} aria-labelledby={head ? id : undefined}>
-      <div className="wdp-container">
-        {head ? (
-          <div className="wdp-section-head">
-            <h2 id={id}>{text(head)}</h2>
+    <section className={`wdp-split wdp-section wdp-csplit${flip ? " wdp-csplit--flip" : ""}${lead ? " wdp-csplit--lead" : ""}`} aria-labelledby={title ? id : undefined}>
+      <div className="wdp-container wdp-split__grid">
+        <div className="wdp-split__body">
+          {kicker ? <p className="wdp-kicker">{kicker}</p> : null}
+          {title ? <h2 id={id}>{title}</h2> : null}
+          <div className="wdp-text__body">
+            <PortableBody blocks={blocks} />
           </div>
-        ) : null}
+        </div>
+        <div className="wdp-split__img">
+          <JobPicture photo={photo} sizes="(max-width:820px) calc(100vw - 40px), 45vw" />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** The service page's centered section band: the h2 as the section heading, the text in a readable column. */
+function Band({ part, paper, children }: { part: Part; paper: boolean; children?: ReactNode }) {
+  return (
+    <section className={`wdp-section wdp-cband${paper ? " wdp-cband--paper" : ""}`} aria-labelledby={part.id}>
+      <div className="wdp-container">
+        <div className="wdp-section-head">
+          <h2 id={part.id}>{part.title}</h2>
+        </div>
         <div className="wdp-text__body wdp-cband__col">
-          {rest.length ? <PortableBody blocks={rest} /> : null}
+          <PortableBody blocks={part.blocks} />
           {children}
         </div>
       </div>
@@ -102,23 +94,25 @@ function Band({ blocks, id, paper, className = "", children }: { blocks: PtBlock
   );
 }
 
-function FaqBand({ part, id }: { part: NonNullable<ReturnType<typeof faqPart>>; id: string }) {
+/** The service page's FAQ band and accordion, with the article's own questions and answers (links kept). */
+function FaqBand({ faq, id }: { faq: Faq; id: string }) {
   return (
     <section className="wdp-faqwrap wdp-section wdp-cfaq" aria-labelledby={id}>
       <div className="wdp-container">
         <div className="wdp-section-head">
-          <h2 id={id}>{text(part.head)}</h2>
+          <p className="wdp-kicker">FAQ</p>
+          <h2 id={id}>{faq.title}</h2>
         </div>
-        {part.before.length ? (
+        {faq.before.length ? (
           <div className="wdp-text__body wdp-cband__col">
-            <PortableBody blocks={part.before} />
+            <PortableBody blocks={faq.before} />
           </div>
         ) : null}
         <div className="wdp-faq">
-          {part.items.map((it, i) => (
-            <div key={it.q._key ?? i} className="wdp-qa">
+          {faq.items.map((it, i) => (
+            <div key={i} className="wdp-qa">
               <button type="button" className="wdp-qa__q" aria-expanded="false" aria-controls={`${id}-a${i}`}>
-                {text(it.q)} <span className="pl" aria-hidden="true">+</span>
+                {it.q} <span className="pl" aria-hidden="true">+</span>
               </button>
               <div className="wdp-qa__a" id={`${id}-a${i}`} role="region">
                 <div className="wdp-text__body">
@@ -128,9 +122,9 @@ function FaqBand({ part, id }: { part: NonNullable<ReturnType<typeof faqPart>>; 
             </div>
           ))}
         </div>
-        {part.after.length ? (
+        {faq.after.length ? (
           <div className="wdp-text__body wdp-cband__col wdp-cfaq__after">
-            <PortableBody blocks={part.after} />
+            <PortableBody blocks={faq.after} />
           </div>
         ) : null}
       </div>
@@ -140,64 +134,75 @@ function FaqBand({ part, id }: { part: NonNullable<ReturnType<typeof faqPart>>; 
 
 export async function ContentPageView({ page, post, category }: { page: ContentPage; post?: Post; category?: Category }) {
   const [settings, pages] = await Promise.all([getSiteSettings(), getPages()]);
-  const srcHero = find(SOURCE, pages, "pageHero");
-  const insurance = find(SOURCE, pages, "insurance");
-  const help = find(SOURCE, pages, "help");
-  const services = find("", pages, "services");
+  const srcHero = find(pages, SOURCE, "pageHero");
+  const proof = find(pages, SOURCE, "proof");
+  const insurance = find(pages, SOURCE, "insurance");
+  const cities = find(pages, SOURCE, "cities");
+  const help = find(pages, SOURCE, "help");
+  const services = find(pages, "", "services");
 
-  const heroImage = page.image ?? srcHero?.image;
+  const { answer, intro, parts, faq } = splitBody(page.body);
+  const photos = photosFor(page.title);
+  const inline = [photos.inline[0], photos.inline[1], photos.inline[3], photos.inline[2]];
+
+  // The hero: that page's, with this page's title, a job photo for its topic and its short answer when it is short.
+  const answerText = answer ? text(answer) : "";
   const hero: PageHeroSection = {
     _type: "pageHero",
-    variant: heroImage ? "default" : "contact",
-    image: heroImage,
-    breadcrumb: [{ label: "Home", href: "/" }, ...(category ? [{ label: category.title, href: `/category/${category.slug}/` }] : []), { label: page.title }],
-    heading: page.title,
-    sub: page.intro ?? "",
-    // The service page's buttons; "Get Help Now" only while the form it jumps to is on the page.
-    buttons: (srcHero?.buttons.length ? srcHero.buttons : [{ label: settings.phone, href: settings.phoneHref, style: "primary" as const, phoneIcon: true }]).filter(
-      (b) => b.href !== "#help" || !!help,
-    ),
+    variant: "default",
+    image: asImg(photos.hero),
+    breadcrumb: crumbs(page, category),
+    heading: page.title.replace(/\*/g, ""),
+    // The line under the title: the page's own intro, else its short answer or meta description when short, else the service page's line.
+    sub: page.intro ?? (answerText && answerText.length <= 260 ? answerText : page.seo.description && page.seo.description.length <= 200 ? page.seo.description : (srcHero?.sub ?? "")),
+    buttons: (srcHero?.buttons.length ? srcHero.buttons : [{ label: settings.phone, href: settings.phoneHref, style: "primary" as const, phoneIcon: true, pulse: true }]).filter((b) => b.href !== "#help" || !!help),
     ticks: srcHero?.ticks ?? [],
   };
-  // The trust strip without the Google rating badge on these pages.
+  const heroUsedAnswer = !page.intro && !!answer && hero.sub === answerText;
+  // No rating claims on these pages: the proof strip without its rating, the trust strip without the Google badge.
+  const proofNoRating = proof ? { ...proof, items: proof.items.filter((it) => it.mark !== "star" && !/rating/i.test(it.label)) } : null;
   const trustSettings: SiteSettings = { ...settings, trustBadges: settings.trustBadges.filter((b) => !/google/i.test(b)) };
-  const band = insurance ? { ...insurance, lead: insurance.lead.replace(/,?\s*[—–-]?\s*so most homeowners only pay their deductible/i, "") } : null;
+  const insuranceBand = insurance ? { ...insurance, lead: insurance.lead.replace(/,?\s*[—–-]?\s*so most homeowners only pay their deductible/i, "") } : null;
 
-  const { opening, parts } = chunks(page.body);
-  const faqIndex = parts.findIndex((p) => faqPart(p));
-  const faq = faqIndex >= 0 ? faqPart(parts[faqIndex]) : null;
-  const textParts = faq ? parts.filter((_, i) => i !== faqIndex) : parts;
-  // The opening text is the first band; the insurance band goes halfway through a long text, else after it.
-  const bands = opening.length ? [opening, ...textParts] : textParts;
-  const bandAt = bands.length >= 4 ? Math.ceil(bands.length / 2) : bands.length;
+  // The opening (the short answer, unless the hero shows it, and any text before the first heading) beside the first photo.
+  const opening = [...(answer && !heroUsedAnswer ? [answer] : []), ...intro];
+  const firstAsSplit = !opening.length && parts.length > 0;
+  const rest = firstAsSplit ? parts.slice(1) : parts;
+  const insuranceAt = rest.length >= 3 ? Math.ceil(rest.length / 2) : rest.length;
 
-  const faqs = postFaqs(page.body);
-  const one = (s: Section, n: number) => <Sections sections={[s]} settings={settings} trackPage={page.slug} startIndex={n} />;
+  // Every other section sits beside a photo while photos last (sides alternate); the others are centered bands.
+  let next = 1;
+  const plan = rest.map((p, i) => (i % 2 === 1 && next < inline.length ? { p, photo: inline[next], flip: next++ % 2 === 1 } : { p, photo: null, flip: false }));
+  const one = (s: Section, n: number) => <Sections sections={[s]} settings={trustSettings} trackPage={page.slug} startIndex={n} />;
+  const faqs = faqForSchema(faq);
+
   return (
     <SiteShell ttrDesign={TTR_DESIGN}>
-      <JsonLd
-        data={breadcrumbSchema([
-          { name: "Home", path: "/" },
-          ...(category ? [{ name: category.title, path: `/category/${category.slug}/` }] : []),
-          { name: page.title, path: `/${page.slug}/` },
-        ])}
-      />
+      <style dangerouslySetInnerHTML={{ __html: templateCss }} />
+      <JsonLd data={breadcrumbSchema(crumbs(page, category).map((c) => ({ name: c.label, path: c.href ?? `/${page.slug}/` })))} />
       {post ? <JsonLd data={articleSchema(post)} /> : null}
       {faqs.length ? <JsonLd data={faqSchema(faqs)} /> : null}
       {customSchemas(page.structuredData).map((data, i) => (
         <JsonLd key={i} data={data} />
       ))}
-      <Sections sections={[hero, { _type: "trust" }]} settings={trustSettings} trackPage={page.slug} />
-      {bands.map((blocks, i) => (
-        <Fragment key={blocks[0]?._key ?? i}>
-          {band && i === bandAt ? one(band, 2) : null}
-          <Band blocks={blocks} id={`cb${i}-h`} paper={i % 2 === 1} className={i === 0 && blocks === opening ? "wdp-cband--lead" : ""} />
+
+      <Sections sections={[hero, ...(proofNoRating?.items.length ? [proofNoRating] : []), { _type: "trust" }]} settings={trustSettings} trackPage={page.slug} />
+
+      {opening.length ? <SplitPart id="cs-open" blocks={opening} photo={inline[0]} flip={false} lead kicker="The short answer" /> : null}
+      {firstAsSplit ? <SplitPart id={parts[0].id} title={parts[0].title} blocks={parts[0].blocks} photo={inline[0]} flip={false} lead /> : null}
+
+      {plan.map(({ p, photo, flip }, i) => (
+        <Fragment key={p.id}>
+          {insuranceBand && i === insuranceAt ? one(insuranceBand, 3) : null}
+          {photo ? <SplitPart id={p.id} title={p.title} blocks={p.blocks} photo={photo} flip={flip} /> : <Band part={p} paper={i % 2 === 0} />}
         </Fragment>
       ))}
-      {band && bandAt === bands.length ? one(band, 2) : null}
-      {services ? one({ ...services, anchor: undefined }, 3) : null}
-      {faq ? <FaqBand part={faq} id="cfaq-h" /> : null}
-      {help ? <div className="wdp-cpage-form">{one(help, 4)}</div> : null}
+      {insuranceBand && insuranceAt === rest.length ? one(insuranceBand, 3) : null}
+
+      {services ? one({ ...services, anchor: undefined, background: "paper" }, 4) : null}
+      {cities ? one(cities, 6) : null}
+      {faq ? <FaqBand faq={faq} id="cfaq-h" /> : null}
+      {help ? <div className="wdp-cpage-form">{one(help, 8)}</div> : null}
     </SiteShell>
   );
 }
