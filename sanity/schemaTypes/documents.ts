@@ -1,7 +1,7 @@
 import { defineArrayMember, defineField, defineType } from "sanity";
 import { sectionMembers } from "./sections";
 
-/* Documents: site settings (singleton), section pages, blog posts, categories, text pages. */
+/* Documents: site settings (singleton), section pages, blog posts, categories, text pages, new pages. */
 
 const slug = (source: string) => defineField({ name: "slug", title: "Address (URL)", type: "slug", options: { source }, validation: (r) => r.required() });
 const strings = (name: string, title: string) => defineField({ name, title, type: "array", of: [defineArrayMember({ type: "string" })] });
@@ -136,6 +136,14 @@ export const post = defineType({
     defineField({ name: "css", title: "Article style (CSS)", description: "The post's own style block, printed above the text as on the old site.", type: "text", rows: 6 }),
     defineField({ name: "seo", type: "seo" }),
     defineField({ name: "wpId", title: "Old WordPress ID", description: "Kept from the old site (page classes, comment form). Leave as is.", type: "number", readOnly: true }),
+    defineField({
+      name: "ttrDesign",
+      title: "TTR OS design",
+      description: "Set by TTR OS: show this post in the new content page design.",
+      type: "string",
+      options: { list: [{ title: "New content page design", value: "v2" }] },
+      hidden: true,
+    }),
   ],
   orderings: [{ title: "Newest", name: "date", by: [{ field: "date", direction: "desc" }] }],
   preview: { select: { title: "title", subtitle: "date", media: "image" } },
@@ -155,4 +163,50 @@ export const textPage = defineType({
   preview: { select: { title: "title", subtitle: "slug.current" } },
 });
 
-export const documentTypes = [siteSettings, page, category, post, textPage];
+/** Valid JSON-LD: one object or a list of objects. Empty is fine. */
+const jsonLd = (v?: string) => {
+  if (!v?.trim()) return true;
+  try {
+    const parsed: unknown = JSON.parse(v);
+    const ok = (x: unknown) => !!x && typeof x === "object" && !Array.isArray(x);
+    return (Array.isArray(parsed) ? parsed.length > 0 && parsed.every(ok) : ok(parsed)) || "Use one JSON object, or a list of objects.";
+  } catch {
+    return "This is not valid JSON, so the site leaves it out.";
+  }
+};
+
+/*
+ * A new page, added after the move from WordPress: shown at /<address>/ in the main design (header,
+ * page hero, text, footer). The old site's pages are "page" (sections), "post" and "textPage".
+ */
+export const contentPage = defineType({
+  name: "contentPage",
+  title: "New page",
+  type: "document",
+  fields: [
+    defineField({ name: "title", title: "Title (the page's main heading)", type: "string", validation: (r) => r.required() }),
+    defineField({
+      name: "slug",
+      title: "Address (URL)",
+      description: "One word or words-with-dashes: the page is at /address/. An address the site already uses keeps showing the existing page.",
+      type: "slug",
+      options: { source: "title" },
+      validation: (r) => r.required().custom((v) => (!v?.current || /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(v.current) ? true : "Lowercase letters, numbers and dashes only.")),
+    }),
+    defineField({ name: "intro", title: "Line under the title (optional)", type: "text", rows: 2 }),
+    defineField({ name: "image", title: "Photo behind the title (optional; also used for sharing)", type: "altImage" }),
+    defineField({ name: "body", type: "body" }),
+    defineField({
+      name: "structuredData",
+      title: "Structured data (optional)",
+      description: "JSON-LD for search engines, without the <script> tag. The business, breadcrumb and FAQ data are added by the site already.",
+      type: "text",
+      rows: 8,
+      validation: (r) => r.custom(jsonLd),
+    }),
+    defineField({ name: "seo", type: "seo" }),
+  ],
+  preview: { select: { title: "title", subtitle: "slug.current", media: "image" }, prepare: ({ title, subtitle, media }) => ({ title, subtitle: subtitle ? `/${subtitle}/` : "", media }) },
+});
+
+export const documentTypes = [siteSettings, page, category, post, textPage, contentPage];

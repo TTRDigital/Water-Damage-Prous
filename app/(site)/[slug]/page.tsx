@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getCategories, getPages, getPosts, getTextPages } from "@/lib/content";
+import { getCategories, getContentPages, getPages, getPosts, getTextPages, usesNewDesign } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 import { articleSchema, breadcrumbSchema, faqSchema, postFaqs } from "@/lib/schema";
 import { SectionPage, pageImage } from "@/components/pages/SectionPage";
+import { ContentPageView, postAsPage } from "@/components/pages/ContentPageView";
 import { LegacyShell } from "@/components/legacy/LegacyShell";
 import { CommentForm } from "@/components/legacy/CommentForm";
 import { PortableBody } from "@/components/ui/PortableBody";
@@ -11,19 +12,22 @@ import { JsonLd } from "@/components/ui/JsonLd";
 
 /*
  * Every page at the root, as on the old site: section pages (about, contact, services, service
- * areas), blog posts (/<post>/) and the Alexandria text page. Posts and the text page use the old
- * site's other template (components/legacy), as they did there.
+ * areas), blog posts (/<post>/) and the Alexandria text page. The old site's own posts and the text
+ * page use the old site's other template (components/legacy), as they did there; posts made later in
+ * Sanity (TTR OS's) use the new-page design (ContentPageView). A new page made in Sanity (type
+ * "contentPage") comes last, so it can never take the address of a page the site already has.
  */
 
 // A slug that was not built ahead is rendered on request: in draft preview (lib/preview.ts) that is how an
-// unpublished post (e.g. TTR OS's scratch draft) shows. For visitors nothing changes: published content has no
+// unpublished post or new page (e.g. TTR OS's scratch draft) shows. For visitors nothing changes: published content has no
 // such slug, so resolve() finds nothing and it is the same 404 as before.
 export const dynamicParams = true;
 
 type Resolved =
   | { kind: "page"; page: Awaited<ReturnType<typeof getPages>>[number] }
   | { kind: "post"; post: Awaited<ReturnType<typeof getPosts>>[number] }
-  | { kind: "text"; text: Awaited<ReturnType<typeof getTextPages>>[number] };
+  | { kind: "text"; text: Awaited<ReturnType<typeof getTextPages>>[number] }
+  | { kind: "content"; content: Awaited<ReturnType<typeof getContentPages>>[number] };
 
 async function resolve(slug: string): Promise<Resolved | null> {
   const [pages, posts, texts] = await Promise.all([getPages(), getPosts(), getTextPages()]);
@@ -33,12 +37,14 @@ async function resolve(slug: string): Promise<Resolved | null> {
   if (post) return { kind: "post", post };
   const text = texts.find((t) => t.slug === slug);
   if (text) return { kind: "text", text };
+  const content = (await getContentPages()).find((c) => c.slug === slug);
+  if (content) return { kind: "content", content };
   return null;
 }
 
 export async function generateStaticParams() {
-  const [pages, posts, texts] = await Promise.all([getPages(), getPosts(), getTextPages()]);
-  return [...pages.filter((p) => p.slug), ...posts, ...texts].map((x) => ({ slug: x.slug }));
+  const [pages, posts, texts, added] = await Promise.all([getPages(), getPosts(), getTextPages(), getContentPages()]);
+  return [...new Set([...pages.filter((p) => p.slug), ...posts, ...texts, ...added].map((x) => x.slug))].map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -51,6 +57,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     const m = pageMetadata(r.post.seo, path, r.post.image);
     return { ...m, openGraph: { ...m.openGraph, type: "article", publishedTime: r.post.date } };
   }
+  if (r.kind === "content") return pageMetadata(r.content.seo, path, r.content.image);
   return pageMetadata(r.text.seo, path);
 }
 
@@ -59,11 +66,14 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
   const r = await resolve(slug);
   if (!r) notFound();
   if (r.kind === "page") return <SectionPage page={r.page} />;
+  if (r.kind === "content") return <ContentPageView page={r.content} />;
 
   if (r.kind === "post") {
     const { post } = r;
     const categories = await getCategories();
     const cat = categories.find((c) => c.slug === post.category);
+    // A post TTR OS made, or an old one TTR OS marked (ttrDesign "v2"), uses the new-page design; the old site's other posts keep the old post template.
+    if (usesNewDesign(post)) return <ContentPageView page={postAsPage(post)} post={post} category={cat} />;
     const faqs = postFaqs(post.body);
     const id = post.wpId ? `post-${post.wpId} ` : "";
     return (

@@ -27,6 +27,10 @@ export const fallbackPages: Page[] = [
             },
             "label": "Flood damage",
             "was": "hero-flood-1448.jpg",
+            "wasSize": [
+              1448,
+              1086
+            ],
             "pos": "50% 45%"
           },
           {
@@ -44,6 +48,10 @@ export const fallbackPages: Page[] = [
             },
             "label": "Fire damage",
             "was": "hero-fire-1448.jpg",
+            "wasSize": [
+              1448,
+              1086
+            ],
             "pos": "60% 45%"
           },
           {
@@ -61,6 +69,10 @@ export const fallbackPages: Page[] = [
             },
             "label": "Storm damage",
             "was": "hero-storm-1448.jpg",
+            "wasSize": [
+              1448,
+              1086
+            ],
             "pos": "40% 50%"
           }
         ],
@@ -254,6 +266,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -280,6 +296,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
@@ -306,6 +326,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
@@ -475,6 +499,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-about-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "50% 70%"
         },
         "breadcrumb": [
@@ -562,6 +590,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "team-760.jpg",
+          "wasSize": [
+            760,
+            760
+          ],
           "pos": "78% 60%"
         }
       },
@@ -976,6 +1008,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -1067,6 +1103,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "50% 45%"
         }
       },
@@ -1213,6 +1253,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -1239,6 +1283,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
@@ -1265,6 +1313,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
@@ -1434,6 +1486,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-extract-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "40% 50%"
         },
         "breadcrumb": [
@@ -1525,6 +1581,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-extract-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "35% 50%"
         }
       },
@@ -1671,6 +1731,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -1697,6 +1761,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
@@ -1723,6 +1791,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
@@ -1892,6 +1964,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-fire-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "60% 45%"
         },
         "breadcrumb": [
@@ -1983,6 +2059,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-fire-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "55% 45%"
         }
       },
@@ -2129,6 +2209,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -2155,6 +2239,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
@@ -2181,6 +2269,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
@@ -2350,6 +2442,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-storm-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "40% 50%"
         },
         "breadcrumb": [
@@ -2441,6 +2537,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-storm-1448.jpg",
+          "wasSize": [
+            1536,
+            1024
+          ],
           "pos": "30% 60%"
         }
       },
@@ -2587,6 +2687,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -2613,6 +2717,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
@@ -2639,6 +2747,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
@@ -2808,6 +2920,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-commercial-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "40% 60%"
         },
         "breadcrumb": [
@@ -2899,6 +3015,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-commercial-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "25% 55%"
         }
       },
@@ -2956,6 +3076,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "capacity-fleet-1200.jpg",
+          "wasSize": [
+            1200,
+            900
+          ],
           "pos": "50% 60%"
         },
         "kicker": "Built for Big Jobs",
@@ -3092,6 +3216,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-comm-1-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "50% 60%"
             },
             "badge": "Office · Water Loss",
@@ -3118,6 +3246,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-comm-2-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "50% 60%"
             },
             "badge": "Warehouse · Large Loss",
@@ -3144,6 +3276,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-comm-3-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "40% 60%"
             },
             "badge": "Corporate Office · Reopened",
@@ -3313,6 +3449,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-emergency-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "78% 60%"
         },
         "breadcrumb": [
@@ -3404,6 +3544,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-emergency-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "40% 50%"
         }
       },
@@ -3665,6 +3809,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-insurance-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "62% 45%"
         },
         "breadcrumb": [
@@ -3756,6 +3904,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-insurance-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "50% 40%"
         }
       },
@@ -4021,6 +4173,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-sewage-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "45% 50%"
         },
         "breadcrumb": [
@@ -4112,6 +4268,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-sewage-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "25% 55%"
         }
       },
@@ -4258,6 +4418,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -4284,6 +4448,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
@@ -4310,6 +4478,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
@@ -4479,6 +4651,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -4570,6 +4746,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -4729,6 +4909,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -4755,6 +4939,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -4781,6 +4969,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -4931,6 +5123,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -5022,6 +5218,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -5181,6 +5381,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -5207,6 +5411,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -5233,6 +5441,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -5389,6 +5601,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -5480,6 +5696,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -5639,6 +5859,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -5665,6 +5889,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -5691,6 +5919,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -5847,6 +6079,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -5938,6 +6174,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -6097,6 +6337,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -6123,6 +6367,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -6149,6 +6397,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -6305,6 +6557,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -6396,6 +6652,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -6555,6 +6815,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -6581,6 +6845,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -6607,6 +6875,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -6763,6 +7035,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -6854,6 +7130,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -7013,6 +7293,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -7039,6 +7323,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -7065,6 +7353,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -7221,6 +7513,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -7312,6 +7608,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -7471,6 +7771,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -7497,6 +7801,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -7523,6 +7831,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -7679,6 +7991,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -7770,6 +8086,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -7929,6 +8249,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -7955,6 +8279,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -7981,6 +8309,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -8137,6 +8469,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -8228,6 +8564,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -8387,6 +8727,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -8413,6 +8757,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -8439,6 +8787,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -8595,6 +8947,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -8686,6 +9042,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -8845,6 +9205,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -8871,6 +9235,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -8897,6 +9265,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -9053,6 +9425,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -9144,6 +9520,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -9303,6 +9683,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -9329,6 +9713,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -9355,6 +9743,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -9511,6 +9903,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -9602,6 +9998,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -9761,6 +10161,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -9787,6 +10191,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -9813,6 +10221,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -9969,6 +10381,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -10060,6 +10476,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -10219,6 +10639,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -10245,6 +10669,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -10271,6 +10699,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -10427,6 +10859,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -10518,6 +10954,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -10677,6 +11117,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -10703,6 +11147,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -10729,6 +11177,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -10885,6 +11337,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -10976,6 +11432,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -11135,6 +11595,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -11161,6 +11625,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -11187,6 +11655,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -11343,6 +11815,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -11434,6 +11910,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -11593,6 +12073,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -11619,6 +12103,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -11645,6 +12133,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
@@ -11801,6 +12293,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
           "pos": "35% 50%"
         },
         "breadcrumb": [
@@ -11892,6 +12388,10 @@ export const fallbackPages: Page[] = [
             "decoding": "async"
           },
           "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
           "pos": "78% 60%"
         }
       },
@@ -12051,6 +12551,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "45% 50%"
             },
             "badge": "Water · Basement",
@@ -12077,6 +12581,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
               "pos": "30% 60%"
             },
             "badge": "Storm · Water",
@@ -12103,6 +12611,10 @@ export const fallbackPages: Page[] = [
                 "decoding": "async"
               },
               "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
               "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",

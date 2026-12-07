@@ -245,7 +245,7 @@ export function SiteScripts() {
      * a call action). Without JS or with reduced motion everything is simply there.
      *  - reveal: text and cards rise in, one after another;
      *  - head: a section head's hairline draws, the heading wipes up, the intro follows;
-     *  - photo: a photo is uncovered from the bottom while it settles from a slight zoom;
+     *  - photo: a photo fades in while it settles from a slight zoom (never clipped: that would hold back its download);
      *  - stage: decoration only (icons draw, timeline circles fill, lines grow) in a group that may hold links;
      *  - count: a number counts up to its own value, then the original text is put back.
      */

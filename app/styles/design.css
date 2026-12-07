@@ -3548,6 +3548,82 @@ textarea.wdp-field {
 }
 
 /* =====================================================================
+   TTR OS CONTENT PAGES (type contentPage, components/pages/ContentPageView.tsx and its template
+   components/pages/v2): the text of a page made in Sanity, in the design's own type and colours.
+   ===================================================================== */
+.wdp-text {
+  background: #fff;
+}
+.wdp-text__body {
+  max-width: 860px;
+  font-family: var(--wdp-font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: normal;
+  text-transform: none;
+  color: #3c4955;
+}
+.wdp-text__body > :first-child {
+  margin-top: 0;
+}
+.wdp-text__body > :last-child {
+  margin-bottom: 0;
+}
+.wdp-text__body p {
+  margin: 0 0 14px;
+}
+#main .wdp-text__body h2,
+#main .wdp-text__body h3,
+#main .wdp-text__body h4 {
+  margin: 34px 0 14px;
+  font-family: var(--wdp-font-display);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: var(--wdp-ink);
+}
+#main .wdp-text__body h2 {
+  font-size: clamp(26px, 3.2vw, 34px);
+}
+#main .wdp-text__body h3 {
+  font-size: clamp(20px, 2.2vw, 24px);
+}
+#main .wdp-text__body h4 {
+  margin-top: 26px;
+  font-size: 18px;
+}
+.wdp-text__body ul,
+.wdp-text__body ol {
+  margin: 0 0 14px;
+  padding-left: 22px;
+}
+.wdp-text__body li {
+  margin-bottom: 6px;
+}
+#main .wdp-text__body a {
+  color: var(--wdp-red-ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.wdp-text__body blockquote {
+  margin: 24px 0;
+  padding: 20px 24px;
+  background: var(--wdp-mist);
+  border: 1px solid var(--wdp-line);
+  border-left: 4px solid var(--wdp-gold);
+  border-radius: var(--wdp-radius-card);
+}
+.wdp-text__body blockquote p:last-child {
+  margin-bottom: 0;
+}
+.wdp-text__body .has-small-font-size {
+  font-size: 13px;
+  color: var(--wdp-muted);
+}
+
+/* =====================================================================
    FAQ: the heading on the left (sticky), the questions as cards that open smoothly.
    ===================================================================== */
 .wdp-faqwrap > .wdp-container {
@@ -3711,20 +3787,21 @@ textarea.wdp-field {
 .wdp-reveal--head.is-in .wdp-kicker::before {
   transform: none;
 }
-/* Photos: uncovered from the bottom while the picture settles from a slight zoom. */
 .wdp-reveal--photo {
   opacity: 1;
   transform: none;
 }
+/* Photos fade in while they settle from a slight zoom. Not clipped: a clipped image counts as not visible, so
+   the browser would hold back its (lazy) download until the reveal ran, and the frame would open empty. */
 .wdp-reveal--photo img {
-  clip-path: inset(100% 0 0 0);
-  transform: scale(1.18);
+  opacity: 0;
+  transform: scale(1.12);
   transition:
-    clip-path 1.3s var(--wdp-ease),
-    transform 1.8s var(--wdp-ease);
+    opacity 0.9s var(--wdp-ease),
+    transform 1.6s var(--wdp-ease);
 }
 .wdp-reveal--photo.is-in img {
-  clip-path: inset(0);
+  opacity: 1;
   transform: none;
 }
 /* Icons draw their strokes (decorative). */
