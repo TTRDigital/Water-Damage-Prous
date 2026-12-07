@@ -1,3 +1,8 @@
+import { minifyCss } from "./shared";
+
+/* Direction B "Field guide" (TTR-3659): printed only by ContentPageView (see minifyCss in ./shared). */
+
+export const directionB = minifyCss(`
 /*
  * Content page design, direction B "Field guide" (TTR-3659). Only pages with data-ttr-design="wdp-v2"
  * render these classes. Colors and fonts are the site's own (app/styles/wdp.css variables).
@@ -161,7 +166,7 @@
   margin: 0;
   position: relative;
 }
-.v2b-heroimg img {
+.v2b-heroimg :is(img, .v2-later) {
   display: block;
   width: 100%;
   height: auto;
@@ -376,7 +381,7 @@
 .v2b-photo {
   margin: 8px 0 36px;
 }
-.v2b-photo img {
+.v2b-photo :is(img, .v2-later) {
   display: block;
   width: 100%;
   height: auto;
@@ -400,7 +405,7 @@
   background: var(--b-navy);
   color: #fff;
 }
-.v2b-cta__photo img {
+.v2b-cta__photo :is(img, .v2-later) {
   display: block;
   width: 100%;
   height: 160px;
@@ -431,7 +436,7 @@
   overflow: hidden;
   background: #eaf6f0;
 }
-.v2b-ins__photo img {
+.v2b-ins__photo :is(img, .v2-later) {
   display: block;
   width: 100%;
   height: 100%;
@@ -610,7 +615,7 @@
   gap: 32px;
   align-items: center;
 }
-.v2b-areas__photo img {
+.v2b-areas__photo :is(img, .v2-later) {
   display: block;
   width: 100%;
   height: auto;
@@ -687,7 +692,7 @@
 .v2b-related__grid a:hover {
   box-shadow: 0 18px 40px -26px rgba(8, 18, 30, 0.5);
 }
-.v2b-related__grid img {
+.v2b-related__grid :is(img, .v2-later) {
   display: block;
   width: 100%;
   height: auto;
@@ -759,7 +764,7 @@
   .v2b-cta {
     grid-template-columns: 220px 1fr;
   }
-  .v2b-cta__photo img {
+  .v2b-cta__photo :is(img, .v2-later) {
     height: 100%;
   }
   .v2b-reviews__grid,
@@ -784,7 +789,7 @@
     margin-top: -110px;
     max-width: 1160px;
   }
-  .v2b-heroimg img {
+  .v2b-heroimg :is(img, .v2-later) {
     aspect-ratio: 21 / 9;
   }
   .v2b-ins__card {
@@ -833,3 +838,12 @@
     font-size: 17px;
   }
 }
+
+/* Body text in the system UI font on these pages: the Inter download is the largest thing on the first screen after the scripts. */
+:root:has(main[data-ttr-design="wdp-v2"]) {
+  --wdp-font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.v2-later {
+  background: #dfe5ec;
+}
+`);

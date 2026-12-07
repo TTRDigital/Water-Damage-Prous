@@ -8,7 +8,7 @@ import { PortableBody } from "@/components/ui/PortableBody";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { CallIcon, CheckIcon, ClockIcon, PinIcon, ShieldIcon } from "@/components/ui/Icon";
 import { JobPicture, PHOTOS, TTR_DESIGN, areaHref, crumbs, faqForSchema, niceDate, photosFor, relatedServices, siteBlocks, splitBody, stripRich, type JobPhoto } from "@/components/pages/v2/shared";
-import "./v2/direction-b.css";
+import { directionB } from "./v2/direction-b.styles";
 
 export { postAsPage } from "@/components/pages/v2/shared";
 
@@ -59,6 +59,7 @@ export async function ContentPageView({ page, post, category }: { page: ContentP
         <JsonLd key={i} data={data} />
       ))}
 
+      <style dangerouslySetInnerHTML={{ __html: directionB }} />
       <div className="v2b">
         {/* Title band */}
         <section className="v2b-top" aria-labelledby="v2b-title">
@@ -195,7 +196,7 @@ export async function ContentPageView({ page, post, category }: { page: ContentP
                 </section>
                 {ph ? (
                   <figure className="v2b-photo">
-                    <JobPicture photo={ph} sizes="(max-width: 800px) 100vw, 760px" />
+                    <JobPicture photo={ph} sizes="(max-width: 800px) calc(100vw - 40px), 760px" />
                     <figcaption>{ph.caption}</figcaption>
                   </figure>
                 ) : null}
@@ -379,7 +380,7 @@ export async function ContentPageView({ page, post, category }: { page: ContentP
                   return (
                     <li key={s.href}>
                       <a href={s.href}>
-                        <JobPicture photo={ph} sizes="(max-width: 640px) 100vw, 360px" />
+                        <JobPicture photo={ph} sizes="(max-width: 640px) calc(100vw - 40px), 360px" />
                         <span className="v2b-related__body">
                           <strong>{s.title}</strong>
                           <span>{stripRich(s.text)}</span>

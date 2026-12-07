@@ -1,4 +1,5 @@
 import { preload } from "react-dom";
+import { LaterPicture } from "./LaterPicture";
 import type { Category, ContentPage, InsuranceSection, Page, Post, PtBlock, ReviewsSection, Section, ServicesSection, AreaMapSection, FaqSection, HelpSection, SiteSettings } from "@/lib/types";
 
 /*
@@ -141,6 +142,7 @@ export function photosFor(title: string): { hero: JobPhoto; inline: JobPhoto[] }
 export function JobPicture({ photo, sizes, hero = false, preloadHero = true, className }: { photo: JobPhoto; sizes: string; hero?: boolean; preloadHero?: boolean; className?: string }) {
   const srcSet = photo.widths.map((w) => `/images/v2/${photo.key}-${w}.webp ${w}w`).join(", ");
   if (hero && preloadHero) preload(`/images/v2/${photo.key}-640.webp`, { as: "image", fetchPriority: "high", imageSrcSet: srcSet, imageSizes: sizes, type: "image/webp" });
+  if (!hero) return <LaterPicture srcSet={srcSet} sizes={sizes} src={`/images/v2/${photo.key}-800.jpg`} alt={photo.alt} width={photo.w} height={photo.h} className={className} />;
   return (
     <picture>
       <source type="image/webp" srcSet={srcSet} sizes={sizes} />
@@ -226,3 +228,17 @@ export function niceDate(d?: string) {
 export const stripRich = (s: string) => s.replace(/\*/g, "");
 
 export type Settings = SiteSettings;
+
+/**
+ * The design's stylesheet is printed in a <style> tag by ContentPageView, not imported: an imported
+ * stylesheet would be bundled into every page on the same route (old posts, service and area pages).
+ * Comments and extra spaces are taken out once, when the module loads.
+ */
+export function minifyCss(css: string) {
+  return css
+    .replace(/\/\*[\s\S]*?\*\//g, "")
+    .replace(/\s+/g, " ")
+    .replace(/\s*([{};:,>])\s*/g, "$1")
+    .replace(/;}/g, "}")
+    .trim();
+}
