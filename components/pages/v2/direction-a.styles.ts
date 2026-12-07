@@ -75,6 +75,7 @@ export const directionA = minifyCss(`
 
 /* Buttons */
 .v2a-btn {
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
   justify-content: center;
