@@ -14,7 +14,8 @@ import { AttributionCapture } from "@/components/forms/AttributionCapture";
  * Header, footer and site-wide behaviors around a page. `footerLinkLabels`: footer links this page
  * labels differently (see Page.footerLinkLabels).
  */
-export async function SiteShell({ children, onHome = false, footerLinkLabels }: { children: ReactNode; onHome?: boolean; footerLinkLabels?: Link[] }) {
+/** ttrDesign: set only by the TTR OS content page template (data-ttr-design on <main>, read by TTR OS's design check). */
+export async function SiteShell({ children, onHome = false, footerLinkLabels, ttrDesign }: { children: ReactNode; onHome?: boolean; footerLinkLabels?: Link[]; ttrDesign?: string }) {
   const settings = await getSiteSettings();
   return (
     <>
@@ -23,7 +24,7 @@ export async function SiteShell({ children, onHome = false, footerLinkLabels }: 
         Skip to content
       </a>
       <Header settings={settings} onHome={onHome} />
-      <main id="main" tabIndex={-1} style={{ outline: "none" }}>
+      <main id="main" tabIndex={-1} style={{ outline: "none" }} {...(ttrDesign ? { "data-ttr-design": ttrDesign } : {})}>
         {children}
       </main>
       <Footer settings={settings} linkLabels={footerLinkLabels} />

@@ -18,9 +18,9 @@ Next.js 16 (App Router, static export) + Sanity Studio embedded at `/cms`, Tailw
 | `/water-damage-restoration/`, `/water-extraction/`, `/fire-damage-restoration/`, `/storm-damage-restoration/`, `/commercial-water-damage/`, `/emergency-water-damage/`, `/insurance-claims/`, `/sewage-cleanup/` | 8 service pages |
 | `/vienna/`, `/mclean/`, `/tysons/`, `/falls-church/`, `/fairfax/`, `/reston/`, `/arlington/`, `/ashburn/`, `/leesburg/`, `/washington-dc/`, `/bethesda/`, `/rockville/`, `/silver-spring/`, `/frederick/`, `/winchester/`, `/fredericksburg/`, `/martinsburg/` | 17 service-area pages |
 | `/water-damage-restoration-alexandria-va/` | the Alexandria page (`/alexandria/` 301s here, as on the old site) |
-| `/<post>/` (5) | blog posts, at the root as before |
+| `/<post>/` (5) | blog posts, at the root as before; a post made later in Sanity (TTR OS's) uses the new-page design below |
 | `/category/water-damage-guides/`, `/category/uncategorized/` | category archives |
-| `/<address>/` | a new page made in Sanity ("New pages", type `contentPage`): none yet |
+| `/<address>/` | a new page made in Sanity ("New pages", type `contentPage`), built like the Water Damage Restoration page from its own sections: photo hero, trust strip, the text as section bands with centered headings, the insurance band, the services grid, the FAQ band, the form |
 | `/sitemap.xml`, `/robots.txt` | generated |
 | `/cms` | Sanity Studio |
 
