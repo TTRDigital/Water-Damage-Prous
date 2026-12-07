@@ -235,6 +235,12 @@ export type ContentPage = {
   body: PtBlock[];
   /** Extra JSON-LD for this page, as written in Sanity (one object or a list). */
   structuredData?: string;
+  /**
+   * Made by TTR OS (Sanity id ttr-seo-...). Such a page is the engine's new version of its address, so it
+   * takes the address over from an old post or text page there (once approved and published). The site's
+   * section pages always keep their address.
+   */
+  ttrOs?: boolean;
   seo: Seo;
 };
 
