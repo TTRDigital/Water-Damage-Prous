@@ -58,6 +58,15 @@ export const templateCss = minifyCss(`
   font-size: 15.5px;
 }
 /* Their form: no star rating line (these pages show no rating). */
+/*
+ * The hero's "Get Help Now" glass button: white text on the dark photo, as wdp.css means it. On the live
+ * service pages the old kit's ".kit a" colour wins and prints it dark (a known quirk kept there); these
+ * pages show it readable.
+ */
+.kit .wdp-phero .wdp-btn--ghost,
+.kit .wdp-phero .wdp-btn--ghost:hover {
+  color: #fff;
+}
 .wdp-cpage-form .wdp-form__rating {
   display: none;
 }
