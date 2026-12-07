@@ -212,6 +212,8 @@ export type Post = {
   comments?: boolean;
   /** WordPress post ID: the old page's post-<id> classes and the comment form's post ID. */
   wpId?: number;
+  /** Set by TTR OS ("v2", hidden in the Studio): this post shows in the new content page design, even an old site post. */
+  ttrDesign?: string;
   seo: Seo;
 };
 
@@ -221,15 +223,16 @@ export type Category = { slug: string; title: string; wpId?: number; seo: Seo };
 export type TextPage = { slug: string; title: string; body: PtBlock[]; wpId?: number; seo: Seo };
 
 /**
- * A new page made in Sanity (type "contentPage"), in the main design: the page hero with the title,
- * then the text. None are built in: the old site's pages are Page, Post and TextPage above.
+ * A new page made in Sanity (type "contentPage"), built like the Water Damage Restoration page from
+ * the site's own sections (components/pages/ContentPageView.tsx). None are built in: the old site's pages are Page,
+ * Post and TextPage above.
  */
 export type ContentPage = {
   slug: string;
   title: string;
   /** Line under the title in the hero. */
   intro?: string;
-  /** Hero photo, also the share image. Without one the hero is the plain dark band the Contact page has. */
+  /** Hero photo, also the share image. Without one the hero has the Water Damage Restoration page's photo. */
   image?: Img;
   body: PtBlock[];
   /** Extra JSON-LD for this page, as written in Sanity (one object or a list). */
