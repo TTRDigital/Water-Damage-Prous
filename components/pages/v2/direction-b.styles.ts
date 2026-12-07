@@ -65,6 +65,7 @@ export const directionB = minifyCss(`
 
 /* Buttons */
 .v2b-btn {
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
   justify-content: center;
