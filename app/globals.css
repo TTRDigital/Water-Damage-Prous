@@ -5,6 +5,8 @@
 @layer theme, base, components, utilities;
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/utilities.css" layer(utilities);
+/* The TTR OS content page design prints its own styles (components/pages/v2); Tailwind does not read them. */
+@source not "../components/pages/v2";
 
 @import "./styles/reset.css";
 @import "./styles/kit.css";
