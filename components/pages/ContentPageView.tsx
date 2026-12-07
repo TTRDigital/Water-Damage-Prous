@@ -17,7 +17,7 @@ export { postAsPage } from "@/components/pages/v2/shared";
  * with water on the floor right now:
  *
  *   dark photo hero with the 24/7 call button and the short answer, plus a "right now" card
- *   > trust row > "On this page" > the text in sections, beside a sticky call card (desktop)
+ *   > trust row > "On this page" > the text in sections, beside a call card that stays in view (desktop)
  *   > the site's own job photos between sections > insurance help > reviews > FAQ
  *   > service areas > related services > the site's form > closing call band.
  *   Phones get a call bar fixed to the bottom of the screen.
@@ -125,7 +125,7 @@ export async function ContentPageView({ page, post, category }: { page: ContentP
           </div>
         </div>
 
-        {/* Text + sticky call card */}
+        {/* Text + the call card that stays in view */}
         <div className="v2a-wrap v2a-main">
           <article className="v2a-article">
             {parts.length > 2 ? (
