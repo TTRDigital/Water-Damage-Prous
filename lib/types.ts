@@ -9,6 +9,9 @@ export type Picture = { webp?: string; webpSizes?: string; srcset?: string; size
 
 export type Img = { src: string; alt: string; width: number; height: number; picture?: Picture; /** The media-library file this photo replaced (lib/photos.ts): Sanity's seeded copy of that file maps here. */ was?: string; /** The width and height of that file (kept for the share tags, lib/seo.ts). */ wasSize?: [number, number]; /** Where the subject is (CSS object-position, e.g. "35% 50%"): frames crop around it. */ pos?: string };
 export type Link = { label: string; href: string };
+/** A header menu item's dropdown (components/layout/Header.tsx): the site's own pages, in groups. */
+export type NavGroup = { heading?: string; links: Link[] };
+export type NavItem = Link & { groups?: NavGroup[] };
 export type Seo = { title: string; description: string; noIndex?: boolean; image?: Img };
 
 /** A button as the old site drew it: red (primary) or glass (ghost); the call button has the phone icon and the pulse. */

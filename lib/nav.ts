@@ -1,0 +1,41 @@
+import type { Link, NavGroup, NavItem, SiteSettings } from "@/lib/types";
+import { getContentPages, getPages, getPosts } from "@/lib/content";
+
+/**
+ * The header menu with its dropdowns, built from the site's own pages so a new page shows up by itself:
+ * Services (every service page), Locations (every city page, by state) and Guides (TTR OS's content pages and
+ * the blog posts). The top items and their order are Site settings' menu; Guides goes before About.
+ * Pages set to noindex are left out.
+ */
+const STATES: [string, RegExp][] = [
+  ["Virginia", /, VA$/],
+  ["DC & Maryland", /, (DC|MD)$/],
+  ["West Virginia", /, WV$/],
+];
+
+export async function getNav(settings: SiteSettings): Promise<NavItem[]> {
+  const [pages, content, posts] = await Promise.all([getPages(), getContentPages(), getPosts()]);
+  const live = <T extends { seo: { noIndex?: boolean } }>(list: T[]) => list.filter((x) => !x.seo.noIndex);
+
+  const services: NavGroup[] = [{ links: live(pages.filter((p) => p.kind === "service")).map((p) => ({ label: p.name, href: `/${p.slug}/` })) }];
+
+  // The city pages, plus the old site's Alexandria page (its own template, listed in the footer).
+  const cities: Link[] = live(pages.filter((p) => p.kind === "location")).map((p) => ({ label: p.name, href: `/${p.slug}/` }));
+  const alexandria = settings.footer.columns.flatMap((c) => c.links).find((l) => l.href === "/water-damage-restoration-alexandria-va/");
+  if (alexandria && !cities.some((c) => c.href === alexandria.href)) cities.push({ label: "Alexandria, VA", href: alexandria.href });
+  const locations: NavGroup[] = STATES.map(([heading, re]) => ({ heading, links: cities.filter((c) => re.test(c.label)) })).filter((g) => g.links.length);
+
+  const guides: NavGroup[] = [
+    { heading: "Guides", links: live(content).map((c) => ({ label: c.title, href: `/${c.slug}/` })) },
+    { heading: "From the blog", links: live(posts).map((p) => ({ label: p.title, href: `/${p.slug}/` })) },
+  ].filter((g) => g.links.length);
+
+  const items: NavItem[] = [];
+  for (const m of settings.menu) {
+    if (/about/i.test(m.label) && guides.length) items.push({ label: "Guides", href: "/category/water-damage-guides/", groups: guides });
+    if (m.href === "/#services") items.push({ ...m, groups: services });
+    else if (m.href === "/#locations") items.push({ ...m, groups: locations });
+    else items.push(m);
+  }
+  return items;
+}

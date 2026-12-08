@@ -398,9 +398,130 @@ a.wdp-btn[href^="tel:"]:hover {
   transform-origin: left;
   transition: transform 0.25s var(--wdp-ease);
 }
+.wdp-nav__link:hover,
+.wdp-nav__link:active {
+  color: inherit;
+}
 .wdp-nav__link:hover::after,
 .wdp-nav__link:focus-visible::after {
   transform: scaleX(1);
+}
+/* Dropdowns: a white card under the menu item listing the site's pages (components/layout/Header.tsx). */
+.wdp-nav__item {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.wdp-nav__more,
+.wdp-nav__more:hover,
+.wdp-nav__more:focus {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 28px;
+  margin-left: 2px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.wdp-nav__more svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.25s var(--wdp-ease);
+}
+.wdp-sub {
+  position: absolute;
+  z-index: 5;
+  top: 100%;
+  left: -24px;
+  padding-top: 14px;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity 0.2s var(--wdp-ease),
+    transform 0.25s var(--wdp-ease),
+    visibility 0s linear 0.25s;
+}
+.wdp-sub__in {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 8px 36px;
+  min-width: 260px;
+  padding: 22px 26px;
+  border-radius: 20px;
+  background: var(--wdp-white);
+  color: var(--wdp-ink);
+  box-shadow:
+    0 1px 2px rgba(11, 22, 34, 0.06),
+    0 30px 60px -24px rgba(11, 22, 34, 0.38);
+}
+.wdp-sub__head {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--wdp-gold-ink);
+}
+.wdp-sub ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.wdp-sub a {
+  display: block;
+  max-width: 300px;
+  padding: 7px 0;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--wdp-ink);
+  text-decoration: none;
+  transition:
+    color 0.15s,
+    transform 0.2s var(--wdp-ease);
+}
+.wdp-sub a:hover,
+.wdp-sub a:focus-visible {
+  color: var(--wdp-gold-ink);
+  transform: translateX(3px);
+}
+@media (min-width: 901px) {
+  /* Sized to its content (not to the menu item); a panel with several groups is centred under its item. */
+  .wdp-sub {
+    width: max-content;
+  }
+  .wdp-sub--wide {
+    left: 50%;
+    translate: -50% 0;
+  }
+  .wdp-sub a {
+    max-width: 280px;
+  }
+  .wdp-nav__item.has-sub:is(:hover, :focus-within, .is-open):not(.is-shut)
+    .wdp-sub {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    transition:
+      opacity 0.2s var(--wdp-ease),
+      transform 0.25s var(--wdp-ease);
+  }
+  .wdp-nav__item.has-sub:is(:hover, :focus-within, .is-open):not(.is-shut)
+    .wdp-nav__more
+    svg {
+    transform: rotate(180deg);
+  }
 }
 .wdp-header__spacer {
   display: none;
@@ -489,6 +610,58 @@ a.wdp-btn[href^="tel:"]:hover {
   }
   .wdp-nav.is-open .wdp-nav__link::after {
     display: none;
+  }
+  /* The phone menu scrolls on its own; each dropdown opens under its item with the arrow button. */
+  .wdp-nav.is-open {
+    max-height: calc(100svh - var(--wdp-header-h));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .wdp-nav.is-open .wdp-nav__item {
+    flex-wrap: wrap;
+    border-bottom: 1px solid var(--wdp-line);
+  }
+  .wdp-nav.is-open .wdp-nav__item .wdp-nav__link {
+    flex: 1 1 auto;
+    border-bottom: 0;
+  }
+  .wdp-nav.is-open .wdp-nav__more {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--wdp-mist);
+  }
+  .wdp-nav.is-open .wdp-nav__item.is-open .wdp-nav__more svg {
+    transform: rotate(180deg);
+  }
+  .wdp-sub,
+  .wdp-sub--wide {
+    position: static;
+    flex: 1 1 100%;
+    display: none;
+    padding: 0 0 14px;
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+  }
+  .wdp-nav__item.is-open .wdp-sub {
+    display: block;
+  }
+  .wdp-sub__in {
+    grid-auto-flow: row;
+    min-width: 0;
+    padding: 4px 0 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+  .wdp-sub__head {
+    margin-top: 10px;
+  }
+  .wdp-sub a {
+    max-width: none;
+    padding: 9px 0;
+    font-size: 16px;
   }
   .wdp-header.is-menu-open {
     background: var(--wdp-white);

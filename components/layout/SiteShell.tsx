@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import type { Link } from "@/lib/types";
 import { getSiteSettings } from "@/lib/content";
+import { getNav } from "@/lib/nav";
 import { businessSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { Header } from "@/components/layout/Header";
@@ -18,13 +19,14 @@ import { AttributionCapture } from "@/components/forms/AttributionCapture";
 /** ttrDesign: set only by the TTR OS content page template (data-ttr-design on <main>, read by TTR OS's design check). */
 export async function SiteShell({ children, onHome = false, footerLinkLabels, ttrDesign }: { children: ReactNode; onHome?: boolean; footerLinkLabels?: Link[]; ttrDesign?: string }) {
   const settings = await getSiteSettings();
+  const nav = await getNav(settings);
   return (
     <>
       <JsonLd data={businessSchema(settings)} />
       <a href="#main" className="wdp-skip">
         Skip to content
       </a>
-      <Header settings={settings} onHome={onHome} />
+      <Header settings={settings} nav={nav} onHome={onHome} />
       <main id="main" tabIndex={-1} style={{ outline: "none" }} {...(ttrDesign ? { "data-ttr-design": ttrDesign } : {})}>
         {children}
       </main>

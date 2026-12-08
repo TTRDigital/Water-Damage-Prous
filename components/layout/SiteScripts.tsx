@@ -33,6 +33,53 @@ export function SiteScripts() {
       cleanups.push(() => toggle.removeEventListener("click", onToggle));
     }
 
+    /*
+     * Menu dropdowns (components/layout/Header.tsx). Wide screens also open them on hover and focus (CSS);
+     * the arrow button opens and closes one (touch, keyboard, phone menu). Escape or a click outside closes it.
+     */
+    const subItems = Array.from(document.querySelectorAll<HTMLElement>(".wdp-nav__item.has-sub"));
+    const setSub = (li: HTMLElement, open: boolean) => {
+      li.classList.toggle("is-open", open);
+      li.querySelector(".wdp-nav__more")?.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+    const closeSubs = (except?: HTMLElement) => subItems.forEach((li) => li !== except && li.classList.contains("is-open") && setSub(li, false));
+    const subHandlers = subItems.map((li) => {
+      const btn = li.querySelector<HTMLButtonElement>(".wdp-nav__more");
+      const h = () => {
+        const open = !li.classList.contains("is-open");
+        closeSubs(li);
+        setSub(li, open);
+      };
+      btn?.addEventListener("click", h);
+      return () => btn?.removeEventListener("click", h);
+    });
+    const onSubKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      const open = subItems.find((li) => li.classList.contains("is-open") || li.contains(document.activeElement));
+      if (!open) return;
+      setSub(open, false);
+      open.classList.add("is-shut");
+      open.querySelector<HTMLElement>(".wdp-nav__more")?.focus();
+    };
+    const onSubClick = (e: MouseEvent) => {
+      if (!(e.target as Element).closest?.(".wdp-nav__item.has-sub")) closeSubs();
+    };
+    // After Escape a hovered or focused dropdown stays shut until the pointer or focus leaves it.
+    const unshut = subItems.map((li) => {
+      const h = () => li.classList.remove("is-shut");
+      li.addEventListener("mouseleave", h);
+      li.addEventListener("focusout", (e) => !li.contains(e.relatedTarget as Node) && h());
+      return () => li.removeEventListener("mouseleave", h);
+    });
+    document.addEventListener("keydown", onSubKey);
+    document.addEventListener("click", onSubClick);
+    cleanups.push(() => {
+      subHandlers.forEach((h) => h());
+      unshut.forEach((h) => h());
+      document.removeEventListener("keydown", onSubKey);
+      document.removeEventListener("click", onSubClick);
+    });
+
     /* Hero slideshow. Its 2nd and 3rd photos wait in data-later (components/sections/HeroSlides.tsx) until the page has loaded. */
     const later = () =>
       document.querySelectorAll<HTMLElement>(".wdp-hero__slide[data-later]").forEach((el) => {
