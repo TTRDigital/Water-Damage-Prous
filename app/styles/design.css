@@ -148,7 +148,6 @@ body {
 
 /* ---- Eyebrow labels: a short gold bar, then tracked uppercase ---------- */
 .wdp-kicker,
-.wdp-trust__label,
 .wdp-istep__n {
   display: inline-flex;
   align-items: center;
@@ -1326,115 +1325,6 @@ a.wdp-btn[href^="tel:"]:hover {
   .wdp-proof__item:nth-child(2n + 1) {
     padding-left: 0;
     border-left: 0;
-  }
-}
-
-/* "As trusted & reviewed on": a gold band, the names large and gliding past (SiteScripts doubles them,
-   the copy is aria-hidden). Without JS or with reduced motion they simply wrap. */
-.wdp-trust {
-  background: var(--wdp-gold);
-  color: var(--wdp-navy);
-  overflow: hidden;
-}
-.wdp-trust__row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px 36px;
-  padding-block: clamp(26px, 3.4vw, 44px);
-}
-.wdp-trust__label {
-  flex: 0 0 auto;
-  color: var(--wdp-navy);
-}
-.wdp-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  white-space: nowrap;
-  font-family: var(--wdp-font-display);
-  font-size: clamp(34px, 5.6vw, 88px);
-  font-weight: 600;
-  letter-spacing: -0.045em;
-  line-height: 1;
-  color: var(--wdp-navy);
-}
-.wdp-badge svg {
-  width: 0.7em;
-  height: 0.7em;
-  stroke: currentColor;
-  stroke-width: 2.2;
-  fill: none;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.wdp-badge .g,
-.wdp-badge .star,
-.wdp-badge .yelp {
-  color: inherit;
-}
-.wdp-trust__row.is-marquee {
-  flex-wrap: nowrap;
-}
-.wdp-trust__track {
-  display: flex;
-  flex: 1 1 auto;
-  min-width: 0;
-  overflow: hidden;
-  -webkit-mask-image: linear-gradient(
-    90deg,
-    transparent,
-    #000 6%,
-    #000 94%,
-    transparent
-  );
-  mask-image: linear-gradient(
-    90deg,
-    transparent,
-    #000 6%,
-    #000 94%,
-    transparent
-  );
-}
-.wdp-trust__set {
-  display: flex;
-  flex: 0 0 auto;
-  align-items: center;
-  gap: 48px;
-  padding-right: 48px;
-  animation: wdp-marquee 42s linear infinite;
-}
-/* A small star between names (decorative). */
-.wdp-trust__set .wdp-badge::after {
-  content: "✦";
-  content: "✦" / "";
-  margin-left: 36px;
-  font-size: 0.5em;
-  opacity: 0.6;
-}
-.wdp-trust__track:hover .wdp-trust__set {
-  animation-play-state: paused;
-}
-@keyframes wdp-marquee {
-  to {
-    transform: translateX(-100%);
-  }
-}
-/* The label above, the names gliding across the full width (after Alpha's marquee band). */
-.wdp-trust__row.is-marquee {
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 18px;
-}
-.wdp-trust__row.is-marquee .wdp-trust__track {
-  width: 100%;
-}
-@media (max-width: 700px) {
-  .wdp-trust__row.is-marquee {
-    gap: 14px;
-  }
-  .wdp-trust__row.is-marquee .wdp-trust__track {
-    width: 100%;
   }
 }
 

@@ -392,23 +392,6 @@ export function SiteScripts() {
         io.observe(j.el);
       }
       cleanups.push(() => io.disconnect());
-
-      /* "Trusted & reviewed on": the badges glide past; the second copy is decoration (aria-hidden). */
-      document.querySelectorAll<HTMLElement>(".wdp-trust__row").forEach((row) => {
-        const badges = Array.from(row.querySelectorAll<HTMLElement>(":scope > .wdp-badge"));
-        if (badges.length < 3) return;
-        const track = document.createElement("div");
-        track.className = "wdp-trust__track";
-        const set = document.createElement("div");
-        set.className = "wdp-trust__set";
-        badges.forEach((b) => set.appendChild(b));
-        const copy = set.cloneNode(true) as HTMLElement;
-        copy.setAttribute("aria-hidden", "true");
-        copy.dataset.design = "trust-marquee";
-        track.append(set, copy);
-        row.appendChild(track);
-        row.classList.add("is-marquee");
-      });
     }
 
     return () => cleanups.forEach((c) => c());

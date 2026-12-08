@@ -25,7 +25,7 @@ import type {
 } from "@/lib/types";
 import { Rich } from "@/components/ui/Rich";
 import { Photo } from "@/components/ui/Photo";
-import { CallIcon, CheckIcon, Icon, LockIcon, PinIcon, ShieldIcon, XIcon } from "@/components/ui/Icon";
+import { CallIcon, CheckIcon, Icon, LockIcon, PinIcon, XIcon } from "@/components/ui/Icon";
 import { LeadForm } from "@/components/forms/LeadForm";
 import { HeroSlides } from "@/components/sections/HeroSlides";
 import { mapEmbedUrl } from "@/lib/maps";
@@ -210,53 +210,6 @@ function Proof({ s }: { s: ProofSection }) {
             <div className="wdp-proof__lab">{it.label}</div>
           </div>
         ))}
-      </div>
-    </section>
-  );
-}
-
-/** The site-wide "As trusted & reviewed on" strip (Site settings). */
-export function Trust({ settings }: { settings: SiteSettings }) {
-  const badge = (b: string, i: number) => {
-    if (/^5\.0 Google$/i.test(b))
-      return (
-        <span key={i} className="wdp-badge">
-          <span className="g">G</span>
-          <span className="star" aria-hidden="true">
-            ★
-          </span>
-          {b}
-        </span>
-      );
-    if (/^yelp$/i.test(b))
-      return (
-        <span key={i} className="wdp-badge">
-          <span className="yelp">{b}</span>
-        </span>
-      );
-    if (/^(IICRC|We Bill Insurance)$/i.test(b))
-      return (
-        <span key={i} className="wdp-badge">
-          <ShieldIcon /> {b}
-        </span>
-      );
-    if (/licensed/i.test(b))
-      return (
-        <span key={i} className="wdp-badge">
-          <CheckIcon /> {b}
-        </span>
-      );
-    return (
-      <span key={i} className="wdp-badge">
-        {b}
-      </span>
-    );
-  };
-  return (
-    <section className="wdp-trust" aria-label="Certifications and reviews">
-      <div className="wdp-container wdp-trust__row">
-        <span className="wdp-trust__label">{settings.trustLabel}</span>
-        {settings.trustBadges.map(badge)}
       </div>
     </section>
   );
@@ -940,7 +893,8 @@ export function Sections({ sections, settings, trackPage, startIndex = 0 }: { se
           case "proof":
             return <Proof key={key} s={s} />;
           case "trust":
-            return <Trust key={key} settings={settings} />;
+            // The "As trusted & reviewed on" band was removed at Kia's request (Dec 2026); the CMS type stays.
+            return null;
           case "benefits":
             return <Benefits key={key} s={s} />;
           case "help":
