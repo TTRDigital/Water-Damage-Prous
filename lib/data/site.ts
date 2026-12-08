@@ -21,7 +21,7 @@ export const fallbackSettings: SiteSettings = {
   logoFull: { src: "/images/uploads/2025/04/Asset-13-1-removebg-preview.png", alt: "Water Damage Pro logo", width: 195, height: 222 },
   menu: [
     { label: "Services", href: "/#services" },
-    { label: "Locations", href: "/#locations" },
+    { label: "Areas We Serve", href: "/#locations" },
     { label: "Reviews", href: "/#reviews" },
     { label: "About", href: "/about/" },
     { label: "Contact", href: "/contact/" },

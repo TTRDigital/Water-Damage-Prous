@@ -3,7 +3,7 @@ import { getContentPages, getPages, getPosts } from "@/lib/content";
 
 /**
  * The header menu with its dropdowns, built from the site's own pages so a new page shows up by itself:
- * Services (every service page), Locations (every city page, by state) and Guides (TTR OS's content pages and
+ * Services (every service page), Areas We Serve (every city page, by state) and Guides (TTR OS's content pages and
  * the blog posts). The top items and their order are Site settings' menu; Guides goes before About.
  * Pages set to noindex are left out.
  */
@@ -31,10 +31,12 @@ export async function getNav(settings: SiteSettings): Promise<NavItem[]> {
   ].filter((g) => g.links.length);
 
   const items: NavItem[] = [];
-  for (const m of settings.menu) {
+  // No "Reviews" item: the reviews are on the home page, About and every service page (Kia, Dec 2026).
+  for (const m of settings.menu.filter((x) => x.href !== "/#reviews")) {
     if (/about/i.test(m.label) && guides.length) items.push({ label: "Guides", href: "/category/water-damage-guides/", groups: guides });
     if (m.href === "/#services") items.push({ ...m, groups: services });
-    else if (m.href === "/#locations") items.push({ ...m, groups: locations });
+    // "Areas We Serve" (the redesign's name for it): Sanity's menu still says "Locations", which the live site shows.
+    else if (m.href === "/#locations") items.push({ ...m, label: m.label === "Locations" ? "Areas We Serve" : m.label, groups: locations });
     else items.push(m);
   }
   return items;
