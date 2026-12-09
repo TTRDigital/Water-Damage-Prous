@@ -499,9 +499,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -531,7 +530,7 @@ export const fallbackPages: Page[] = [
         "kicker": "Meet The Team",
         "heading": "Real neighbors, ready when you need us.",
         "paragraphs": [
-          "Water Damage Pro was built on a simple idea: when disaster hits your home, you deserve a local team that answers the phone, shows up fast, and treats your property with respect. We’re based right here in Vienna, VA — not a national call center — and we’ve restored more than 1,000 homes and businesses across the DMV.",
+          "Water Damage Pro was built on a simple idea: when disaster hits your home, you deserve a local team that answers the phone, shows up fast, and treats your property with respect. We’re based right here in Vienna, VA — not a national call center.",
           "Every one of our technicians is IICRC certified and trained to handle water, fire, and storm damage the right way. We’re fully licensed and insured, we document everything for your insurance, and we’re on call 24 hours a day, 365 days a year."
         ],
         "image": {
@@ -555,8 +554,8 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "mark": "accent",
-            "value": "1,000+",
-            "label": "Homes & businesses restored"
+            "value": "Direct",
+            "label": "Insurance billing"
           },
           {
             "mark": "star",
@@ -772,7 +771,7 @@ export const fallbackPages: Page[] = [
     ],
     "seo": {
       "title": "About Water Damage Pro - Water Damage Pro",
-      "description": "Meet Water Damage Pro, a locally owned, IICRC-certified restoration team in Vienna, VA serving the DMV 24/7. 1,000+ homes restored, 5-star rated."
+      "description": "Meet Water Damage Pro, a locally owned, IICRC-certified restoration team in Vienna, VA serving the DMV 24/7. We document the damage and bill your insurance directly."
     }
   },
   {
@@ -1000,9 +999,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -1448,9 +1446,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -1896,9 +1893,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -2344,9 +2340,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -2792,9 +2787,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Properties Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -3285,9 +3279,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -3633,9 +3626,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Claims Restored"
+            "value": "24/7",
+            "label": "Emergency"
           },
           {
             "mark": "star",
@@ -3985,9 +3977,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -4433,9 +4424,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -4466,7 +4456,7 @@ export const fallbackPages: Page[] = [
         "heading": "Local, certified help — minutes away.",
         "paragraphs": [
           "Water Damage Pro is based right here in Vienna, VA. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -4875,9 +4865,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -4908,7 +4897,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for McLean.",
         "paragraphs": [
           "Water Damage Pro is based right here in McLean, VA. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -5323,9 +5312,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -5356,7 +5344,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Tysons.",
         "paragraphs": [
           "Water Damage Pro is based right here in Tysons, VA. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -5771,9 +5759,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -5804,7 +5791,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Falls Church.",
         "paragraphs": [
           "Water Damage Pro is based right here in Falls Church, VA. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -6219,9 +6206,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -6252,7 +6238,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Fairfax.",
         "paragraphs": [
           "Water Damage Pro is based right here in Fairfax, VA. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -6667,9 +6653,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -6700,7 +6685,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Reston.",
         "paragraphs": [
           "Water Damage Pro is based right here in Reston, VA. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -7115,9 +7100,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -7148,7 +7132,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Arlington.",
         "paragraphs": [
           "Water Damage Pro is based right here in Arlington, VA. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -7563,9 +7547,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -7596,7 +7579,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Ashburn.",
         "paragraphs": [
           "Water Damage Pro is based right here in Ashburn, VA. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -8011,9 +7994,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -8044,7 +8026,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Leesburg.",
         "paragraphs": [
           "Water Damage Pro is based right here in Leesburg, VA. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -8459,9 +8441,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -8492,7 +8473,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Washington.",
         "paragraphs": [
           "Water Damage Pro is based right here in Washington, DC. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -8907,9 +8888,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -8940,7 +8920,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Bethesda.",
         "paragraphs": [
           "Water Damage Pro is based right here in Bethesda, MD. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -9355,9 +9335,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -9388,7 +9367,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Rockville.",
         "paragraphs": [
           "Water Damage Pro is based right here in Rockville, MD. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -9803,9 +9782,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -9836,7 +9814,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Silver Spring.",
         "paragraphs": [
           "Water Damage Pro is based right here in Silver Spring, MD. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -10251,9 +10229,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -10284,7 +10261,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Frederick.",
         "paragraphs": [
           "Water Damage Pro is based right here in Frederick, MD. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -10699,9 +10676,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -10732,7 +10708,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Winchester.",
         "paragraphs": [
           "Water Damage Pro is based right here in Winchester, VA. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -11147,9 +11123,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -11180,7 +11155,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Fredericksburg.",
         "paragraphs": [
           "Water Damage Pro is based right here in Fredericksburg, VA. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
@@ -11595,9 +11570,8 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Proof and credentials",
         "items": [
           {
-            "mark": "check",
-            "value": "1,000+",
-            "label": "Homes Restored"
+            "value": "Direct",
+            "label": "Insurance Billing"
           },
           {
             "mark": "star",
@@ -11628,7 +11602,7 @@ export const fallbackPages: Page[] = [
         "heading": "Fast, certified restoration for Martinsburg.",
         "paragraphs": [
           "Water Damage Pro is based right here in Martinsburg, WV. When a pipe bursts or a storm floods your basement, you don’t want a national call center — you want a local crew that knows the area and can be at your door fast. That’s us.",
-          "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
+          "Our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/07/split-flood-1448.jpg",
