@@ -27,12 +27,12 @@ export const fallbackSettings: SiteSettings = {
     { label: "Contact", href: "/contact/" },
   ],
   trustLabel: "As trusted & reviewed on",
-  trustBadges: ["IICRC", "5.0 Google", "BBB A+", "Yelp", "Angi", "We Bill Insurance", "Licensed & Insured"],
+  trustBadges: ["IICRC", "5.0 Google", "Yelp", "Angi", "We Bill Insurance", "Licensed & Insured"],
   footer: {
     ctaHeading: "Need help right now?",
     ctaText: "Certified technicians dispatched fast — 24/7 across the DMV.",
-    description: "The DMV’s fastest, most trusted water, fire & storm damage restoration team. Locally owned in Vienna, VA — certified, insured, and on call 24/7.",
-    badges: ["IICRC Certified", "Licensed & Insured", "BBB A+", "★ 5.0 Google"],
+    description: "Water, fire & storm damage restoration across Northern Virginia, DC and Maryland. Locally owned in Vienna, VA — certified, insured, and on call 24/7.",
+    badges: ["IICRC Certified", "Licensed & Insured", "★ 5.0 Google"],
     columns: [
       {
         heading: "Services",
