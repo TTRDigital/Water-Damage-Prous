@@ -1,0 +1,149 @@
+/*
+ * Additions to the old site's stylesheets. Nothing here changes how the old pages look: the
+ * fonts are the same files under next/font's names, and the rest styles what the old forms did
+ * not have (consent checkbox, error and sending states).
+ */
+
+/* Fonts: the design's Plus Jakarta Sans and Inter, self-hosted by next/font (same files Google served). */
+:root {
+  --wdp-font-display: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --wdp-font-body: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Lead forms: consent checkbox, error and success states (new; the old form had none). */
+.wdp-consent {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  margin: 2px 0 12px;
+  font-family: var(--wdp-font-body);
+  font-size: 12px;
+  line-height: 1.45;
+  font-weight: 500;
+  color: var(--wdp-muted);
+  text-align: left;
+  cursor: pointer;
+}
+.kit .wdp-consent {
+  color: var(--wdp-muted);
+}
+.wdp-consent input {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  margin-top: 1px;
+  accent-color: var(--wdp-red);
+}
+.wdp-form__error {
+  margin: -4px 0 10px;
+  font-family: var(--wdp-font-body);
+  font-size: 12.5px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--wdp-red-ink);
+}
+.wdp-field[aria-invalid="true"] {
+  border-color: var(--wdp-red);
+}
+.wdp-form__done {
+  text-align: center;
+  padding: 26px 10px;
+}
+.wdp-form__done h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+.wdp-form__done p {
+  margin: 0;
+  color: #33465a;
+  line-height: 1.6;
+  font-size: 15px;
+}
+.wdp-form__done a {
+  color: #e11d1d;
+  font-weight: 700;
+}
+.wdp-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/*
+ * Text of a new page made in Sanity (type "contentPage", components/pages/ContentPageView.tsx).
+ * Only that page has .wdp-text; the sizes and colors are the design's own (section headings, the
+ * About page's paragraphs, the red links).
+ */
+.wdp-text {
+  background: #fff;
+}
+.wdp-text__body {
+  max-width: 860px;
+  font-family: var(--wdp-font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: normal;
+  text-transform: none;
+  color: #33465a;
+}
+.wdp-text__body > :first-child {
+  margin-top: 0;
+}
+.wdp-text__body > :last-child {
+  margin-bottom: 0;
+}
+.wdp-text__body p {
+  margin: 0 0 14px;
+}
+.kit .wdp-text__body h2,
+.wdp-text__body h3,
+.wdp-text__body h4 {
+  margin: 34px 0 14px;
+  font-family: var(--wdp-font-display);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--wdp-ink);
+}
+.kit .wdp-text__body h2 {
+  font-size: clamp(26px, 3.2vw, 34px);
+}
+.wdp-text__body h3 {
+  font-size: clamp(20px, 2.2vw, 24px);
+}
+.wdp-text__body h4 {
+  margin-top: 26px;
+  font-size: 18px;
+}
+.wdp-text__body ul,
+.wdp-text__body ol {
+  margin: 0 0 14px;
+  padding-left: 22px;
+}
+.wdp-text__body li {
+  margin-bottom: 6px;
+}
+.kit .wdp-text__body a {
+  color: var(--wdp-red-ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.wdp-text__body blockquote {
+  margin: 24px 0;
+  padding: 20px 24px;
+  background: var(--wdp-paper);
+  border: 1px solid var(--wdp-line);
+  border-left: 4px solid var(--wdp-red);
+  border-radius: var(--wdp-radius);
+}
+.wdp-text__body blockquote p:last-child {
+  margin-bottom: 0;
+}
+.wdp-text__body .has-small-font-size {
+  font-size: 13px;
+  color: var(--wdp-muted);
+}

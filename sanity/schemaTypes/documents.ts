@@ -43,15 +43,6 @@ export const siteSettings = defineType({
       group: "trust",
     }),
     defineField({
-      name: "reviewsWidget",
-      title: "Reviews widget link",
-      description:
-        "GoHighLevel → Reputation → Widgets → embed code: the link inside the iframe’s src (https://reputationhub.site/reputation/widgets/review_widget/…). Shows the real Google reviews in every page’s Reviews section. Leave empty to show the reviews typed into each page’s Reviews section instead.",
-      type: "url",
-      validation: (r) => r.uri({ scheme: ["https"] }).custom((v) => !v || v.startsWith("https://reputationhub.site/") || "Only reputationhub.site links load (the site’s security policy allows that host)"),
-      group: "trust",
-    }),
-    defineField({
       name: "footer",
       type: "object",
       group: "footer",

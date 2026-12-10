@@ -1,22 +1,16 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, Manrope, Sora } from "next/font/google";
+import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import { siteUrl } from "@/lib/site";
 
 /*
  * Root layout is intentionally bare: the website's styles and chrome live in app/(site) so the
- * embedded Sanity Studio at /cms loads without them.
- *
- * Type: Sora (headings, the clean geometric voice of the redesign), the Instrument Serif italic (only the
- * accent words in headings) and Manrope (text, labels, buttons), only the weights the design uses, all with
- * font-display: optional: a font that is not ready at the first render is never swapped in afterwards, so
- * nothing moves under a visitor (CLS 0). Only the headline face is preloaded, so the hero photo (the largest
- * paint) is not queued behind three font files.
+ * embedded Sanity Studio at /cms loads without them. `kit` on <body> carries the old site's
+ * global typography (app/styles/kit.css).
  */
 
-const display = Sora({ subsets: ["latin"], display: "optional", variable: "--font-display", weight: "600" });
-// The italic sets the accent words, often in the first-screen headline.
-const serifItalic = Instrument_Serif({ subsets: ["latin"], display: "optional", variable: "--font-serif-italic", weight: "400", style: "italic", preload: false });
-const sans = Manrope({ subsets: ["latin"], display: "optional", variable: "--font-sans", weight: ["400", "600", "700"], preload: false });
+const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], display: "swap", variable: "--font-jakarta", weight: ["600", "700", "800"] });
+// Inter (body text of forms, chips and footer) is mostly below the fold: not preloaded, so it never delays the hero photo.
+const inter = Inter({ subsets: ["latin"], display: "swap", variable: "--font-inter", weight: ["400", "500", "600"], preload: false });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -33,12 +27,12 @@ export const metadata: Metadata = {
   },
 };
 
-export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#0A1826" };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#0A1826" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-US" className={`${display.variable} ${serifItalic.variable} ${sans.variable}`} suppressHydrationWarning>
-      <body>{children}</body>
+    <html lang="en-US" className={`${jakarta.variable} ${inter.variable}`} suppressHydrationWarning>
+      <body className="kit">{children}</body>
     </html>
   );
 }

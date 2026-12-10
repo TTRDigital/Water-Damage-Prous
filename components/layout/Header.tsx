@@ -1,14 +1,9 @@
 import Link from "next/link";
-import type { NavItem, SiteSettings } from "@/lib/types";
+import type { SiteSettings } from "@/lib/types";
 import { CallIcon } from "@/components/ui/Icon";
 
-/**
- * The header: transparent over the photo heroes, solid once the page scrolls (components/layout/SiteScripts.tsx).
- * The menu's dropdowns list the site's own pages (lib/nav.ts): on wide screens they open on hover, on focus or
- * with the arrow button; in the phone menu each group opens with its button. The call button stays in the header
- * on desktop; phones get the call bar.
- */
-export function Header({ settings, nav, onHome }: { settings: SiteSettings; nav: NavItem[]; onHome: boolean }) {
+/** The old site's header: transparent over the photo hero, solid once the page scrolls (components/layout/SiteScripts.tsx). */
+export function Header({ settings, onHome }: { settings: SiteSettings; onHome: boolean }) {
   // On the home page the menu's /#section links stay on the page (#section), as before.
   const href = (h: string) => (onHome && h.startsWith("/#") ? h.slice(1) : h);
   return (
@@ -26,43 +21,13 @@ export function Header({ settings, nav, onHome }: { settings: SiteSettings; nav:
         </Link>
         <nav className="wdp-nav" id="wdpNav" aria-label="Primary">
           <ul className="wdp-nav__list">
-            {nav.map((m, i) => {
-              const id = `wdp-sub-${i}`;
-              const wide = (m.groups?.length ?? 0) > 1;
-              return (
-                <li key={m.href} className={m.groups ? "wdp-nav__item has-sub" : "wdp-nav__item"}>
-                  <a className="wdp-nav__link" href={href(m.href)}>
-                    {m.label}
-                  </a>
-                  {m.groups ? (
-                    <>
-                      <button className="wdp-nav__more" type="button" aria-expanded="false" aria-controls={id}>
-                        <span className="wdp-sr-only">{`Show ${m.label} pages`}</span>
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-                          <path d="m6 9 6 6 6-6" />
-                        </svg>
-                      </button>
-                      <div className={wide ? "wdp-sub wdp-sub--wide" : "wdp-sub"} id={id}>
-                        <div className="wdp-sub__in">
-                          {m.groups.map((g, j) => (
-                            <div key={j} className="wdp-sub__group">
-                              {g.heading ? <p className="wdp-sub__head">{g.heading}</p> : null}
-                              <ul>
-                                {g.links.map((l) => (
-                                  <li key={l.href}>
-                                    <a href={l.href}>{l.label}</a>
-                                  </li>
-                                ))}
-                              </ul>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
-                    </>
-                  ) : null}
-                </li>
-              );
-            })}
+            {settings.menu.map((m) => (
+              <li key={m.href}>
+                <a className="wdp-nav__link" href={href(m.href)}>
+                  {m.label}
+                </a>
+              </li>
+            ))}
           </ul>
         </nav>
         <span className="wdp-header__spacer" />

@@ -21,15 +21,13 @@ export const fallbackSettings: SiteSettings = {
   logoFull: { src: "/images/uploads/2025/04/Asset-13-1-removebg-preview.png", alt: "Water Damage Pro logo", width: 195, height: 222 },
   menu: [
     { label: "Services", href: "/#services" },
-    { label: "Areas We Serve", href: "/#locations" },
+    { label: "Locations", href: "/#locations" },
     { label: "Reviews", href: "/#reviews" },
     { label: "About", href: "/about/" },
     { label: "Contact", href: "/contact/" },
   ],
   trustLabel: "As trusted & reviewed on",
   trustBadges: ["IICRC", "5.0 Google", "BBB A+", "Yelp", "Angi", "We Bill Insurance", "Licensed & Insured"],
-  // The business's Google reviews, through GoHighLevel Reputation (client's embed code, Nov 2026).
-  reviewsWidget: "https://reputationhub.site/reputation/widgets/review_widget/f6rMvtXNf1PrO8AG2SWY",
   footer: {
     ctaHeading: "Need help right now?",
     ctaText: "Certified technicians dispatched fast — 24/7 across the DMV.",

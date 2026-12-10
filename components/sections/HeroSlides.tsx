@@ -12,7 +12,7 @@ function slideHtml(img: Img): string {
     return `<img alt="${attr(img.alt)}" decoding="async" fetchpriority="low" width="${img.width}" height="${img.height}" sizes="100vw" srcset="${attr(srcset)}" src="${attr(imageLoader({ src: img.src, width: 1440 }))}">`;
   }
   const a = (k: string, v?: string | number) => (v === undefined || v === "" ? "" : ` ${k}="${attr(String(v))}"`);
-  const el = `<img${a("alt", img.alt)}${a("decoding", p.decoding)}${a("fetchpriority", "low")}${a("height", img.height)}${a("loading", p.loading)}${a("sizes", p.sizes)}${a("src", img.src)}${a("srcset", p.srcset)}${img.pos ? a("style", `object-position:${img.pos}`) : ""}${a("width", img.width)}>`;
+  const el = `<img${a("alt", img.alt)}${a("decoding", p.decoding)}${a("fetchpriority", "low")}${a("height", img.height)}${a("loading", p.loading)}${a("sizes", p.sizes)}${a("src", img.src)}${a("srcset", p.srcset)}${a("width", img.width)}>`;
   return p.webp ? `<picture><source${a("sizes", p.webpSizes)}${a("srcset", p.webp)} type="image/webp">${el}</picture>` : el;
 }
 
