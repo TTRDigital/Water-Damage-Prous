@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { getCategories, getContentPages, getPages, getPosts, getTextPages, usesNewDesign } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 import { articleSchema, breadcrumbSchema, faqSchema, postFaqs } from "@/lib/schema";
@@ -9,6 +9,7 @@ import { LegacyShell } from "@/components/legacy/LegacyShell";
 import { CommentForm } from "@/components/legacy/CommentForm";
 import { PortableBody } from "@/components/ui/PortableBody";
 import { JsonLd } from "@/components/ui/JsonLd";
+import { renamedPages } from "@/lib/renamed-pages";
 
 /*
  * Every page at the root, as on the old site: section pages (about, contact, services, service
@@ -64,7 +65,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function SlugPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const r = await resolve(slug);
-  if (!r) notFound();
+  if (!r) {
+    // A Sanity page that moved to a new address: its old address forwards there, once no page answers at it.
+    const moved = renamedPages[slug];
+    if (moved) permanentRedirect(moved);
+    notFound();
+  }
   if (r.kind === "page") return <SectionPage page={r.page} />;
   if (r.kind === "content") return <ContentPageView page={r.content} />;
 
