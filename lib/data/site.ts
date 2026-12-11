@@ -61,8 +61,9 @@ export const fallbackSettings: SiteSettings = {
         ],
       },
       {
-        heading: "DC · MD · WV",
-        ariaLabel: "DC, Maryland and West Virginia service areas",
+        // No "WV" here: the footer names the same states as the header, VA, DC and MD (manager's fix 7, TTR-3973).
+        heading: "DC · MD",
+        ariaLabel: "DC and Maryland service areas",
         links: [
           { label: "Washington DC", href: "/washington-dc/" },
           { label: "Bethesda", href: "/bethesda/" },
@@ -80,7 +81,7 @@ export const fallbackSettings: SiteSettings = {
       { label: "Reviews", href: "/" },
       { label: "Contact", href: "/contact/" },
     ],
-    copyright: "© 2026 Water Damage Pro · Serving VA · DC · MD · WV",
+    copyright: "© 2026 Water Damage Pro · Serving VA · DC · MD",
     legalLinks: [
       { label: "Privacy", href: "/privacy/" },
       { label: "Sitemap", href: "/sitemap/" },
