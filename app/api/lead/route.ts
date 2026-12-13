@@ -10,7 +10,7 @@
  */
 import { checkBotId } from "botid/server";
 import { MIN_FILL_MS } from "@/lib/lead-options";
-import { readAnswer, signature, signedBody, verdict } from "@/lib/lead-forward";
+import { readAnswer, safeVerdict, signature, signedBody } from "@/lib/lead-forward";
 
 export const dynamic = "force-dynamic";
 
@@ -160,7 +160,9 @@ export async function POST(req: Request) {
     if (secret) {
       // BotID ran in the browser only if it marked the request (x-is-human); otherwise the verdict is "unknown".
       const ran = req.headers.has("x-is-human");
-      const bot = verdict(ran, ran ? await checkBotId() : undefined);
+      // A failed or slow BotID check never stops the lead: it goes as "unknown" (safeVerdict).
+      const { bot, error } = await safeVerdict(ran, () => checkBotId());
+      if (error) console.error(`[lead] BotID's check failed (${error}): lead sent as unverified.`);
       body = signedBody(os, { bot, ip: ipOf(req), ms: elapsed ?? undefined, hp: text(input, "website_url", 200) });
       headers["x-ttr-signature"] = signature(body, secret);
     } else if (!warnedNoSecret) {

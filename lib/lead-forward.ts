@@ -1,4 +1,5 @@
 import { createHmac } from "node:crypto";
+import { within } from "./time-limit.ts";
 
 /*
  * The signed forward of a lead to TTR OS (TTR-4129 contract, TTR-4130 endpoint): POST /api/site/form,
@@ -34,6 +35,27 @@ export function verdict(ran: boolean, check?: { isHuman: boolean; isBot: boolean
   if (!ran || !check) return "unknown";
   if (check.isBot) return "bot";
   return check.isHuman ? "human" : "unknown";
+}
+
+/** How long the route waits for BotID's server check before sending the lead as "unknown". */
+export const BOT_CHECK_MS = 3000;
+
+/**
+ * The verdict, never an error: BotID's server check can throw (no Vercel OIDC token, its API failing or answering
+ * something else) or hang (its request has no time limit). Either way the lead still goes, as "unknown", which TTR OS
+ * keeps as an unverified lead. `error` names what went wrong, for the log (never the visitor's details).
+ */
+export async function safeVerdict(
+  ran: boolean,
+  check: () => Promise<{ isHuman: boolean; isBot: boolean }>,
+  ms = BOT_CHECK_MS,
+): Promise<{ bot: Verdict; error?: string }> {
+  if (!ran) return { bot: "unknown" };
+  try {
+    return { bot: verdict(true, await within(check(), ms)) };
+  } catch (e) {
+    return { bot: "unknown", error: e instanceof Error ? e.name : "error" };
+  }
 }
 
 /** Adds the ttr_* fields to the tracker-style body (k, p, r, u, f_*). Returns the exact string to send and sign. */

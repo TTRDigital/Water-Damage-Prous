@@ -3,6 +3,10 @@
 import { Fragment, useEffect, useId, useRef, useState, type ReactNode } from "react";
 import type { HelpSection } from "@/lib/types";
 import { ATTRIBUTION_STORAGE_KEY, attributionKeys } from "@/lib/lead-options";
+import { within } from "@/lib/time-limit";
+
+/* How long the form waits for its send before it posts itself the plain way (the fallback below). */
+const SEND_MS = 10_000;
 
 type FieldName = "name" | "phone" | "email" | "address" | "issue" | "message";
 type Field = { name: FieldName; label: string; placeholder: string; type: "text" | "tel" | "email" | "textarea"; required?: boolean; autoComplete?: string };
@@ -117,7 +121,8 @@ export function LeadForm({
     };
     let res: Response;
     try {
-      res = await fetch("/api/lead/", {
+      // A time limit: if BotID's script loads but never answers, its wrapper would hold the request forever.
+      res = await within(fetch("/api/lead/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -128,10 +133,11 @@ export function LeadForm({
           website_url: honeypot,
           ...extra,
         }),
-      });
+      }), SEND_MS);
     } catch {
-      // The request never got an answer: most often Vercel BotID could not run (an ad blocker stopped its script,
-      // and its wrapper then stops the request). Never lose the lead to that: post the form the plain way, as
+      // The request never got an answer, or none within SEND_MS: most often Vercel BotID could not run (an ad blocker
+      // stopped its script, and its wrapper then stops the request, or its script never answered). Never lose the lead
+      // to that: post the form the plain way, as
       // without JavaScript; the route then sends it marked unverified (ttr_bot=unknown), and the page comes
       // back with ?sent=1 (the thank-you) or ?error=1 (call us).
       const el = ref.current;
