@@ -321,7 +321,12 @@ function Services({ s, ctx }: { s: ServicesSection; ctx: Ctx }) {
           {s.items.map((it, i) => (
             <li key={i} className="wdp-stack__item" style={{ "--i": i } as CSSProperties}>
               <article className="wdp-card">
-                <Photo img={pics[i]} sizes="(max-width:767px) 200vw, (max-width:1300px) 100vw, 1240px" />
+                {/* Speed: the photo is put in once the page has loaded (components/layout/SiteScripts.tsx), so these big
+                    photos below the first screen never compete with it; the card's height is set by CSS, so nothing moves.
+                    Without JavaScript the browser shows the <noscript> copy. */}
+                <noscript data-later="">
+                  <Photo img={pics[i]} sizes="(max-width:767px) 200vw, (max-width:1300px) 100vw, 1240px" />
+                </noscript>
                 <div className="wdp-card__in">
                   <div className="wdp-card__title">
                     <span className="wdp-card__bar" aria-hidden="true" />

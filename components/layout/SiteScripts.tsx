@@ -80,11 +80,19 @@ export function SiteScripts() {
       document.removeEventListener("click", onSubClick);
     });
 
-    /* Hero slideshow. Its 2nd and 3rd photos wait in data-later (components/sections/HeroSlides.tsx) until the page has loaded. */
-    const later = () =>
+    /* Hero slideshow. Its 2nd and 3rd photos wait in data-later (components/sections/HeroSlides.tsx) until the page has loaded.
+       The service cards' photos wait the same way, in a <noscript data-later> (components/sections/Sections.tsx): its markup goes in right after it. */
+    const later = () => {
       document.querySelectorAll<HTMLElement>(".wdp-hero__slide[data-later]").forEach((el) => {
         if (!el.firstChild) el.innerHTML = el.dataset.later ?? "";
       });
+      document.querySelectorAll<HTMLElement>("noscript[data-later]").forEach((el) => {
+        if (el.dataset.later === "") {
+          el.dataset.later = "done";
+          el.insertAdjacentHTML("afterend", el.textContent ?? "");
+        }
+      });
+    };
     if (document.readyState === "complete") later();
     else {
       window.addEventListener("load", later, { once: true });
