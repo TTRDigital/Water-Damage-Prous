@@ -152,7 +152,18 @@ export async function POST(req: Request) {
         headers: { "content-type": "application/x-www-form-urlencoded", "user-agent": req.headers.get("user-agent") || "Mozilla/5.0 (waterdamageprous.com form)", "x-forwarded-for": ipOf(req), origin: SITE_ORIGIN },
         body: os,
         signal: AbortSignal.timeout(5000),
-      }).then((r) => r.status < 500).catch(() => false),
+      })
+        .then((r) => {
+          // Only a 2xx means TTR OS took the lead. Anything else (a refused key or origin, a form guard, a 404, a 5xx)
+          // is logged, with the status and path only, never the visitor's details, and the visitor is asked to call.
+          if (r.ok) return true;
+          console.error(`[lead] TTR OS answered ${r.status} for /api/site/form: lead not delivered.`);
+          return false;
+        })
+        .catch((e: unknown) => {
+          console.error(`[lead] TTR OS could not be reached at /api/site/form (${e instanceof Error ? e.name : "error"}): lead not delivered.`);
+          return false;
+        }),
     );
   }
 
