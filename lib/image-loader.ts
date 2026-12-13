@@ -8,6 +8,13 @@ export default function imageLoader({ src, width, quality }: { src: string; widt
     const sep = src.includes("?") ? "&" : "?";
     return `${src}${sep}w=${width}&q=${quality || 75}&fit=max&auto=format`;
   }
+  // The home hero when it is a Sanity photo (components/ui/Photo.tsx): the same CDN file through this site's own address
+  // (next.config.ts rewrites /sanity-cdn/ to cdn.sanity.io), so the first screen's photo needs no second connection.
+  // One fixed format (WebP), so a cache between can never hand a browser a format it can't show.
+  if (src.startsWith("/sanity-cdn/")) {
+    const sep = src.includes("?") ? "&" : "?";
+    return `${src}${sep}w=${width}&q=${quality || 75}&fit=max&fm=webp`;
+  }
   // The #w fragment only tells next/image the width was handled (fragments are not sent to the server).
   return `${src}#w${width}`;
 }

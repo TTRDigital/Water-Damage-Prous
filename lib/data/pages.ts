@@ -13,49 +13,67 @@ export const fallbackPages: Page[] = [
         "ariaLabel": "Emergency water, fire and storm damage restoration",
         "slides": [
           {
-            "src": "/images/uploads/2026/07/hero-flood-1448.jpg",
+            "src": "/images/uploads/2026/12/wdp-flood-house-1440.jpg",
             "alt": "A flooded suburban home surrounded by storm water",
-            "width": 1448,
-            "height": 1086,
+            "width": 1440,
+            "height": 1080,
             "picture": {
-              "webp": "/images/uploads/2026/07/hero-flood-960.webp 960w, /images/uploads/2026/07/hero-flood-1448.webp 1448w",
+              "webp": "/images/uploads/2026/12/wdp-flood-house-480.webp 480w, /images/uploads/2026/12/wdp-flood-house-640.webp 640w, /images/uploads/2026/12/wdp-flood-house-800.webp 800w, /images/uploads/2026/12/wdp-flood-house-1440.webp 1440w",
               "webpSizes": "100vw",
-              "srcset": "/images/uploads/2026/07/hero-flood-960.jpg 960w, /images/uploads/2026/07/hero-flood-1448.jpg 1448w",
+              "srcset": "/images/uploads/2026/12/wdp-flood-house-480.jpg 480w, /images/uploads/2026/12/wdp-flood-house-640.jpg 640w, /images/uploads/2026/12/wdp-flood-house-800.jpg 800w, /images/uploads/2026/12/wdp-flood-house-1440.jpg 1440w",
               "sizes": "100vw",
               "fetchPriority": "high",
               "decoding": "async"
             },
-            "label": "Flood damage"
+            "label": "Flood damage",
+            "was": "hero-flood-1448.jpg",
+            "wasSize": [
+              1448,
+              1086
+            ],
+            "pos": "50% 45%"
           },
           {
-            "src": "/images/uploads/2026/07/hero-fire-1448.jpg",
+            "src": "/images/uploads/2026/12/wdp-fire-house-2400.jpg",
             "alt": "A house with fire and smoke damage",
-            "width": 1448,
-            "height": 1086,
+            "width": 2400,
+            "height": 1800,
             "picture": {
-              "webp": "/images/uploads/2026/07/hero-fire-960.webp 960w, /images/uploads/2026/07/hero-fire-1448.webp 1448w",
+              "webp": "/images/uploads/2026/12/wdp-fire-house-480.webp 480w, /images/uploads/2026/12/wdp-fire-house-640.webp 640w, /images/uploads/2026/12/wdp-fire-house-800.webp 800w, /images/uploads/2026/12/wdp-fire-house-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-house-2400.webp 2400w",
               "webpSizes": "100vw",
-              "srcset": "/images/uploads/2026/07/hero-fire-960.jpg 960w, /images/uploads/2026/07/hero-fire-1448.jpg 1448w",
+              "srcset": "/images/uploads/2026/12/wdp-fire-house-480.jpg 480w, /images/uploads/2026/12/wdp-fire-house-640.jpg 640w, /images/uploads/2026/12/wdp-fire-house-800.jpg 800w, /images/uploads/2026/12/wdp-fire-house-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-house-2400.jpg 2400w",
               "sizes": "auto, 100vw",
               "loading": "lazy",
               "decoding": "async"
             },
-            "label": "Fire damage"
+            "label": "Fire damage",
+            "was": "hero-fire-1448.jpg",
+            "wasSize": [
+              1448,
+              1086
+            ],
+            "pos": "60% 45%"
           },
           {
-            "src": "/images/uploads/2026/07/hero-storm-1448.jpg",
+            "src": "/images/uploads/2026/12/wdp-storm-tree-2400.jpg",
             "alt": "A home with a large tree fallen on the roof after a storm",
-            "width": 1448,
-            "height": 1086,
+            "width": 2400,
+            "height": 1800,
             "picture": {
-              "webp": "/images/uploads/2026/07/hero-storm-960.webp 960w, /images/uploads/2026/07/hero-storm-1448.webp 1448w",
+              "webp": "/images/uploads/2026/12/wdp-storm-tree-480.webp 480w, /images/uploads/2026/12/wdp-storm-tree-640.webp 640w, /images/uploads/2026/12/wdp-storm-tree-800.webp 800w, /images/uploads/2026/12/wdp-storm-tree-1600.webp 1600w, /images/uploads/2026/12/wdp-storm-tree-2400.webp 2400w",
               "webpSizes": "100vw",
-              "srcset": "/images/uploads/2026/07/hero-storm-960.jpg 960w, /images/uploads/2026/07/hero-storm-1448.jpg 1448w",
+              "srcset": "/images/uploads/2026/12/wdp-storm-tree-480.jpg 480w, /images/uploads/2026/12/wdp-storm-tree-640.jpg 640w, /images/uploads/2026/12/wdp-storm-tree-800.jpg 800w, /images/uploads/2026/12/wdp-storm-tree-1600.jpg 1600w, /images/uploads/2026/12/wdp-storm-tree-2400.jpg 2400w",
               "sizes": "auto, 100vw",
               "loading": "lazy",
               "decoding": "async"
             },
-            "label": "Storm damage"
+            "label": "Storm damage",
+            "was": "hero-storm-1448.jpg",
+            "wasSize": [
+              1448,
+              1086
+            ],
+            "pos": "40% 50%"
           }
         ],
         "eyebrow": "⚡ 24/7 Emergency · IICRC Certified",
@@ -235,18 +253,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -259,18 +283,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Interior of a living room with fire and smoke damage",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
             "location": "Alexandria, VA",
@@ -283,18 +313,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Water Damage Pro van at a home with a large fallen tree on the roof",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
             "location": "Fairfax, VA",
@@ -450,18 +486,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-about-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-team-1520.jpg",
           "alt": "The Water Damage Pro crew with drying equipment outside the office, next to a company truck",
-          "width": 1448,
-          "height": 966,
+          "width": 1520,
+          "height": 1520,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-about-960.webp 960w, /images/uploads/2026/07/phero-about-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-team-480.webp 480w, /images/uploads/2026/12/wdp-team-640.webp 640w, /images/uploads/2026/12/wdp-team-760.webp 760w, /images/uploads/2026/12/wdp-team-1520.webp 1520w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-about-960.jpg 960w, /images/uploads/2026/07/phero-about-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-team-480.jpg 480w, /images/uploads/2026/12/wdp-team-640.jpg 640w, /images/uploads/2026/12/wdp-team-760.jpg 760w, /images/uploads/2026/12/wdp-team-1520.jpg 1520w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-about-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "50% 70%"
         },
         "breadcrumb": [
           {
@@ -535,18 +577,24 @@ export const fallbackPages: Page[] = [
           "Every one of our technicians is IICRC certified and trained to handle water, fire, and storm damage the right way. We’re fully licensed and insured, we document everything for your insurance, and we’re on call 24 hours a day, 365 days a year."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/team-760.jpg",
-          "alt": "The Water Damage Pro team in uniform in front of their branded storefront and truck in Vienna, VA",
-          "width": 760,
-          "height": 760,
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
+          "alt": "Water Damage Pro technician carrying an air mover from the van to a home at night",
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/team-480.webp 480w, /images/uploads/2026/07/team-760.webp 760w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 480px",
-            "srcset": "/images/uploads/2026/07/team-480.jpg 480w, /images/uploads/2026/07/team-760.jpg 760w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 480px",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "team-760.jpg",
+          "wasSize": [
+            760,
+            760
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -947,18 +995,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water Damage Pro technician extracting water from a hardwood floor",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -1036,18 +1090,24 @@ export const fallbackPages: Page[] = [
           "From the first call to the final repair, we document everything for your insurance and manage the claim for you — so you can focus on your family, not the paperwork."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-flood-house-1440.jpg",
           "alt": "A flooded suburban home surrounded by water",
-          "width": 1448,
-          "height": 1086,
+          "width": 1440,
+          "height": 1080,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-flood-house-480.webp 480w, /images/uploads/2026/12/wdp-flood-house-640.webp 640w, /images/uploads/2026/12/wdp-flood-house-800.webp 800w, /images/uploads/2026/12/wdp-flood-house-1440.webp 1440w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-flood-house-480.jpg 480w, /images/uploads/2026/12/wdp-flood-house-640.jpg 640w, /images/uploads/2026/12/wdp-flood-house-800.jpg 800w, /images/uploads/2026/12/wdp-flood-house-1440.jpg 1440w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "50% 45%"
         }
       },
       {
@@ -1180,18 +1240,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -1204,18 +1270,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Interior of a living room with fire and smoke damage",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
             "location": "Alexandria, VA",
@@ -1228,18 +1300,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Water Damage Pro van at a home with a large fallen tree on the roof",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
             "location": "Fairfax, VA",
@@ -1395,18 +1473,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-extract-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-kitchen-extract-2400.jpg",
           "alt": "Technician performing emergency water extraction in a flooded home",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-extract-960.webp 960w, /images/uploads/2026/07/phero-extract-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-kitchen-extract-480.webp 480w, /images/uploads/2026/12/wdp-kitchen-extract-640.webp 640w, /images/uploads/2026/12/wdp-kitchen-extract-800.webp 800w, /images/uploads/2026/12/wdp-kitchen-extract-1440.webp 1440w, /images/uploads/2026/12/wdp-kitchen-extract-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-extract-960.jpg 960w, /images/uploads/2026/07/phero-extract-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-kitchen-extract-480.jpg 480w, /images/uploads/2026/12/wdp-kitchen-extract-640.jpg 640w, /images/uploads/2026/12/wdp-kitchen-extract-800.jpg 800w, /images/uploads/2026/12/wdp-kitchen-extract-1440.jpg 1440w, /images/uploads/2026/12/wdp-kitchen-extract-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-extract-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "40% 50%"
         },
         "breadcrumb": [
           {
@@ -1484,18 +1568,24 @@ export const fallbackPages: Page[] = [
           "Once the standing water is gone, we roll straight into [full drying and restoration](/water-damage-restoration/ \"color:var(--wdp-red-ink);font-weight:700\") — one team, start to finish, and we handle your insurance claim."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-extract-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water Damage Pro technician extracting water from a hardwood floor",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-extract-960.webp 960w, /images/uploads/2026/07/split-extract-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-extract-960.jpg 960w, /images/uploads/2026/07/split-extract-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-extract-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "35% 50%"
         }
       },
       {
@@ -1628,18 +1718,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -1652,18 +1748,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Interior of a living room with fire and smoke damage",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
             "location": "Alexandria, VA",
@@ -1676,18 +1778,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Water Damage Pro van at a home with a large fallen tree on the roof",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
             "location": "Fairfax, VA",
@@ -1843,18 +1951,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-fire-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-fire-house-2400.jpg",
           "alt": "A suburban house with fire and smoke damage",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-fire-960.webp 960w, /images/uploads/2026/07/phero-fire-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-fire-house-480.webp 480w, /images/uploads/2026/12/wdp-fire-house-640.webp 640w, /images/uploads/2026/12/wdp-fire-house-800.webp 800w, /images/uploads/2026/12/wdp-fire-house-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-house-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-fire-960.jpg 960w, /images/uploads/2026/07/phero-fire-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-fire-house-480.jpg 480w, /images/uploads/2026/12/wdp-fire-house-640.jpg 640w, /images/uploads/2026/12/wdp-fire-house-800.jpg 800w, /images/uploads/2026/12/wdp-fire-house-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-house-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-fire-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "60% 45%"
         },
         "breadcrumb": [
           {
@@ -1932,18 +2046,24 @@ export const fallbackPages: Page[] = [
           "We start by securing your home (emergency board-up and tarping), remove the water and soot, neutralize the odor, and rebuild — documenting everything and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-fire-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
           "alt": "Interior of a living room with fire and smoke damage",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-fire-960.webp 960w, /images/uploads/2026/07/split-fire-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-fire-960.jpg 960w, /images/uploads/2026/07/split-fire-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-fire-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "55% 45%"
         }
       },
       {
@@ -2076,18 +2196,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -2100,18 +2226,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Interior of a living room with fire and smoke damage",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
             "location": "Alexandria, VA",
@@ -2124,18 +2256,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Water Damage Pro van at a home with a large fallen tree on the roof",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
             "location": "Fairfax, VA",
@@ -2291,18 +2429,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-storm-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-storm-tree-2400.jpg",
           "alt": "A home with a large tree fallen on the roof after a storm",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-storm-960.webp 960w, /images/uploads/2026/07/phero-storm-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-storm-tree-480.webp 480w, /images/uploads/2026/12/wdp-storm-tree-640.webp 640w, /images/uploads/2026/12/wdp-storm-tree-800.webp 800w, /images/uploads/2026/12/wdp-storm-tree-1600.webp 1600w, /images/uploads/2026/12/wdp-storm-tree-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-storm-960.jpg 960w, /images/uploads/2026/07/phero-storm-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-storm-tree-480.jpg 480w, /images/uploads/2026/12/wdp-storm-tree-640.jpg 640w, /images/uploads/2026/12/wdp-storm-tree-800.jpg 800w, /images/uploads/2026/12/wdp-storm-tree-1600.jpg 1600w, /images/uploads/2026/12/wdp-storm-tree-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-storm-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "40% 50%"
         },
         "breadcrumb": [
           {
@@ -2380,18 +2524,24 @@ export const fallbackPages: Page[] = [
           "Then we handle the full recovery — water extraction, drying, structural repairs, and reconstruction — documenting everything and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-storm-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
           "alt": "Water Damage Pro van on-site at a home with a fallen tree",
-          "width": 1536,
-          "height": 1024,
+          "width": 1440,
+          "height": 960,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-storm-960.webp 960w, /images/uploads/2026/07/split-storm-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-storm-960.jpg 960w, /images/uploads/2026/07/split-storm-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-storm-1448.jpg",
+          "wasSize": [
+            1536,
+            1024
+          ],
+          "pos": "30% 60%"
         }
       },
       {
@@ -2524,18 +2674,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -2548,18 +2704,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Interior of a living room with fire and smoke damage",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
             "location": "Alexandria, VA",
@@ -2572,18 +2734,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Water Damage Pro van at a home with a large fallen tree on the roof",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
             "location": "Fairfax, VA",
@@ -2739,18 +2907,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "commercial",
         "image": {
-          "src": "/images/uploads/2026/07/phero-commercial-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-office-dry-1920.jpg",
           "alt": "Rows of air movers drying a corporate office floor after commercial water damage",
-          "width": 1448,
-          "height": 966,
+          "width": 1920,
+          "height": 1440,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-commercial-960.webp 960w, /images/uploads/2026/07/phero-commercial-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-office-dry-480.webp 480w, /images/uploads/2026/12/wdp-office-dry-640.webp 640w, /images/uploads/2026/12/wdp-office-dry-800.webp 800w, /images/uploads/2026/12/wdp-office-dry-1600.webp 1600w, /images/uploads/2026/12/wdp-office-dry-1920.webp 1920w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-commercial-960.jpg 960w, /images/uploads/2026/07/phero-commercial-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-office-dry-480.jpg 480w, /images/uploads/2026/12/wdp-office-dry-640.jpg 640w, /images/uploads/2026/12/wdp-office-dry-800.jpg 800w, /images/uploads/2026/12/wdp-office-dry-1600.jpg 1600w, /images/uploads/2026/12/wdp-office-dry-1920.jpg 1920w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-commercial-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "40% 60%"
         },
         "breadcrumb": [
           {
@@ -2828,18 +3002,24 @@ export const fallbackPages: Page[] = [
           "Our commercial crews respond 24/7 to extract the water, set up containment, and dry the structure with high-capacity equipment — working nights, weekends, and in phased zones so you can keep operating. We document everything and bill your commercial carrier directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-commercial-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-containment-1440.jpg",
           "alt": "Water Damage Pro technicians drying a commercial floor with plastic containment in place",
-          "width": 1448,
-          "height": 1086,
+          "width": 1440,
+          "height": 1080,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-commercial-960.webp 960w, /images/uploads/2026/07/split-commercial-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-containment-480.webp 480w, /images/uploads/2026/12/wdp-containment-640.webp 640w, /images/uploads/2026/12/wdp-containment-800.webp 800w, /images/uploads/2026/12/wdp-containment-1440.webp 1440w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-commercial-960.jpg 960w, /images/uploads/2026/07/split-commercial-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-containment-480.jpg 480w, /images/uploads/2026/12/wdp-containment-640.jpg 640w, /images/uploads/2026/12/wdp-containment-800.jpg 800w, /images/uploads/2026/12/wdp-containment-1440.jpg 1440w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-commercial-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "25% 55%"
         }
       },
       {
@@ -2883,18 +3063,24 @@ export const fallbackPages: Page[] = [
       {
         "_type": "capacity",
         "image": {
-          "src": "/images/uploads/2026/07/capacity-fleet-1200.jpg",
+          "src": "/images/uploads/2026/12/wdp-equipment-1600.jpg",
           "alt": "Water Damage Pro warehouse stocked with commercial air movers and dehumidifiers ready to deploy",
-          "width": 1200,
-          "height": 900,
+          "width": 1600,
+          "height": 1066,
           "picture": {
-            "webp": "/images/uploads/2026/07/capacity-fleet-800.webp 800w, /images/uploads/2026/07/capacity-fleet-1200.webp 1200w",
+            "webp": "/images/uploads/2026/12/wdp-equipment-480.webp 480w, /images/uploads/2026/12/wdp-equipment-640.webp 640w, /images/uploads/2026/12/wdp-equipment-800.webp 800w, /images/uploads/2026/12/wdp-equipment-1600.webp 1600w",
             "webpSizes": "(max-width:860px) 100vw, 48vw",
-            "srcset": "/images/uploads/2026/07/capacity-fleet-800.jpg 800w, /images/uploads/2026/07/capacity-fleet-1200.jpg 1200w",
+            "srcset": "/images/uploads/2026/12/wdp-equipment-480.jpg 480w, /images/uploads/2026/12/wdp-equipment-640.jpg 640w, /images/uploads/2026/12/wdp-equipment-800.jpg 800w, /images/uploads/2026/12/wdp-equipment-1600.jpg 1600w",
             "sizes": "auto, (max-width:860px) 100vw, 48vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "capacity-fleet-1200.jpg",
+          "wasSize": [
+            1200,
+            900
+          ],
+          "pos": "50% 60%"
         },
         "kicker": "Built for Big Jobs",
         "heading": "Equipment and crews to dry an entire building.",
@@ -3017,18 +3203,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-comm-1-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-hall-dry-1440.jpg",
               "alt": "Office corridor with air movers and a dehumidifier drying the carpet after a water loss",
-              "width": 800,
-              "height": 600,
+              "width": 1440,
+              "height": 1080,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-comm-1-480.webp 480w, /images/uploads/2026/07/proj-comm-1-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-hall-dry-480.webp 480w, /images/uploads/2026/12/wdp-hall-dry-640.webp 640w, /images/uploads/2026/12/wdp-hall-dry-800.webp 800w, /images/uploads/2026/12/wdp-hall-dry-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-comm-1-480.jpg 480w, /images/uploads/2026/07/proj-comm-1-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-hall-dry-480.jpg 480w, /images/uploads/2026/12/wdp-hall-dry-640.jpg 640w, /images/uploads/2026/12/wdp-hall-dry-800.jpg 800w, /images/uploads/2026/12/wdp-hall-dry-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-comm-1-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "50% 60%"
             },
             "badge": "Office · Water Loss",
             "location": "Tysons, VA",
@@ -3041,18 +3233,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-comm-2-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-equipment-1600.jpg",
               "alt": "Commercial drying equipment fleet staged for a large-loss job",
-              "width": 800,
-              "height": 533,
+              "width": 1600,
+              "height": 1066,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-comm-2-480.webp 480w, /images/uploads/2026/07/proj-comm-2-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-equipment-480.webp 480w, /images/uploads/2026/12/wdp-equipment-640.webp 640w, /images/uploads/2026/12/wdp-equipment-800.webp 800w, /images/uploads/2026/12/wdp-equipment-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-comm-2-480.jpg 480w, /images/uploads/2026/07/proj-comm-2-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-equipment-480.jpg 480w, /images/uploads/2026/12/wdp-equipment-640.jpg 640w, /images/uploads/2026/12/wdp-equipment-800.jpg 800w, /images/uploads/2026/12/wdp-equipment-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-comm-2-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "50% 60%"
             },
             "badge": "Warehouse · Large Loss",
             "location": "Sterling, VA",
@@ -3065,18 +3263,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-comm-3-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-office-dry-1920.jpg",
               "alt": "Corporate office cubicles being dried with air movers after water damage",
-              "width": 800,
-              "height": 600,
+              "width": 1920,
+              "height": 1440,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-comm-3-480.webp 480w, /images/uploads/2026/07/proj-comm-3-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-office-dry-480.webp 480w, /images/uploads/2026/12/wdp-office-dry-640.webp 640w, /images/uploads/2026/12/wdp-office-dry-800.webp 800w, /images/uploads/2026/12/wdp-office-dry-1600.webp 1600w, /images/uploads/2026/12/wdp-office-dry-1920.webp 1920w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-comm-3-480.jpg 480w, /images/uploads/2026/07/proj-comm-3-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-office-dry-480.jpg 480w, /images/uploads/2026/12/wdp-office-dry-640.jpg 640w, /images/uploads/2026/12/wdp-office-dry-800.jpg 800w, /images/uploads/2026/12/wdp-office-dry-1600.jpg 1600w, /images/uploads/2026/12/wdp-office-dry-1920.jpg 1920w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-comm-3-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "40% 60%"
             },
             "badge": "Corporate Office · Reopened",
             "location": "Reston, VA",
@@ -3232,18 +3436,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-emergency-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro technician arriving at a home at dusk and carrying drying equipment for an emergency call",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-emergency-960.webp 960w, /images/uploads/2026/07/phero-emergency-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-emergency-960.jpg 960w, /images/uploads/2026/07/phero-emergency-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-emergency-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "78% 60%"
         },
         "breadcrumb": [
           {
@@ -3321,18 +3531,24 @@ export const fallbackPages: Page[] = [
           "We answer live 24/7, walk you through what to do on the phone, and get a certified crew moving right away — then we start extracting water and drying the structure the moment we’re on-site."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-emergency-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-kitchen-extract-2400.jpg",
           "alt": "Water Damage Pro technician extracting water from a flooded hardwood floor inside a home",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-emergency-960.webp 960w, /images/uploads/2026/07/split-emergency-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-kitchen-extract-480.webp 480w, /images/uploads/2026/12/wdp-kitchen-extract-640.webp 640w, /images/uploads/2026/12/wdp-kitchen-extract-800.webp 800w, /images/uploads/2026/12/wdp-kitchen-extract-1440.webp 1440w, /images/uploads/2026/12/wdp-kitchen-extract-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-emergency-960.jpg 960w, /images/uploads/2026/07/split-emergency-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-kitchen-extract-480.jpg 480w, /images/uploads/2026/12/wdp-kitchen-extract-640.jpg 640w, /images/uploads/2026/12/wdp-kitchen-extract-800.jpg 800w, /images/uploads/2026/12/wdp-kitchen-extract-1440.jpg 1440w, /images/uploads/2026/12/wdp-kitchen-extract-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-emergency-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "40% 50%"
         }
       },
       {
@@ -3580,18 +3796,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-insurance-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-inspect-2400.jpg",
           "alt": "Water Damage Pro technician documenting water damage with a moisture meter and tablet for an insurance claim",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-insurance-960.webp 960w, /images/uploads/2026/07/phero-insurance-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-inspect-480.webp 480w, /images/uploads/2026/12/wdp-inspect-640.webp 640w, /images/uploads/2026/12/wdp-inspect-800.webp 800w, /images/uploads/2026/12/wdp-inspect-1600.webp 1600w, /images/uploads/2026/12/wdp-inspect-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-insurance-960.jpg 960w, /images/uploads/2026/07/phero-insurance-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-inspect-480.jpg 480w, /images/uploads/2026/12/wdp-inspect-640.jpg 640w, /images/uploads/2026/12/wdp-inspect-800.jpg 800w, /images/uploads/2026/12/wdp-inspect-1600.jpg 1600w, /images/uploads/2026/12/wdp-inspect-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-insurance-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "62% 45%"
         },
         "breadcrumb": [
           {
@@ -3669,18 +3891,24 @@ export const fallbackPages: Page[] = [
           "You stay in control the whole way. In most covered claims, your only out-of-pocket cost is your deductible — and because you choose your own restoration company, you never have to settle for your insurer’s “preferred” vendor."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-insurance-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-consult-1440.jpg",
           "alt": "Water Damage Pro specialist reviewing an insurance claim with a homeowner at their kitchen table",
-          "width": 1448,
-          "height": 1086,
+          "width": 1440,
+          "height": 1080,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-insurance-960.webp 960w, /images/uploads/2026/07/split-insurance-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-consult-480.webp 480w, /images/uploads/2026/12/wdp-consult-640.webp 640w, /images/uploads/2026/12/wdp-consult-800.webp 800w, /images/uploads/2026/12/wdp-consult-1440.webp 1440w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-insurance-960.jpg 960w, /images/uploads/2026/07/split-insurance-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-consult-480.jpg 480w, /images/uploads/2026/12/wdp-consult-640.jpg 640w, /images/uploads/2026/12/wdp-consult-800.jpg 800w, /images/uploads/2026/12/wdp-consult-1440.jpg 1440w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-insurance-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "50% 40%"
         }
       },
       {
@@ -3932,18 +4160,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-sewage-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
           "alt": "Technician cleaning up a contaminated water spill",
-          "width": 1448,
-          "height": 1086,
+          "width": 1600,
+          "height": 1200,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-sewage-960.webp 960w, /images/uploads/2026/07/phero-sewage-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-sewage-960.jpg 960w, /images/uploads/2026/07/phero-sewage-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-sewage-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "45% 50%"
         },
         "breadcrumb": [
           {
@@ -4021,18 +4255,24 @@ export const fallbackPages: Page[] = [
           "We extract the sewage, remove and dispose of contaminated materials, disinfect and deodorize every affected surface, then dry and restore your home — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-sewage-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-containment-1440.jpg",
           "alt": "Restoration technician performing contaminated water cleanup",
-          "width": 1448,
-          "height": 1086,
+          "width": 1440,
+          "height": 1080,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-sewage-960.webp 960w, /images/uploads/2026/07/split-sewage-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-containment-480.webp 480w, /images/uploads/2026/12/wdp-containment-640.webp 640w, /images/uploads/2026/12/wdp-containment-800.webp 800w, /images/uploads/2026/12/wdp-containment-1440.webp 1440w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-sewage-960.jpg 960w, /images/uploads/2026/07/split-sewage-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-containment-480.jpg 480w, /images/uploads/2026/12/wdp-containment-640.jpg 640w, /images/uploads/2026/12/wdp-containment-800.jpg 800w, /images/uploads/2026/12/wdp-containment-1440.jpg 1440w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-sewage-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "25% 55%"
         }
       },
       {
@@ -4165,18 +4405,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -4189,18 +4435,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Interior of a living room with fire and smoke damage",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke Damage",
             "location": "Alexandria, VA",
@@ -4213,18 +4465,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Water Damage Pro van at a home with a large fallen tree on the roof",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Fallen Tree",
             "location": "Fairfax, VA",
@@ -4380,18 +4638,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Vienna, VA home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -4469,18 +4733,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Vienna, VA",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -4626,18 +4896,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Vienna",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Vienna, VA",
@@ -4650,18 +4926,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Vienna, VA",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Oakton, VA",
@@ -4674,18 +4956,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Vienna, VA",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Dunn Loring, VA",
@@ -4822,18 +5110,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a McLean, VA home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -4911,18 +5205,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near McLean, VA",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -5068,18 +5368,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in McLean",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "McLean, VA",
@@ -5092,18 +5398,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near McLean, VA",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Tysons, VA",
@@ -5116,18 +5428,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near McLean, VA",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Falls Church, VA",
@@ -5270,18 +5588,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Tysons, VA home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -5359,18 +5683,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Tysons, VA",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -5516,18 +5846,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Tysons",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Tysons, VA",
@@ -5540,18 +5876,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Tysons, VA",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "McLean, VA",
@@ -5564,18 +5906,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Tysons, VA",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Vienna, VA",
@@ -5718,18 +6066,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Falls Church, VA home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -5807,18 +6161,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Falls Church, VA",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -5964,18 +6324,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Falls Church",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Falls Church, VA",
@@ -5988,18 +6354,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Falls Church, VA",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Annandale, VA",
@@ -6012,18 +6384,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Falls Church, VA",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Arlington, VA",
@@ -6166,18 +6544,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Fairfax, VA home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -6255,18 +6639,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Fairfax, VA",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -6412,18 +6802,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Fairfax",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Fairfax, VA",
@@ -6436,18 +6832,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Fairfax, VA",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Oakton, VA",
@@ -6460,18 +6862,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Fairfax, VA",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Fairfax Station, VA",
@@ -6614,18 +7022,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Reston, VA home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -6703,18 +7117,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Reston, VA",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -6860,18 +7280,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Reston",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Reston, VA",
@@ -6884,18 +7310,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Reston, VA",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Herndon, VA",
@@ -6908,18 +7340,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Reston, VA",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Oakton, VA",
@@ -7062,18 +7500,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Arlington, VA home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -7151,18 +7595,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Arlington, VA",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -7308,18 +7758,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Arlington",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Arlington, VA",
@@ -7332,18 +7788,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Arlington, VA",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Alexandria, VA",
@@ -7356,18 +7818,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Arlington, VA",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Falls Church, VA",
@@ -7510,18 +7978,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Ashburn, VA home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -7599,18 +8073,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Ashburn, VA",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -7756,18 +8236,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Ashburn",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Ashburn, VA",
@@ -7780,18 +8266,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Ashburn, VA",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Brambleton, VA",
@@ -7804,18 +8296,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Ashburn, VA",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Sterling, VA",
@@ -7958,18 +8456,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Leesburg, VA home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -8047,18 +8551,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Leesburg, VA",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -8204,18 +8714,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Leesburg",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Leesburg, VA",
@@ -8228,18 +8744,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Leesburg, VA",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Lansdowne, VA",
@@ -8252,18 +8774,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Leesburg, VA",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Ashburn, VA",
@@ -8406,18 +8934,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Washington, DC home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -8495,18 +9029,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Washington, DC",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -8652,18 +9192,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Washington",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Washington, DC",
@@ -8676,18 +9222,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Washington, DC",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Capitol Hill, DC",
@@ -8700,18 +9252,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Washington, DC",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Georgetown, DC",
@@ -8854,18 +9412,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Bethesda, MD home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -8943,18 +9507,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Bethesda, MD",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -9100,18 +9670,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Bethesda",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Bethesda, MD",
@@ -9124,18 +9700,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Bethesda, MD",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Chevy Chase, MD",
@@ -9148,18 +9730,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Bethesda, MD",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Potomac, MD",
@@ -9302,18 +9890,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Rockville, MD home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -9391,18 +9985,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Rockville, MD",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -9548,18 +10148,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Rockville",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Rockville, MD",
@@ -9572,18 +10178,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Rockville, MD",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "North Bethesda, MD",
@@ -9596,18 +10208,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Rockville, MD",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Gaithersburg, MD",
@@ -9750,18 +10368,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Silver Spring, MD home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -9839,18 +10463,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Silver Spring, MD",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -9996,18 +10626,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Silver Spring",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Silver Spring, MD",
@@ -10020,18 +10656,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Silver Spring, MD",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Takoma Park, MD",
@@ -10044,18 +10686,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Silver Spring, MD",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Wheaton, MD",
@@ -10198,18 +10846,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Frederick, MD home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -10287,18 +10941,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Frederick, MD",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -10444,18 +11104,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Frederick",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Frederick, MD",
@@ -10468,18 +11134,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Frederick, MD",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Urbana, MD",
@@ -10492,18 +11164,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Frederick, MD",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Walkersville, MD",
@@ -10646,18 +11324,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Winchester, VA home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -10735,18 +11419,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Winchester, VA",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -10892,18 +11582,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Winchester",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Winchester, VA",
@@ -10916,18 +11612,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Winchester, VA",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Stephens City, VA",
@@ -10940,18 +11642,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Winchester, VA",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Berryville, VA",
@@ -11094,18 +11802,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Fredericksburg, VA home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -11183,18 +11897,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Fredericksburg, VA",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -11340,18 +12060,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Fredericksburg",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Fredericksburg, VA",
@@ -11364,18 +12090,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Fredericksburg, VA",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Stafford, VA",
@@ -11388,18 +12120,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Fredericksburg, VA",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Spotsylvania, VA",
@@ -11542,18 +12280,24 @@ export const fallbackPages: Page[] = [
         "_type": "pageHero",
         "variant": "default",
         "image": {
-          "src": "/images/uploads/2026/07/phero-water-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
           "alt": "Water damage restoration in progress at a Martinsburg, WV home",
-          "width": 1448,
-          "height": 966,
+          "width": 2400,
+          "height": 1800,
           "picture": {
-            "webp": "/images/uploads/2026/07/phero-water-960.webp 960w, /images/uploads/2026/07/phero-water-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-extract-orange-480.webp 480w, /images/uploads/2026/12/wdp-extract-orange-640.webp 640w, /images/uploads/2026/12/wdp-extract-orange-800.webp 800w, /images/uploads/2026/12/wdp-extract-orange-1600.webp 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.webp 2400w",
             "webpSizes": "100vw",
-            "srcset": "/images/uploads/2026/07/phero-water-960.jpg 960w, /images/uploads/2026/07/phero-water-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-extract-orange-480.jpg 480w, /images/uploads/2026/12/wdp-extract-orange-640.jpg 640w, /images/uploads/2026/12/wdp-extract-orange-800.jpg 800w, /images/uploads/2026/12/wdp-extract-orange-1600.jpg 1600w, /images/uploads/2026/12/wdp-extract-orange-2400.jpg 2400w",
             "sizes": "100vw",
             "fetchPriority": "high",
             "decoding": "async"
-          }
+          },
+          "was": "phero-water-1448.jpg",
+          "wasSize": [
+            1448,
+            966
+          ],
+          "pos": "35% 50%"
         },
         "breadcrumb": [
           {
@@ -11631,18 +12375,24 @@ export const fallbackPages: Page[] = [
           "We’ve restored more than 1,000 homes and businesses across the DMV, and our IICRC-certified technicians handle everything from emergency water extraction and drying to full restoration — documenting it all and billing your insurance directly."
         ],
         "image": {
-          "src": "/images/uploads/2026/07/split-flood-1448.jpg",
+          "src": "/images/uploads/2026/12/wdp-night-van-2400.jpg",
           "alt": "Water Damage Pro crew responding to water damage at a home near Martinsburg, WV",
-          "width": 1448,
-          "height": 1086,
+          "width": 2400,
+          "height": 1601,
           "picture": {
-            "webp": "/images/uploads/2026/07/split-flood-960.webp 960w, /images/uploads/2026/07/split-flood-1448.webp 1448w",
+            "webp": "/images/uploads/2026/12/wdp-night-van-480.webp 480w, /images/uploads/2026/12/wdp-night-van-640.webp 640w, /images/uploads/2026/12/wdp-night-van-800.webp 800w, /images/uploads/2026/12/wdp-night-van-1440.webp 1440w, /images/uploads/2026/12/wdp-night-van-2400.webp 2400w",
             "webpSizes": "(max-width:820px) 100vw, 45vw",
-            "srcset": "/images/uploads/2026/07/split-flood-960.jpg 960w, /images/uploads/2026/07/split-flood-1448.jpg 1448w",
+            "srcset": "/images/uploads/2026/12/wdp-night-van-480.jpg 480w, /images/uploads/2026/12/wdp-night-van-640.jpg 640w, /images/uploads/2026/12/wdp-night-van-800.jpg 800w, /images/uploads/2026/12/wdp-night-van-1440.jpg 1440w, /images/uploads/2026/12/wdp-night-van-2400.jpg 2400w",
             "sizes": "auto, (max-width:820px) 100vw, 45vw",
             "loading": "lazy",
             "decoding": "async"
-          }
+          },
+          "was": "split-flood-1448.jpg",
+          "wasSize": [
+            1448,
+            1086
+          ],
+          "pos": "78% 60%"
         }
       },
       {
@@ -11788,18 +12538,24 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-water-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-extract-navy-1600.jpg",
               "alt": "Technician extracting water from a hardwood floor after a ceiling leak in Martinsburg",
-              "width": 800,
-              "height": 600,
+              "width": 1600,
+              "height": 1200,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-water-480.webp 480w, /images/uploads/2026/07/proj-water-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-extract-navy-480.webp 480w, /images/uploads/2026/12/wdp-extract-navy-640.webp 640w, /images/uploads/2026/12/wdp-extract-navy-800.webp 800w, /images/uploads/2026/12/wdp-extract-navy-1600.webp 1600w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-water-480.jpg 480w, /images/uploads/2026/07/proj-water-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-extract-navy-480.jpg 480w, /images/uploads/2026/12/wdp-extract-navy-640.jpg 640w, /images/uploads/2026/12/wdp-extract-navy-800.jpg 800w, /images/uploads/2026/12/wdp-extract-navy-1600.jpg 1600w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-water-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "45% 50%"
             },
             "badge": "Water · Basement",
             "location": "Martinsburg, WV",
@@ -11812,18 +12568,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-storm-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-storm-van-1440.jpg",
               "alt": "Storm and water damage response at a home near Martinsburg, WV",
-              "width": 800,
-              "height": 533,
+              "width": 1440,
+              "height": 960,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-storm-480.webp 480w, /images/uploads/2026/07/proj-storm-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-storm-van-480.webp 480w, /images/uploads/2026/12/wdp-storm-van-640.webp 640w, /images/uploads/2026/12/wdp-storm-van-800.webp 800w, /images/uploads/2026/12/wdp-storm-van-1440.webp 1440w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-storm-480.jpg 480w, /images/uploads/2026/07/proj-storm-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-storm-van-480.jpg 480w, /images/uploads/2026/12/wdp-storm-van-640.jpg 640w, /images/uploads/2026/12/wdp-storm-van-800.jpg 800w, /images/uploads/2026/12/wdp-storm-van-1440.jpg 1440w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-storm-800.jpg",
+              "wasSize": [
+                800,
+                533
+              ],
+              "pos": "30% 60%"
             },
             "badge": "Storm · Water",
             "location": "Inwood, WV",
@@ -11836,18 +12598,24 @@ export const fallbackPages: Page[] = [
           },
           {
             "image": {
-              "src": "/images/uploads/2026/07/proj-fire-800.jpg",
+              "src": "/images/uploads/2026/12/wdp-fire-room-2400.jpg",
               "alt": "Fire and smoke damage restoration near Martinsburg, WV",
-              "width": 800,
-              "height": 600,
+              "width": 2400,
+              "height": 1800,
               "picture": {
-                "webp": "/images/uploads/2026/07/proj-fire-480.webp 480w, /images/uploads/2026/07/proj-fire-800.webp 800w",
+                "webp": "/images/uploads/2026/12/wdp-fire-room-480.webp 480w, /images/uploads/2026/12/wdp-fire-room-640.webp 640w, /images/uploads/2026/12/wdp-fire-room-800.webp 800w, /images/uploads/2026/12/wdp-fire-room-1600.webp 1600w, /images/uploads/2026/12/wdp-fire-room-2400.webp 2400w",
                 "webpSizes": "(max-width:820px) 100vw, 33vw",
-                "srcset": "/images/uploads/2026/07/proj-fire-480.jpg 480w, /images/uploads/2026/07/proj-fire-800.jpg 800w",
+                "srcset": "/images/uploads/2026/12/wdp-fire-room-480.jpg 480w, /images/uploads/2026/12/wdp-fire-room-640.jpg 640w, /images/uploads/2026/12/wdp-fire-room-800.jpg 800w, /images/uploads/2026/12/wdp-fire-room-1600.jpg 1600w, /images/uploads/2026/12/wdp-fire-room-2400.jpg 2400w",
                 "sizes": "auto, (max-width:820px) 100vw, 33vw",
                 "loading": "lazy",
                 "decoding": "async"
-              }
+              },
+              "was": "proj-fire-800.jpg",
+              "wasSize": [
+                800,
+                600
+              ],
+              "pos": "55% 45%"
             },
             "badge": "Fire · Smoke",
             "location": "Hedgesville, WV",
