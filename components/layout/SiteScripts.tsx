@@ -11,6 +11,48 @@ export function SiteScripts() {
   useEffect(() => {
     const cleanups: (() => void)[] = [];
 
+    /*
+     * Speed: a section below the first screen is laid out only as it nears the screen (content-visibility,
+     * app/styles/design.css). Anything here that measures an element inside such a section waits until then,
+     * so it never makes the browser lay out the whole page at load. Sections on the first screen, and
+     * everything outside the sections (header, footer), run at once, as before.
+     */
+    const fold = window.innerHeight;
+    const sectionTops = new Map<HTMLElement, number>();
+    const sectionOf = (el: Element) => el.closest<HTMLElement>("#main > section");
+    const isLater = (sec: HTMLElement | null): sec is HTMLElement => {
+      if (!sec) return false;
+      if (!sectionTops.has(sec)) sectionTops.set(sec, sec.getBoundingClientRect().top + window.scrollY);
+      return (sectionTops.get(sec) as number) - window.scrollY > fold;
+    };
+    const waiting = new Map<Element, (() => void)[]>();
+    const near =
+      "IntersectionObserver" in window
+        ? new IntersectionObserver(
+            (entries) => {
+              for (const e of entries) {
+                if (!e.isIntersecting) continue;
+                near?.unobserve(e.target);
+                const jobs = waiting.get(e.target) ?? [];
+                waiting.delete(e.target);
+                jobs.forEach((job) => job());
+              }
+            },
+            { rootMargin: "0px 0px 50% 0px" },
+          )
+        : null;
+    if (near) cleanups.push(() => near.disconnect());
+    /** Runs `job` now, or once the section holding `el` comes within half a screen of view (when the browser lays it out). */
+    const whenNear = (el: Element, job: () => void) => {
+      const sec = sectionOf(el);
+      if (!near || !isLater(sec)) return job();
+      if (!waiting.has(sec)) {
+        waiting.set(sec, []);
+        near.observe(sec);
+      }
+      waiting.get(sec)?.push(job);
+    };
+
     /* Header: transparent over the hero, solid on scroll. */
     const header = document.querySelector<HTMLElement>(".wdp-header");
     if (header) {
@@ -171,13 +213,17 @@ export function SiteScripts() {
         prev.disabled = rail.scrollLeft < 4;
         next.disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 4;
       };
-      const go = (dir: number) => rail.scrollBy({ left: dir * rail.clientWidth * 0.9, behavior: reduce ? "auto" : "smooth" });
+      const go = (dir: number) =>
+        rail.scrollBy({
+          left: dir * rail.clientWidth * 0.9,
+          behavior: reduce ? "auto" : "smooth",
+        });
       const onPrev = () => go(-1);
       const onNext = () => go(1);
       prev.addEventListener("click", onPrev);
       next.addEventListener("click", onNext);
       rail.addEventListener("scroll", sync, { passive: true });
-      sync();
+      whenNear(rail, sync);
       cleanups.push(() => {
         prev.removeEventListener("click", onPrev);
         next.removeEventListener("click", onNext);
@@ -208,11 +254,15 @@ export function SiteScripts() {
           if (btn) btn.hidden = !long[i];
         });
       };
-      measure();
-      document.fonts?.ready.then(measure);
+      let measured = false;
+      whenNear(rail, () => {
+        measured = true;
+        measure();
+      });
+      document.fonts?.ready.then(() => measured && measure());
       let w = window.innerWidth;
       const onResize = () => {
-        if (window.innerWidth !== w) {
+        if (measured && window.innerWidth !== w) {
           w = window.innerWidth;
           measure();
         }
@@ -223,7 +273,9 @@ export function SiteScripts() {
 
     /* Swipe strips on phones (benefits, reviews) hold nothing focusable: make them reachable by keyboard. */
     document.querySelectorAll<HTMLElement>(".wdp-benefits__grid, .wdp-rev-grid, .wdp-revrail").forEach((el) => {
-      if (el.scrollWidth > el.clientWidth + 4) el.tabIndex = 0;
+      whenNear(el, () => {
+        if (el.scrollWidth > el.clientWidth + 4) el.tabIndex = 0;
+      });
     });
 
     /*
@@ -305,7 +357,6 @@ export function SiteScripts() {
      *  - count: a number counts up to its own value, then the original text is put back.
      */
     if (!reduce && "IntersectionObserver" in window) {
-      const fold = window.innerHeight;
       const actionable = (el: Element) =>
         el.matches("a, button, input, select, textarea, iframe, form") || !!el.querySelector("a, button, input, select, textarea, iframe, form") || !!el.closest("form");
 
@@ -363,42 +414,60 @@ export function SiteScripts() {
         { threshold: 0.15, rootMargin: "0px 0px -40px 0px" },
       );
 
-      // Measure everything first, then write (adding classes between reads would force a layout per element).
-      const jobs: { el: HTMLElement; cls?: string[]; d?: number; count?: boolean }[] = [];
-      const pick = (selector: string, cls: string[], stagger: boolean, skipInside = "", decorOnly = false) => {
-        const seen = new Map<Element | null, number>();
-        document.querySelectorAll<HTMLElement>(selector).forEach((el) => {
-          const r = el.getBoundingClientRect();
-          // Below the first screen; not a card that starts off screen in a swipe strip; not inside a head or photo that reveals itself.
-          if (r.top <= fold * 0.95 || r.left >= window.innerWidth || (!decorOnly && actionable(el)) || (skipInside && el.parentElement?.closest(skipInside))) return;
-          const i = seen.get(el.parentElement) ?? 0;
-          seen.set(el.parentElement, i + 1);
-          jobs.push({ el, cls, d: stagger && i ? Math.min(i, 5) * 0.09 : 0 });
+      // Measure first, then write (adding classes between reads would force a layout per element). `scope` is the
+      // page, minus the sections below the first screen; each of those runs on its own as it nears the screen.
+      const setUp = (scope: ParentNode, within: (el: Element) => boolean) => {
+        const jobs: {
+          el: HTMLElement;
+          cls?: string[];
+          d?: number;
+          count?: boolean;
+        }[] = [];
+        const pick = (selector: string, cls: string[], stagger: boolean, skipInside = "", decorOnly = false) => {
+          const seen = new Map<Element | null, number>();
+          scope.querySelectorAll<HTMLElement>(selector).forEach((el) => {
+            if (!within(el)) return;
+            const r = el.getBoundingClientRect();
+            // Below the first screen; not a card that starts off screen in a swipe strip; not inside a head or photo that reveals itself.
+            if (r.top <= fold * 0.95 || r.left >= window.innerWidth || (!decorOnly && actionable(el)) || (skipInside && el.parentElement?.closest(skipInside))) return;
+            const i = seen.get(el.parentElement) ?? 0;
+            seen.set(el.parentElement, i + 1);
+            jobs.push({ el, cls, d: stagger && i ? Math.min(i, 5) * 0.09 : 0 });
+          });
+        };
+        pick(".wdp-section-head", ["wdp-reveal", "wdp-reveal--head"], false);
+        pick(".wdp-split__img, .wdp-capacity__media, .wdp-insurance__media, .wdp-flow__stage", ["wdp-reveal", "wdp-reveal--photo"], false);
+        pick(
+          [
+            ".wdp-benefit, .wdp-rev, .wdp-istep, .wdp-step, .wdp-cause, .wdp-cstat, .wdp-abstat, .wdp-proof__item, .wdp-why__item",
+            ".wdp-cover2__head, .wdp-cover2__list li, .wdp-help__ticks li, .wdp-help .wdp-kicker, .wdp-help h2, .wdp-help__lead",
+            ".wdp-insurance h2, .wdp-insurance__lead, .wdp-insurance__carriers, .wdp-reviews__intro",
+            ".wdp-split__body > *, .wdp-capacity__body > :not(.wdp-capacity__stats), .wdp-footer__top h2",
+          ].join(", "),
+          ["wdp-reveal"],
+          true,
+          ".wdp-section-head, .wdp-split__img, .wdp-capacity__media, .wdp-insurance__media, .wdp-flow__stage",
+        );
+        pick(".wdp-benefits__grid, .wdp-causes, .wdp-cmethods, .wdp-steps, .wdp-insurance__steps", ["wdp-stage"], false, "", true);
+        scope.querySelectorAll<HTMLElement>(".wdp-proof__num, .wdp-abstat b, .wdp-cstat b, .wdp-reviews__big").forEach((el) => {
+          if (within(el) && el.getBoundingClientRect().top > fold * 0.95) jobs.push({ el, count: true });
         });
+        for (const j of jobs) {
+          if (j.cls) j.el.classList.add(...j.cls);
+          if (j.d) j.el.style.setProperty("--d", `${j.d}s`);
+          if (j.count) j.el.dataset.count = "";
+          io.observe(j.el);
+        }
       };
-      pick(".wdp-section-head", ["wdp-reveal", "wdp-reveal--head"], false);
-      pick(".wdp-split__img, .wdp-capacity__media, .wdp-insurance__media, .wdp-flow__stage", ["wdp-reveal", "wdp-reveal--photo"], false);
-      pick(
-        [
-          ".wdp-benefit, .wdp-rev, .wdp-istep, .wdp-step, .wdp-cause, .wdp-cstat, .wdp-abstat, .wdp-proof__item, .wdp-why__item",
-          ".wdp-cover2__head, .wdp-cover2__list li, .wdp-help__ticks li, .wdp-help .wdp-kicker, .wdp-help h2, .wdp-help__lead",
-          ".wdp-insurance h2, .wdp-insurance__lead, .wdp-insurance__carriers, .wdp-reviews__intro",
-          ".wdp-split__body > *, .wdp-capacity__body > :not(.wdp-capacity__stats), .wdp-footer__top h2",
-        ].join(", "),
-        ["wdp-reveal"],
-        true,
-        ".wdp-section-head, .wdp-split__img, .wdp-capacity__media, .wdp-insurance__media, .wdp-flow__stage",
-      );
-      pick(".wdp-benefits__grid, .wdp-causes, .wdp-cmethods, .wdp-steps, .wdp-insurance__steps", ["wdp-stage"], false, "", true);
-      document.querySelectorAll<HTMLElement>(".wdp-proof__num, .wdp-abstat b, .wdp-cstat b, .wdp-reviews__big").forEach((el) => {
-        if (el.getBoundingClientRect().top > fold * 0.95) jobs.push({ el, count: true });
+      setUp(document, (el) => !isLater(sectionOf(el)));
+      document.querySelectorAll<HTMLElement>("#main > section").forEach((sec) => {
+        if (!isLater(sec)) return;
+        whenNear(sec, () => {
+          // Already on screen (a jump straight to it): leave it as it is rather than hide what is showing.
+          if (sec.getBoundingClientRect().top < window.innerHeight) return;
+          setUp(sec, () => true);
+        });
       });
-      for (const j of jobs) {
-        if (j.cls) j.el.classList.add(...j.cls);
-        if (j.d) j.el.style.setProperty("--d", `${j.d}s`);
-        if (j.count) j.el.dataset.count = "";
-        io.observe(j.el);
-      }
       cleanups.push(() => io.disconnect());
     }
 
