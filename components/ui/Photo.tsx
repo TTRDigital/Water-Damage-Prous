@@ -1,14 +1,14 @@
 /* eslint-disable @next/next/no-img-element -- the old site's own <picture> markup, files served as they are */
 import Image from "next/image";
-import { preconnect, preload } from "react-dom";
+import { preload } from "react-dom";
 import type { Img } from "@/lib/types";
 
 /**
  * A content photo. Built-in photos print the old site's markup exactly (a WebP <source> and the
  * JPG <img> with its srcset, sizes and loading hints, files in /images/uploads). A photo replaced
  * in Sanity has no such markup and goes through next/image (Sanity's CDN sizes it); the page's
- * first large photo (the hero) is then preloaded from <head> with high fetch priority, and the
- * connection to Sanity's CDN is opened early.
+ * first large photo (the hero) is then preloaded from <head> with high fetch priority, through
+ * this site's own address.
  */
 export function Photo({ img, sizes, hero = false, className }: { img: Img; sizes: string; hero?: boolean; className?: string }) {
   const p = img.picture;
@@ -47,10 +47,12 @@ export function Photo({ img, sizes, hero = false, className }: { img: Img; sizes
       </picture>
     );
   }
-  if (hero && img.src.startsWith("https://cdn.sanity.io/")) preconnect("https://cdn.sanity.io");
+  // The hero is the page's largest paint: a Sanity photo there is fetched through this site's own address
+  // (lib/image-loader.ts, next.config.ts), on the connection the page already has open.
+  const src = hero && img.src.startsWith("https://cdn.sanity.io/") ? img.src.replace("https://cdn.sanity.io/", "/sanity-cdn/") : img.src;
   return (
     <Image
-      src={img.src}
+      src={src}
       alt={img.alt}
       width={img.width}
       height={img.height}
