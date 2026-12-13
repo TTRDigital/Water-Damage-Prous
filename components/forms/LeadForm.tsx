@@ -107,8 +107,17 @@ export function LeadForm({
       /* storage unavailable */
     }
     const honeypot = (ref.current?.elements.namedItem("website_url") as HTMLInputElement | null)?.value ?? "";
+    // Sent with the lead, and kept in the form's hidden fields for the fallback below.
+    const extra: Record<string, string | number> = {
+      elapsed_ms: now() - (startedAt.current || loadedAt.current),
+      page_url: window.location.href,
+      landing_page: attribution.landing_page ?? "",
+      referrer: attribution.referrer ?? document.referrer,
+      ...Object.fromEntries(attributionKeys.map((k) => [k, attribution[k] ?? ""])),
+    };
+    let res: Response;
     try {
-      const res = await fetch("/api/lead/", {
+      res = await fetch("/api/lead/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -117,13 +126,27 @@ export function LeadForm({
           ...Object.fromEntries(fields.map((f) => [f.name, values[f.name] ?? ""])),
           consent: true,
           website_url: honeypot,
-          elapsed_ms: now() - (startedAt.current || loadedAt.current),
-          page_url: window.location.href,
-          landing_page: attribution.landing_page ?? "",
-          referrer: attribution.referrer ?? document.referrer,
-          ...Object.fromEntries(attributionKeys.map((k) => [k, attribution[k] ?? ""])),
+          ...extra,
         }),
       });
+    } catch {
+      // The request never got an answer: most often Vercel BotID could not run (an ad blocker stopped its script,
+      // and its wrapper then stops the request). Never lose the lead to that: post the form the plain way, as
+      // without JavaScript; the route then sends it marked unverified (ttr_bot=unknown), and the page comes
+      // back with ?sent=1 (the thank-you) or ?error=1 (call us).
+      const el = ref.current;
+      if (el) {
+        for (const [k, v] of Object.entries(extra)) {
+          const input = el.elements.namedItem(k);
+          if (input instanceof HTMLInputElement) input.value = String(v);
+        }
+        HTMLFormElement.prototype.submit.call(el);
+        return;
+      }
+      setStatus("error");
+      return;
+    }
+    try {
       if (!res.ok) throw new Error(String(res.status));
       const w = window as unknown as { gtag?: (...args: unknown[]) => void; dataLayer?: unknown[] };
       const params = { form: form.variant, page: trackPage };
@@ -227,6 +250,10 @@ export function LeadForm({
           Sorry, something went wrong. Please call <a href={phoneHref}>{phone}</a>.
         </p>
       ) : null}
+      {/* Filled only for the plain-post fallback in onSubmit (timing and attribution); empty without JavaScript. */}
+      {["elapsed_ms", "page_url", "landing_page", "referrer", ...attributionKeys].map((k) => (
+        <input key={k} type="hidden" name={k} defaultValue="" />
+      ))}
       <button type="submit" className="wdp-btn wdp-btn--primary wdp-form__submit" disabled={status === "sending"}>
         {status === "sending" ? "Sending..." : form.button}
       </button>
