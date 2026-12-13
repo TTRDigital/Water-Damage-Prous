@@ -8,13 +8,17 @@
  * "Blog comment" so it is not lost. Success when TTR OS took it, else "call us".
  * Without JavaScript the browser posts the fields directly and is sent back with ?sent=1 or ?error=1.
  */
+import { checkBotId } from "botid/server";
 import { MIN_FILL_MS } from "@/lib/lead-options";
+import { readAnswer, signature, signedBody } from "@/lib/lead-forward";
 
 export const dynamic = "force-dynamic";
 
 const OS_URL = (process.env.TTR_OS_URL || "https://portal.ttrdigitalmarketing.com").replace(/\/$/, "");
 const SITE_ORIGIN = "https://waterdamageprous.com";
 const NO_STORE = { "Cache-Control": "no-store", "X-Robots-Tag": "noindex" };
+// Logged once per server instance: without the form secret the lead goes unsigned, as before TTR-4129.
+let warnedNoSecret = false;
 
 type In = Record<string, unknown>;
 const text = (i: In, k: string, max: number) => {
@@ -146,19 +150,29 @@ export async function POST(req: Request) {
       ["form", comment ? "Blog comment" : KINDS[form]], ["spam_check", spamCheck === "ok" ? "" : spamCheck],
       ...(["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid"] as const).map((k): [string, string] => [k, pick(k)])];
     for (const [k, v] of keep) if (v) os.set(`f_${k}`, v);
+
+    // Signed forward (TTR-4129): the visitor's BotID verdict, IP and timing, signed with the form secret, so TTR OS
+    // trusts them and answers { ok, outcome, reason }. Without the secret (not set yet): unsigned, as before.
+    const secret = (process.env.TTR_FORM_SECRET || "").trim();
+    const headers: Record<string, string> = { "content-type": "application/x-www-form-urlencoded", "user-agent": req.headers.get("user-agent") || "Mozilla/5.0 (waterdamageprous.com form)", "x-forwarded-for": ipOf(req), origin: SITE_ORIGIN };
+    let body: string | URLSearchParams = os;
+    if (secret) {
+      const { isHuman } = await checkBotId();
+      body = signedBody(os, { bot: isHuman ? "human" : "bot", ip: ipOf(req), ms: typeof input.elapsed_ms === "number" ? input.elapsed_ms : undefined, hp: text(input, "website_url", 200) });
+      headers["x-ttr-signature"] = signature(body, secret);
+    } else if (!warnedNoSecret) {
+      warnedNoSecret = true;
+      console.error("[lead] TTR_FORM_SECRET is not set: leads are sent unsigned.");
+    }
     sends.push(
-      fetch(`${OS_URL}/api/site/form`, {
-        method: "POST",
-        headers: { "content-type": "application/x-www-form-urlencoded", "user-agent": req.headers.get("user-agent") || "Mozilla/5.0 (waterdamageprous.com form)", "x-forwarded-for": ipOf(req), origin: SITE_ORIGIN },
-        body: os,
-        signal: AbortSignal.timeout(5000),
-      })
-        .then((r) => {
-          // Only a 2xx means TTR OS took the lead. Anything else (a refused key or origin, a form guard, a 404, a 5xx)
-          // is logged, with the status and path only, never the visitor's details, and the visitor is asked to call.
-          if (r.ok) return true;
-          console.error(`[lead] TTR OS answered ${r.status} for /api/site/form: lead not delivered.`);
-          return false;
+      fetch(`${OS_URL}/api/site/form`, { method: "POST", headers, body, signal: AbortSignal.timeout(5000) })
+        .then(async (r) => {
+          // Signed: only ok=true (a lead, or not_customer) is delivered. Unsigned: any 2xx. Anything else is logged with
+          // the status, outcome and reason only, never the visitor's details, and the visitor is asked to call.
+          const json = secret ? await r.json().catch(() => null) : null;
+          const { delivered, log } = readAnswer(r.status, json, !!secret);
+          if (log) console.error(log);
+          return delivered;
         })
         .catch((e: unknown) => {
           console.error(`[lead] TTR OS could not be reached at /api/site/form (${e instanceof Error ? e.name : "error"}): lead not delivered.`);

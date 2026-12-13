@@ -61,14 +61,20 @@ export function LeadForm({
   });
   const uid = useId();
   const ref = useRef<HTMLFormElement>(null);
+  // Timing for TTR OS's form guard (TTR-4129, sent as ttr_ms): from the first touch of the form (focus, key or
+  // pointer) to the send. The page's load time stands in only if the form was never touched.
+  const loadedAt = useRef(0);
   const startedAt = useRef(0);
+  const touch = () => {
+    if (!startedAt.current) startedAt.current = now();
+  };
   const [values, setValues] = useState<Partial<Record<FieldName, string>>>({});
   const [consent, setConsent] = useState(false);
   const [errors, setErrors] = useState<Partial<Record<FieldName | "consent", string>>>({});
   const [status, setStatus] = useState<"idle" | "sending" | "done" | "error">("idle");
 
   useEffect(() => {
-    startedAt.current = now();
+    loadedAt.current = now();
     // Sent without JavaScript: /api/lead sends the visitor back with ?sent=1.
     const sentWithoutJs = () => {
       if (new URLSearchParams(window.location.search).get("sent") === "1") setStatus("done");
@@ -111,7 +117,7 @@ export function LeadForm({
           ...Object.fromEntries(fields.map((f) => [f.name, values[f.name] ?? ""])),
           consent: true,
           website_url: honeypot,
-          elapsed_ms: now() - startedAt.current,
+          elapsed_ms: now() - (startedAt.current || loadedAt.current),
           page_url: window.location.href,
           landing_page: attribution.landing_page ?? "",
           referrer: attribution.referrer ?? document.referrer,
@@ -142,7 +148,7 @@ export function LeadForm({
     );
 
   return (
-    <form ref={ref} className="wdp-form" method="post" action="/api/lead/" data-ttr-skip noValidate onSubmit={onSubmit}>
+    <form ref={ref} className="wdp-form" method="post" action="/api/lead/" data-ttr-skip noValidate onSubmit={onSubmit} onFocusCapture={touch} onKeyDownCapture={touch} onPointerDownCapture={touch}>
       <p className="wdp-form__rating">
         <span className="stars" aria-hidden="true">
           ★★★★★
