@@ -52,7 +52,7 @@ Keep added redirects above the trailing-slash rule.
 
 ## Setup
 
-1. **Sanity project:** `q30nj6mr`, dataset `production` (defaults in `sanity/env.ts`; the repository variable `SANITY_PROJECT_ID` overrides them).
+1. **Sanity project:** `q30nj6mr` (pinned in `sanity/env.ts`; no variable overrides it), dataset `production` (`NEXT_PUBLIC_SANITY_DATASET` overrides the dataset only).
 2. **CORS:** sanity.io/manage > project > API > CORS origins: add `https://waterdamageprous.com`, `https://www.waterdamageprous.com` and `http://localhost:3000`, each with "Allow credentials".
 3. **Load the content into Sanity (once), in the browser:**
    1. sanity.io/manage > project > API > Tokens > Add API token (Editor).
@@ -60,7 +60,7 @@ Keep added redirects above the trailing-slash rule.
    3. Actions > "Load content into Sanity" > Run workflow, mode **add-missing**: uploads 32 photos (the old site's files) and writes 37 documents (site settings, 28 pages, 5 posts, 2 categories, the Alexandria text page). **overwrite** replaces the CMS with the built-in content; **dry-run** checks without writing. The **only** box limits a run to document IDs starting with the given text, e.g. `page-vienna,post-`.
    4. Delete or rotate the token afterwards.
 
-   On a computer: put `SANITY_WRITE_TOKEN` (and `NEXT_PUBLIC_SANITY_PROJECT_ID`) in `.env.local`, then `npm install && npm run seed` (`-- --force` to overwrite, `-- --dry-run` to check).
+   On a computer: put `SANITY_WRITE_TOKEN` in `.env.local`, then `npm install && npm run seed` (`-- --force` to overwrite, `-- --dry-run` to check).
 4. **Run:** `npm run dev`, then http://localhost:3000 and http://localhost:3000/cms.
 
 ## Hosting on SiteGround
@@ -73,7 +73,7 @@ Keep added redirects above the trailing-slash rule.
 | `SG_FTP_USERNAME` / `SG_FTP_PASSWORD` | an FTP account whose home folder contains the site's `public_html` |
 | `GHL_WEBHOOK_URL` | the forms' GoHighLevel inbound webhook. Not set yet: **until it is, the forms accept requests but do not forward them** (the PHP error log says so). The workflow writes it to `api/lead-config.php` on SiteGround only (never served). |
 
-Repository **variables**: `SANITY_PROJECT_ID` (optional override); `GHL_CHAT_WIDGET_ID` (shows the GoHighLevel chat, loaded after the first interaction or 4 s; not set yet); `GA_ID` (defaults to the old site's GA4 tag `G-F3JQ9WQY4G`; `off` removes it); `GTM_ID` (the old site had none); `SG_FTP_DIR` (default `./public_html/`).
+Repository **variables**: `SANITY_PROJECT_ID` (no longer used: the project is pinned in `sanity/env.ts`); `GHL_CHAT_WIDGET_ID` (shows the GoHighLevel chat, loaded after the first interaction or 4 s; not set yet); `GA_ID` (defaults to the old site's GA4 tag `G-F3JQ9WQY4G`; `off` removes it); `GTM_ID` (the old site had none); `SG_FTP_DIR` (default `./public_html/`).
 
 **Publish → live:** sanity.io/manage > API > Webhooks: URL `https://api.github.com/repos/TTRDigital/Water-Damage-Prous/dispatches`, POST, create/update/delete, projection `{"event_type": "sanity-publish"}`, headers `Authorization: Bearer <GitHub fine-grained token with Contents: read and write on this repo>` and `Accept: application/vnd.github+json`.
 
@@ -110,4 +110,4 @@ npm run build      # static export to out/
 - `lib/data/*`: built-in content (fallbacks and seed source), generated from the old pages. `pages.ts` (28 section pages), `posts.ts` (posts, categories, Alexandria as Portable Text), `site.ts` (header, footer, business details), `icons.ts` (the old inline SVG icons), `legacy.ts` (the old template's header and footer HTML).
 - `public/legacy/legacy.css`: the old site's stylesheets for that template, in the order the old pages loaded them (Font Awesome, Elementor, ElementsKit, JKit, Hello theme, block library, the Elementor kit/header/footer CSS), with rules no old page used left out; fonts in `public/legacy/assets/`.
 - `lib/content.ts`: GROQ queries and the merge over the fallbacks. `SANITY_API_URL` (build time, normally unset) points the queries at another host; it was used to build the site against a local GROQ mock of the seed and confirm all 41 pages render identically from the CMS and from the built-in content.
-- Builds in an environment that already sets another project's Sanity variables: `env -u NEXT_PUBLIC_SANITY_PROJECT_ID -u NEXT_PUBLIC_SANITY_DATASET npm run build`.
+- Builds in an environment that already sets another project's Sanity variables: the project ID is pinned, so only a dataset variable matters: `env -u NEXT_PUBLIC_SANITY_DATASET npm run build`.
