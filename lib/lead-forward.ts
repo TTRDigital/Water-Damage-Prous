@@ -9,8 +9,11 @@ import { createHmac } from "node:crypto";
  */
 
 export type Guard = {
-  /** Vercel BotID's verdict for this request: "human" or "bot". TTR OS refuses anything but "human". */
-  bot: "human" | "bot";
+  /**
+   * Vercel BotID's verdict for this request: "human" or "bot", or "unknown" when BotID could not run (its script was
+   * blocked, or the form was posted without JavaScript). TTR OS takes "unknown" as an unverified lead, never as a bot.
+   */
+  bot: Verdict;
   /** The visitor's IP. */
   ip: string;
   /** Milliseconds from the first touch of the form to the send; undefined when the form did not send it. */
@@ -20,6 +23,18 @@ export type Guard = {
   /** Epoch milliseconds now (a parameter so tests can fix it). */
   now?: number;
 };
+
+export type Verdict = "human" | "bot" | "unknown";
+
+/**
+ * ttr_bot from BotID. `ran` is whether the browser's BotID marked the request (its x-is-human header). Only a real
+ * BotID bot verdict is "bot"; no mark, or an unclear answer, is "unknown", so a real visitor is never sent as a bot.
+ */
+export function verdict(ran: boolean, check?: { isHuman: boolean; isBot: boolean }): Verdict {
+  if (!ran || !check) return "unknown";
+  if (check.isBot) return "bot";
+  return check.isHuman ? "human" : "unknown";
+}
 
 /** Adds the ttr_* fields to the tracker-style body (k, p, r, u, f_*). Returns the exact string to send and sign. */
 export function signedBody(base: URLSearchParams, g: Guard): string {

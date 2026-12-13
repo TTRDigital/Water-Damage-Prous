@@ -10,7 +10,7 @@
  */
 import { checkBotId } from "botid/server";
 import { MIN_FILL_MS } from "@/lib/lead-options";
-import { readAnswer, signature, signedBody } from "@/lib/lead-forward";
+import { readAnswer, signature, signedBody, verdict } from "@/lib/lead-forward";
 
 export const dynamic = "force-dynamic";
 
@@ -127,7 +127,8 @@ export async function POST(req: Request) {
   // Spam: drop only when both signals agree (hidden field filled AND sent faster than a person can type);
   // one signal alone is delivered with a spam_check note.
   const trapFilled = text(input, "website_url", 200) !== "";
-  const elapsed = typeof input.elapsed_ms === "number" ? input.elapsed_ms : null;
+  // A number from the JSON send; a string from a plain post (the form's fallback fills a hidden field).
+  const elapsed = typeof input.elapsed_ms === "number" ? input.elapsed_ms : typeof input.elapsed_ms === "string" && /^\d{1,9}$/.test(input.elapsed_ms) ? Number(input.elapsed_ms) : null;
   const tooFast = elapsed !== null && elapsed < MIN_FILL_MS;
   if (trapFilled && tooFast) return reply(200, { ok: true }, comment);
   const spamCheck = trapFilled ? "suspect: hidden field filled" : tooFast ? `suspect: sent in ${elapsed} ms` : "ok";
@@ -157,8 +158,10 @@ export async function POST(req: Request) {
     const headers: Record<string, string> = { "content-type": "application/x-www-form-urlencoded", "user-agent": req.headers.get("user-agent") || "Mozilla/5.0 (waterdamageprous.com form)", "x-forwarded-for": ipOf(req), origin: SITE_ORIGIN };
     let body: string | URLSearchParams = os;
     if (secret) {
-      const { isHuman } = await checkBotId();
-      body = signedBody(os, { bot: isHuman ? "human" : "bot", ip: ipOf(req), ms: typeof input.elapsed_ms === "number" ? input.elapsed_ms : undefined, hp: text(input, "website_url", 200) });
+      // BotID ran in the browser only if it marked the request (x-is-human); otherwise the verdict is "unknown".
+      const ran = req.headers.has("x-is-human");
+      const bot = verdict(ran, ran ? await checkBotId() : undefined);
+      body = signedBody(os, { bot, ip: ipOf(req), ms: elapsed ?? undefined, hp: text(input, "website_url", 200) });
       headers["x-ttr-signature"] = signature(body, secret);
     } else if (!warnedNoSecret) {
       warnedNoSecret = true;
