@@ -35,7 +35,7 @@ Only what cannot be seen on the page, or what the brief asked for:
 - **Old WordPress URLs:** answered by `.htaccess` (below) instead of WordPress, with the same results where WordPress had a page or redirect.
 - **Speed:** fonts self-hosted, scripts deferred, unused stylesheet rules left out.
 
-Everything else is as the live site shows it today, including what looks wrong there. Known examples, left as they are: on phones the home hero's headline and buttons sit above the top of the page and the menu button is an empty red box; "Get Help Now" and the other glass buttons have dark text on the dark photo; the home map labels every city ", VA" except DC and its city link is `#` until a city is clicked; the emergency page's four-step grid stays four columns on phones; on 16 service-area pages the footer's "Vienna" link carries the page's own city name and "based right here in <City>"; the footer links to `/privacy/`, `/sitemap/`, `/accessibility/` and "See all recent jobs" links to `/projects/` (`/sitemap/` now 301s to `/sitemap.xml`; the other three are still "not found", waiting on the client, TTR-2736); the posts' header and footer come from another site (Florida cities, "Water Damager Pro Virginia", `?page_id=` links to the old theme's pages, now 301s, links to waterdamageprodmv.com and its broken placeholder image in the phone menu).
+Everything else is as the live site shows it today, including what looks wrong there. Known examples, left as they are: on phones the home hero's headline and buttons sit above the top of the page and the menu button is an empty red box; "Get Help Now" and the other glass buttons have dark text on the dark photo; the home map labels every city ", VA" except DC and its city link is `#` until a city is clicked; the emergency page's four-step grid stays four columns on phones; on 16 service-area pages the footer's "Vienna" link carries the page's own city name and "based right here in <City>"; the footer links to `/privacy/`, `/sitemap/`, `/accessibility/` and "See all recent jobs" links to `/projects/` (`/sitemap/` now 301s to `/sitemap.xml`; the other three are still "not found", waiting on the client, TTR-2736); the posts' header and footer come from another site (Florida cities, "Water Damage Pro Virginia" (its "Water Damager" typo fixed on request, TTR-3973), `?page_id=` links to the old theme's pages, now 301s, links to waterdamageprodmv.com and its broken placeholder image in the phone menu).
 
 ## Old URLs (`public/.htaccess`)
 
@@ -49,6 +49,8 @@ Generated from the old site's data (`?page_id`/`?p` IDs, media library, Rank Mat
 - Security headers + CSP (GA4, Google Maps embeds, Sanity images, the GoHighLevel chat), caching (hashed files 1 year, photos 1 month, pages revalidate), gzip including `text/javascript`, real 404 status (the old "The page can’t be found." page).
 
 Keep added redirects above the trailing-slash rule.
+
+A page made in Sanity whose address changes later: add old → new to `lib/renamed-pages.ts`. The old address forwards (permanent redirect) only once no page answers there, so the code and the Sanity change can go live in either order.
 
 ## Setup
 
