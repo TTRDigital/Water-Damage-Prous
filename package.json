@@ -9,7 +9,8 @@
     "typecheck": "tsc --noEmit",
     "seed": "node --experimental-strip-types --no-warnings scripts/seed.ts",
     "stage-seo": "node --experimental-strip-types --no-warnings scripts/stage-seo.ts",
-    "check-ttr-design": "node --experimental-strip-types --no-warnings scripts/check-ttr-design.ts"
+    "check-ttr-design": "node --experimental-strip-types --no-warnings scripts/check-ttr-design.ts",
+    "test": "node --test --experimental-strip-types --no-warnings scripts/*.test.ts"
   },
   "dependencies": {
     "@portabletext/react": "^8.0.1",

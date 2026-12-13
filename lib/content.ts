@@ -2,6 +2,7 @@ import "server-only";
 import { cache } from "react";
 import { sanityFetch } from "@/lib/sanity/fetch";
 import { clean, merge } from "@/lib/merge";
+import { dropUnverifiedClaims } from "@/lib/claims";
 import { withFinalHrefs } from "@/lib/links";
 import { fallbackSettings } from "@/lib/data/site";
 import { fallbackPages } from "@/lib/data/pages";
@@ -114,7 +115,7 @@ export const getSiteSettings = cache(async (): Promise<SiteSettings> => {
     {},
     ["siteSettings"],
   );
-  return withFinalHrefs(merge(fallbackSettings, localize(cms, fallbackSettings)));
+  return withFinalHrefs(dropUnverifiedClaims(merge(fallbackSettings, localize(cms, fallbackSettings)), fallbackSettings));
 });
 
 /* ---------- Section pages (home, about, contact, services, service areas) ---------- */
@@ -124,7 +125,8 @@ const blankPage: Page = { slug: "", kind: "company", name: "", order: 99, sectio
 export const getPages = cache(async (): Promise<Page[]> => {
   const cms = await sanityFetch<Partial<Page>[]>(`*[_type == "page"] | order(order asc) ${PAGE}`, {}, ["page"]);
   const pages = mergeBySlug(fallbackPages, localizeAll(cms, fallbackPages), blankPage, (p) => ({ ...p, sections: p.sections.map(normalizeSection).filter((s): s is Section => !!s) }));
-  return withFinalHrefs(pages.sort((a, b) => a.order - b.order));
+  const checked = pages.map((p) => dropUnverifiedClaims(p, fallbackPages.find((f) => f.slug === p.slug)));
+  return withFinalHrefs(checked.sort((a, b) => a.order - b.order));
 });
 
 export async function getPage(slug: string): Promise<Page | undefined> {
