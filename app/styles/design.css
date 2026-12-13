@@ -4243,6 +4243,28 @@ textarea.wdp-field {
     }
   }
 }
+/* ---- Privacy and Accessibility (components/pages/LegalPage.tsx): a short navy title band, as dark as the photo
+   heroes so the header's white text reads, then the text in the site's prose style (.wdp-text). */
+.wdp-legal-hero {
+  background: var(--wdp-navy);
+  color: #fff;
+  padding-top: calc(var(--wdp-header-h) + 56px);
+  padding-bottom: clamp(44px, 6vw, 76px);
+}
+.wdp-legal-hero .wdp-kicker {
+  color: var(--wdp-gold);
+}
+#main .wdp-legal-hero h1 {
+  margin-top: 18px;
+  font-size: clamp(36px, 4.6vw, 60px);
+  line-height: 1.02;
+  color: #fff;
+}
+.wdp-legal-hero__date {
+  margin-top: 14px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.72);
+}
 /* ---- Speed: a section below the first screen is laid out and painted only as it nears the screen,
    so the first layout of a long page covers what is on screen. A section on or near the screen is drawn as
    usual (none clips anything outside its box, and nothing fixed sits inside one); its last real height is
