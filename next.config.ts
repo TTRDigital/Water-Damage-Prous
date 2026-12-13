@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import { footerLinks, movedPages } from "./lib/legacy-redirects";
+import { dataset, projectId } from "./sanity/env";
 
 /*
  * Served by Vercel (a Node server, no static export). What the old SiteGround files did:
@@ -31,7 +32,12 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   poweredByHeader: false,
   async rewrites() {
-    return [{ source: "/api/lead.php", destination: "/api/lead" }];
+    return [
+      { source: "/api/lead.php", destination: "/api/lead" },
+      // The home hero's Sanity photo, fetched on the page's own connection (components/ui/Photo.tsx, lib/image-loader.ts).
+      // Only this site's own Sanity images, so it is not an open proxy.
+      { source: `/sanity-cdn/images/${projectId}/${dataset}/:file`, destination: `https://cdn.sanity.io/images/${projectId}/${dataset}/:file` },
+    ];
   },
   async redirects() {
     return [...movedPages, ...footerLinks].map(([from, to]) => ({ source: `/${from}`, destination: to, statusCode: 301 }));

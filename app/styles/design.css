@@ -2109,7 +2109,10 @@ textarea.wdp-field {
 }
 .wdp-card > picture,
 .wdp-card > img,
-.wdp-card > picture img {
+.wdp-card > picture img,
+.wdp-card > noscript > picture,
+.wdp-card > noscript > img,
+.wdp-card > noscript > picture img {
   position: absolute;
   z-index: -2;
   inset: 0;
