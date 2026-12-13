@@ -46,7 +46,8 @@ test("2xx from TTR OS: the visitor is told it was sent", async () => {
   assert.deepEqual(await res.json(), { ok: true, delivered: true });
   assert.equal(forwarded.length, 1);
   assert.match(forwarded[0], /\/api\/site\/form$/);
-  assert.equal(logged.length, 0);
+  // Without TTR_FORM_SECRET the send is unsigned and says so once; nothing about a lost lead.
+  assert.equal(logged.filter((l) => !l.includes("TTR_FORM_SECRET is not set")).length, 0);
 });
 
 for (const status of [403, 404, 422, 500]) {
