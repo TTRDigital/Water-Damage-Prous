@@ -81,7 +81,7 @@ export function SiteScripts() {
     });
 
     /* Hero slideshow. Its 2nd and 3rd photos wait in data-later (components/sections/HeroSlides.tsx) until the page has loaded.
-       The service cards' photos wait the same way, in a <noscript data-later> (components/sections/Sections.tsx): its markup goes in right after it. */
+       The service cards' and the home page's reason cards' photos wait the same way, in a <noscript data-later> (components/sections/Sections.tsx): its markup goes in right after it. */
     const later = () => {
       document.querySelectorAll<HTMLElement>(".wdp-hero__slide[data-later]").forEach((el) => {
         if (!el.firstChild) el.innerHTML = el.dataset.later ?? "";

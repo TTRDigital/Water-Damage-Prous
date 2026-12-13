@@ -227,7 +227,10 @@ function Benefits({ s }: { s: BenefitsSection }) {
         {s.items.map((it, i) => (
           <div key={i} className="wdp-benefit">
             <div className="wdp-benefit__pic" aria-hidden="true">
-              <Photo img={{ ...pics[i], alt: "" }} sizes="250px" />
+              {/* Speed: put in once the page has loaded, like the service cards' photos (the box is square by CSS). */}
+              <noscript data-later="">
+                <Photo img={{ ...pics[i], alt: "" }} sizes="250px" />
+              </noscript>
               <span className="wdp-benefit__ico">
                 <Icon name={it.icon} />
               </span>
