@@ -4246,9 +4246,10 @@ textarea.wdp-field {
 /* ---- Speed: a section below the first screen is laid out and painted only as it nears the screen,
    so the first layout of a long page covers what is on screen. A section on or near the screen is drawn as
    usual (none clips anything outside its box, and nothing fixed sits inside one); its last real height is
-   kept once drawn. components/layout/SiteScripts.tsx measures what is inside one only then. The first section
-   and the stat row under a photo hero are always drawn; TTR OS content pages (wdp-c*) are left as they are. */
-#main > section:not(:first-child):not(.wdp-proof):not(.wdp-csplit):not(.wdp-cband):not(.wdp-cfaq) {
+   kept once drawn. components/layout/SiteScripts.tsx measures what is inside one only then. The first three
+   sections are always drawn (starting the rule on the 2nd or 3rd made Lighthouse log a small layout shift as the
+   first screen's edge came in); TTR OS content pages (wdp-c*) are left as they are. */
+#main > section:nth-child(n + 4):not(.wdp-proof):not(.wdp-csplit):not(.wdp-cband):not(.wdp-cfaq) {
   content-visibility: auto;
   contain-intrinsic-size: auto 900px;
 }
