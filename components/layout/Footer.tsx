@@ -1,6 +1,8 @@
 import { Fragment } from "react";
 import type { Link, SiteSettings } from "@/lib/types";
 import { CallIcon, ClockIcon, PhoneOutlineIcon, PinIcon } from "@/components/ui/Icon";
+import { Photo } from "@/components/ui/Photo";
+import { photo } from "@/lib/photos";
 
 /**
  * The old site's footer: call band, brand + badges, link columns, contact, legal bar (Site settings).
@@ -12,6 +14,10 @@ export function Footer({ settings: s, linkLabels = [] }: { settings: SiteSetting
   return (
     <footer className="wdp-footer" aria-labelledby="wdp-footer-cta">
       <div className="wdp-footer__top">
+        {/* The team in front of the truck: "certified technicians dispatched fast". */}
+        <div className="wdp-footer__media" aria-hidden="true">
+          <Photo img={photo("team", { sizes: "(max-width:900px) 100vw, 50vw", alt: "" })} sizes="50vw" />
+        </div>
         <div className="wdp-container wdp-footer__top-in">
           <div>
             <h2 id="wdp-footer-cta">{f.ctaHeading}</h2>
@@ -23,7 +29,7 @@ export function Footer({ settings: s, linkLabels = [] }: { settings: SiteSetting
           </a>
         </div>
       </div>
-      <div className="wdp-container wdp-footer__cols">
+      <div className="wdp-container wdp-footer__cols" id="locations">
         <div className="wdp-footer__brandcol">
           <div className="wdp-footer__brand">
             {/* eslint-disable-next-line @next/next/no-img-element -- small PNG logo */}
@@ -69,6 +75,8 @@ export function Footer({ settings: s, linkLabels = [] }: { settings: SiteSetting
           </div>
         </div>
       </div>
+      {/* Design only: the name set large and faded, drawn by CSS from data-name (no text in the page). */}
+      <div className="wdp-footer__wordmark" aria-hidden="true" data-design="footer-wordmark" data-name={s.name} />
       <div className="wdp-footer__bar">
         <div className="wdp-container wdp-footer__bar-in">
           <span>{f.copyright}</span>

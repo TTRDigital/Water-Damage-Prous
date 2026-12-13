@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getCategories, getContentPages, getPages, getPosts, getTextPages } from "@/lib/content";
 import { absoluteUrl } from "@/lib/site";
+import { legalPages } from "@/lib/data/legal";
 
 export const revalidate = 300;
 
@@ -16,5 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...added.filter((c) => !c.seo.noIndex && !taken.has(c.slug)).map((c) => entry(`/${c.slug}/`, 0.7)),
     ...posts.filter((p) => !p.seo.noIndex).map((p) => entry(`/${p.slug}/`, 0.6, p.date)),
     ...cats.filter((c) => !c.seo.noIndex).map((c) => entry(`/category/${c.slug}/`, 0.3)),
+    // Privacy and Accessibility: listed once approved (draft: false in lib/data/legal.ts), if no other page has the address.
+    ...legalPages.filter((l) => !l.draft && !taken.has(l.slug) && !added.some((c) => c.slug === l.slug)).map((l) => entry(`/${l.slug}/`, 0.2)),
   ];
 }

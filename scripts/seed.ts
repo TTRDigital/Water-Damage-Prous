@@ -7,7 +7,7 @@
  *   npm run seed -- --dry-run    # build every document without uploading or writing
  *   npm run seed -- --only=page-vienna,post-   # only documents whose ID starts with these
  *
- * Writes to the project in sanity/env.ts (NEXT_PUBLIC_SANITY_PROJECT_ID / _DATASET override it,
+ * Writes to the project pinned in sanity/env.ts (NEXT_PUBLIC_SANITY_DATASET overrides the dataset,
  * from the environment or .env.local). Needs SANITY_WRITE_TOKEN (Editor token). Without --force,
  * anything an editor already changed is kept.
  */
@@ -39,7 +39,7 @@ const dryRun = process.argv.includes("--dry-run") || !!exportFile;
 const only = (process.argv.find((a) => a.startsWith("--only="))?.slice(7) ?? "").split(",").map((x) => x.trim()).filter(Boolean);
 
 if (!dryRun && (!projectId || !token)) {
-  console.error(!projectId ? "Set the Sanity project ID (sanity/env.ts or NEXT_PUBLIC_SANITY_PROJECT_ID)." : "Set SANITY_WRITE_TOKEN (Editor token from sanity.io/manage > API > Tokens).");
+  console.error(!projectId ? "Set the Sanity project ID (sanity/env.ts)." : "Set SANITY_WRITE_TOKEN (Editor token from sanity.io/manage > API > Tokens).");
   process.exit(1);
 }
 

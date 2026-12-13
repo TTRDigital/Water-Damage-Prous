@@ -48,7 +48,11 @@ function photoSlots(v: unknown, path: Slot = "", out = new Map<Slot, Img>()): Ma
   if (Array.isArray(v)) v.forEach((x) => photoSlots(x, path, out));
   else if (v && typeof v === "object") {
     const o = v as Loose;
-    if (typeof o.src === "string" && o.src.startsWith("/images/")) out.set(`${path}|${o.src.split("/").pop()}`, o as unknown as Img);
+    if (typeof o.src === "string" && o.src.startsWith("/images/")) {
+      out.set(`${path}|${o.src.split("/").pop()}`, o as unknown as Img);
+      // A photo that replaced a media-library file (lib/photos.ts): Sanity still holds the seeded copy under the old name.
+      if (typeof o.was === "string") out.set(`${path}|${o.was}`, o as unknown as Img);
+    }
     else for (const [k, x] of Object.entries(o)) photoSlots(x, field(o, path, k), out);
   }
   return out;
@@ -63,7 +67,9 @@ function localize<T>(cms: T, fallback: unknown): T {
     if (typeof o.src === "string" && "file" in o) {
       const { file, src, width, height, ...rest } = o;
       const local = slots.get(`${path}|${file}`);
-      return local ? { ...local, ...rest, alt: typeof rest.alt === "string" && rest.alt.trim() ? rest.alt : local.alt } : { src, width, height, ...rest };
+      // The seeded copy of a replaced photo keeps the new photo's own alt text (the seeded alt described the old one).
+      const seeded = !!local?.was && local.was === file;
+      return local ? { ...local, ...rest, alt: !seeded && typeof rest.alt === "string" && rest.alt.trim() ? rest.alt : local.alt } : { src, width, height, ...rest };
     }
     return Object.fromEntries(Object.entries(o).map(([k, x]) => [k, walk(x, field(o, path, k))]));
   };

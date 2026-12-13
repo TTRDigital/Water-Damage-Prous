@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { getCategories, getContentPages, getPages, getPosts, getTextPages, usesNewDesign } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 import { articleSchema, breadcrumbSchema, faqSchema, postFaqs } from "@/lib/schema";
@@ -9,6 +9,9 @@ import { LegacyShell } from "@/components/legacy/LegacyShell";
 import { CommentForm } from "@/components/legacy/CommentForm";
 import { PortableBody } from "@/components/ui/PortableBody";
 import { JsonLd } from "@/components/ui/JsonLd";
+import { renamedPages } from "@/lib/renamed-pages";
+import { legalPages } from "@/lib/data/legal";
+import { LegalPage } from "@/components/pages/LegalPage";
 
 /*
  * Every page at the root, as on the old site: section pages (about, contact, services, service
@@ -44,13 +47,17 @@ async function resolve(slug: string): Promise<Resolved | null> {
 
 export async function generateStaticParams() {
   const [pages, posts, texts, added] = await Promise.all([getPages(), getPosts(), getTextPages(), getContentPages()]);
-  return [...new Set([...pages.filter((p) => p.slug), ...posts, ...texts, ...added].map((x) => x.slug))].map((slug) => ({ slug }));
+  return [...new Set([...pages.filter((p) => p.slug), ...posts, ...texts, ...added, ...legalPages].map((x) => x.slug))].map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const r = await resolve(slug);
-  if (!r) return {};
+  if (!r) {
+    // The footer's Privacy and Accessibility pages (lib/data/legal.ts), when no other page has the address.
+    const legal = legalPages.find((l) => l.slug === slug);
+    return legal ? pageMetadata({ ...legal.seo, noIndex: legal.draft }, `/${slug}/`) : {};
+  }
   const path = `/${slug}/`;
   if (r.kind === "page") return pageMetadata(r.page.seo, path, pageImage(r.page));
   if (r.kind === "post") {
@@ -64,7 +71,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function SlugPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const r = await resolve(slug);
-  if (!r) notFound();
+  if (!r) {
+    const legal = legalPages.find((l) => l.slug === slug);
+    if (legal) return <LegalPage page={legal} />;
+    // A Sanity page that moved to a new address: its old address forwards there, once no page answers at it.
+    const moved = renamedPages[slug];
+    if (moved) permanentRedirect(moved);
+    notFound();
+  }
   if (r.kind === "page") return <SectionPage page={r.page} />;
   if (r.kind === "content") return <ContentPageView page={r.content} />;
 

@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import { footerLinks, movedPages } from "./lib/legacy-redirects";
+import { dataset, projectId } from "./sanity/env";
 
 /*
  * Served by Vercel (a Node server, no static export). What the old SiteGround files did:
@@ -9,9 +10,10 @@ import { footerLinks, movedPages } from "./lib/legacy-redirects";
  * - security headers, the CSP and caching: headers() below. Compression, https and www to the bare domain are Vercel's.
  */
 // Same CSP as public/.htaccess had (not on the Studio at /cms, which talks to many Sanity hosts and is protected by Sanity login),
-// plus the TTR OS host for the visit tracker, and ttr-portal.vercel.app for TTR OS's client editing bar on review
-// links (components/preview/ReviewBar.tsx, TTR-3355). A new third-party tag needs its host here.
-const csp = "default-src 'self'; script-src 'self' 'unsafe-inline' https://portal.ttrdigitalmarketing.com https://www.googletagmanager.com https://*.leadconnectorhq.com https://*.msgsndr.com https://ttr-portal.vercel.app; style-src 'self' 'unsafe-inline' https://*.leadconnectorhq.com https://*.msgsndr.com https://ttr-portal.vercel.app; img-src 'self' data: blob: https://cdn.sanity.io https://*.google-analytics.com https://*.googletagmanager.com https://*.google.com https://*.gstatic.com https://*.leadconnectorhq.com https://*.msgsndr.com https://ttr-portal.vercel.app; font-src 'self' data: https://*.leadconnectorhq.com https://*.msgsndr.com; connect-src 'self' https://portal.ttrdigitalmarketing.com https://www.google.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.leadconnectorhq.com https://*.msgsndr.com wss://*.leadconnectorhq.com https://ttr-portal.vercel.app; frame-src 'self' https://www.google.com https://maps.google.com https://*.leadconnectorhq.com https://*.msgsndr.com https://ttr-portal.vercel.app; media-src 'self' https://*.leadconnectorhq.com https://*.msgsndr.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests";
+// plus the TTR OS host for the visit tracker, ttr-portal.vercel.app for TTR OS's client editing bar on review
+// links (components/preview/ReviewBar.tsx, TTR-3355) and the GoHighLevel reviews widget (reputationhub.site, framed).
+// A new third-party tag needs its host here.
+const csp = "default-src 'self'; script-src 'self' 'unsafe-inline' https://portal.ttrdigitalmarketing.com https://www.googletagmanager.com https://*.leadconnectorhq.com https://*.msgsndr.com https://ttr-portal.vercel.app; style-src 'self' 'unsafe-inline' https://*.leadconnectorhq.com https://*.msgsndr.com https://ttr-portal.vercel.app; img-src 'self' data: blob: https://cdn.sanity.io https://*.google-analytics.com https://*.googletagmanager.com https://*.google.com https://*.gstatic.com https://*.leadconnectorhq.com https://*.msgsndr.com https://ttr-portal.vercel.app; font-src 'self' data: https://*.leadconnectorhq.com https://*.msgsndr.com; connect-src 'self' https://portal.ttrdigitalmarketing.com https://www.google.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.leadconnectorhq.com https://*.msgsndr.com wss://*.leadconnectorhq.com https://ttr-portal.vercel.app; frame-src 'self' https://www.google.com https://maps.google.com https://*.leadconnectorhq.com https://*.msgsndr.com https://ttr-portal.vercel.app https://reputationhub.site; media-src 'self' https://*.leadconnectorhq.com https://*.msgsndr.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests";
 
 const security = [
   { key: "X-Frame-Options", value: "SAMEORIGIN" },
@@ -30,7 +32,12 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   poweredByHeader: false,
   async rewrites() {
-    return [{ source: "/api/lead.php", destination: "/api/lead" }];
+    return [
+      { source: "/api/lead.php", destination: "/api/lead" },
+      // The home hero's Sanity photo, fetched on the page's own connection (components/ui/Photo.tsx, lib/image-loader.ts).
+      // Only this site's own Sanity images, so it is not an open proxy.
+      { source: `/sanity-cdn/images/${projectId}/${dataset}/:file`, destination: `https://cdn.sanity.io/images/${projectId}/${dataset}/:file` },
+    ];
   },
   async redirects() {
     return [...movedPages, ...footerLinks].map(([from, to]) => ({ source: `/${from}`, destination: to, statusCode: 301 }));

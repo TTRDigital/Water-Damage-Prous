@@ -21,13 +21,15 @@ export const fallbackSettings: SiteSettings = {
   logoFull: { src: "/images/uploads/2025/04/Asset-13-1-removebg-preview.png", alt: "Water Damage Pro logo", width: 195, height: 222 },
   menu: [
     { label: "Services", href: "/#services" },
-    { label: "Locations", href: "/#locations" },
+    { label: "Areas We Serve", href: "/#locations" },
     { label: "Reviews", href: "/#reviews" },
     { label: "About", href: "/about/" },
     { label: "Contact", href: "/contact/" },
   ],
   trustLabel: "As trusted & reviewed on",
   trustBadges: ["IICRC", "5.0 Google", "BBB A+", "Yelp", "Angi", "We Bill Insurance", "Licensed & Insured"],
+  // The business's Google reviews, through GoHighLevel Reputation (client's embed code, Nov 2026).
+  reviewsWidget: "https://reputationhub.site/reputation/widgets/review_widget/f6rMvtXNf1PrO8AG2SWY",
   footer: {
     ctaHeading: "Need help right now?",
     ctaText: "Certified technicians dispatched fast — 24/7 across the DMV.",
@@ -61,8 +63,9 @@ export const fallbackSettings: SiteSettings = {
         ],
       },
       {
-        heading: "DC · MD · WV",
-        ariaLabel: "DC, Maryland and West Virginia service areas",
+        // No "WV" here: the footer names the same states as the header, VA, DC and MD (manager's fix 7, TTR-3973).
+        heading: "DC · MD",
+        ariaLabel: "DC and Maryland service areas",
         links: [
           { label: "Washington DC", href: "/washington-dc/" },
           { label: "Bethesda", href: "/bethesda/" },
@@ -80,7 +83,7 @@ export const fallbackSettings: SiteSettings = {
       { label: "Reviews", href: "/" },
       { label: "Contact", href: "/contact/" },
     ],
-    copyright: "© 2026 Water Damage Pro · Serving VA · DC · MD · WV",
+    copyright: "© 2026 Water Damage Pro · Serving VA · DC · MD",
     legalLinks: [
       { label: "Privacy", href: "/privacy/" },
       { label: "Sitemap", href: "/sitemap/" },
