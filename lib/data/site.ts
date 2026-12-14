@@ -7,7 +7,6 @@ export const fallbackSettings: SiteSettings = {
   tagline: "FAST · LOCAL · TRUSTED",
   phone: "(571) 210-2498",
   phoneHref: "tel:+15712102498",
-  email: "waterdamageprous@gmail.com",
   street: "8858 Glenridge Ct",
   city: "Vienna",
   region: "VA",
@@ -112,3 +111,6 @@ export const fallbackSettings: SiteSettings = {
     "Martinsburg WV",
   ],
 };
+
+/** Addresses Kia asked to take off the website (Dec 14, TTR-4005). Any contact card showing one is left out, even while the CMS still holds it. */
+export const REMOVED_CONTACTS = ["waterdamageprous@gmail.com"];

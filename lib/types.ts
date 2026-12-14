@@ -252,7 +252,6 @@ export type SiteSettings = {
   tagline: string;
   phone: string;
   phoneHref: string;
-  email: string;
   street: string;
   city: string;
   region: string;

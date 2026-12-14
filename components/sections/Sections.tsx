@@ -1,3 +1,4 @@
+import { REMOVED_CONTACTS } from "@/lib/data/site";
 import type { CSSProperties, ReactNode } from "react";
 import type {
   BenefitsSection,
@@ -508,7 +509,7 @@ function ContactMethods({ s, ctx }: { s: ContactMethodsSection; ctx: Ctx }) {
       <div className="wdp-container">
         <Head s={s} id={id} />
         <div className="wdp-cmethods">
-          {s.items.map((it, i) => (
+          {s.items.filter((it) => !REMOVED_CONTACTS.some((x) => `${it.href ?? ""} ${it.value}`.toLowerCase().includes(x))).map((it, i) => (
             <div key={i} className="wdp-cmethod">
               <span className="wdp-cmethod__ico" aria-hidden="true">
                 <Icon name={it.icon} />

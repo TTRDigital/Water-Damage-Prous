@@ -876,13 +876,6 @@ export const fallbackPages: Page[] = [
             "note": "Fastest response"
           },
           {
-            "icon": "mail",
-            "title": "Email",
-            "value": "waterdamageprous@gmail.com",
-            "href": "mailto:waterdamageprous@gmail.com",
-            "note": "We reply quickly"
-          },
-          {
             "icon": "pin",
             "title": "Based In",
             "value": "Vienna, VA 22182",
