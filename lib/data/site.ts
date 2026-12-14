@@ -7,7 +7,6 @@ export const fallbackSettings: SiteSettings = {
   tagline: "FAST · LOCAL · TRUSTED",
   phone: "(571) 210-2498",
   phoneHref: "tel:+15712102498",
-  email: "waterdamageprous@gmail.com",
   street: "8858 Glenridge Ct",
   city: "Vienna",
   region: "VA",

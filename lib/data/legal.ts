@@ -37,7 +37,7 @@ export const legalPages: LegalPage[] = [
     body: (s) => [
       { p: `This page explains what ${s.name} collects through waterdamageprous.com and what we do with it.` },
       { h2: "Who we are" },
-      { p: `${s.name}, ${address(s)}. Phone ${s.phone}. Email ${s.email}.` },
+      { p: `${s.name}, ${address(s)}. Phone ${s.phone}.` },
       { h2: "What you send us" },
       { p: "Our forms ask for the details we need to help you:" },
       {
@@ -68,7 +68,7 @@ export const legalPages: LegalPage[] = [
         p: "Some pages show a Google map of our service area and our Google reviews. These come from Google and from our reviews service, which may set their own cookies under their own privacy policies.",
       },
       { h2: "Your questions and requests" },
-      { p: `To ask what information we have about you, or to have it corrected or deleted, call ${s.phone} or email ${s.email}.` },
+      { p: `To ask what information we have about you, or to have it corrected or deleted, call ${s.phone}.` },
       { h2: "Changes to this page" },
       { p: "If we change what we collect or how we use it, we will update this page and the date at the top." },
     ],
@@ -104,7 +104,7 @@ export const legalPages: LegalPage[] = [
       },
       { h2: "Tell us about a problem" },
       {
-        p: `If something on this site does not work for you, please tell us which page it was on and what happened. Call ${s.phone} or email ${s.email}. If a form does not work for you, call us and we will take your request by phone.`,
+        p: `If something on this site does not work for you, please tell us which page it was on and what happened. Call ${s.phone}. If a form does not work for you, call us and we will take your request by phone.`,
       },
     ],
   },
