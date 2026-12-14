@@ -10,6 +10,10 @@ import { CommentForm } from "@/components/legacy/CommentForm";
 import { PortableBody } from "@/components/ui/PortableBody";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { renamedPages } from "@/lib/renamed-pages";
+import { DEMO_BASE, demoAddition, emptyAddition } from "@/lib/data/addition-demo";
+
+/** The page-addition demo (lib/data/addition-demo.ts): preview deployments and local builds only, never on production. */
+const demo = (slug: string) => (process.env.VERCEL_ENV === "production" ? undefined : slug === "addition-preview" ? demoAddition : slug === "addition-preview-empty" ? emptyAddition : undefined);
 import { legalPages } from "@/lib/data/legal";
 import { LegalPage } from "@/components/pages/LegalPage";
 
@@ -53,6 +57,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const r = await resolve(slug);
+  if (!r && demo(slug)) return { title: { absolute: "Page addition demo - Water Damage Pro" }, robots: { index: false, follow: false } };
   if (!r) {
     // The footer's Privacy and Accessibility pages (lib/data/legal.ts), when no other page has the address.
     const legal = legalPages.find((l) => l.slug === slug);
@@ -71,6 +76,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function SlugPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const r = await resolve(slug);
+  const add = r ? undefined : demo(slug);
+  if (add) {
+    const base = (await getPages()).find((p) => p.slug === DEMO_BASE);
+    if (base) return <SectionPage page={base} addition={add} />;
+  }
   if (!r) {
     const legal = legalPages.find((l) => l.slug === slug);
     if (legal) return <LegalPage page={legal} />;

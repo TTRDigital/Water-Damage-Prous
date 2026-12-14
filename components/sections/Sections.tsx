@@ -1,5 +1,6 @@
-import type { CSSProperties, ReactNode } from "react";
+import { Fragment, type CSSProperties, type ReactNode } from "react";
 import type {
+  AdditionSection,
   BenefitsSection,
   Button,
   CapacitySection,
@@ -25,6 +26,7 @@ import type {
 } from "@/lib/types";
 import { Rich } from "@/components/ui/Rich";
 import { Photo } from "@/components/ui/Photo";
+import { PortableBody } from "@/components/ui/PortableBody";
 import { CallIcon, CheckIcon, Icon, LockIcon, PinIcon, XIcon } from "@/components/ui/Icon";
 import { LeadForm } from "@/components/forms/LeadForm";
 import { HeroSlides } from "@/components/sections/HeroSlides";
@@ -883,6 +885,59 @@ function Faq({ s, ctx }: { s: FaqSection; ctx: Ctx }) {
   );
 }
 
+/* ---------- TTR OS page additions (lib/page-addition.ts) ---------- */
+
+/**
+ * A section a published TTR OS page addition adds. No new design: it is drawn as the site's existing text band
+ * (heading, then the text in the site's prose style), or, when the addition gives a photo, as the split block
+ * (the text beside the photo). Bullets and cards are part of the text.
+ */
+function Addition({ s, ctx }: { s: AdditionSection; ctx: Ctx }) {
+  const id = `s${ctx.index}-h`;
+  const text = (
+    <div className="wdp-text__body">
+      <PortableBody blocks={s.body} />
+      {s.bullets.length ? (
+        <ul>
+          {s.bullets.map((b, i) => (
+            <li key={i}>{b}</li>
+          ))}
+        </ul>
+      ) : null}
+      {s.cards.map((c, i) => (
+        <Fragment key={i}>
+          <h3>{c.href ? <a href={c.href}>{c.title}</a> : c.title}</h3>
+          {c.text ? <p>{c.text}</p> : null}
+        </Fragment>
+      ))}
+    </div>
+  );
+  if (s.image)
+    return (
+      <section className="wdp-split wdp-section wdp-csplit" aria-labelledby={id}>
+        <div className="wdp-container wdp-split__grid">
+          <div className="wdp-split__body">
+            <h2 id={id}>{s.heading}</h2>
+            {text}
+          </div>
+          <div className="wdp-split__img">
+            <Photo img={s.image} sizes="(max-width:820px) calc(100vw - 40px), 45vw" />
+          </div>
+        </div>
+      </section>
+    );
+  return (
+    <section className="wdp-section wdp-cband" aria-labelledby={id}>
+      <div className="wdp-container">
+        <div className="wdp-section-head">
+          <h2 id={id}>{s.heading}</h2>
+        </div>
+        <div className="wdp-cband__col">{text}</div>
+      </div>
+    </section>
+  );
+}
+
 /* ---------- Renderer ---------- */
 
 /** `startIndex`: where this list's numbering starts, so several lists on one page keep their heading ids apart. */
@@ -939,6 +994,8 @@ export function Sections({ sections, settings, trackPage, startIndex = 0 }: { se
             return <Steps key={key} s={s} ctx={ctx} />;
           case "coverage":
             return <Coverage key={key} s={s} ctx={ctx} />;
+          case "addition":
+            return <Addition key={key} s={s} ctx={ctx} />;
           default:
             return null;
         }

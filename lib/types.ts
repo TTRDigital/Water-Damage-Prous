@@ -172,7 +172,18 @@ export type Section =
   | ContactMethodsSection
   | CausesSection
   | StepsSection
-  | CoverageSection;
+  | CoverageSection
+  | AdditionSection;
+
+/** A section a TTR OS page addition adds to a page (lib/page-addition.ts). Made in code from the addition, never stored. */
+export type AdditionSection = SectionBase & {
+  _type: "addition";
+  heading: string;
+  body: PtBlock[];
+  bullets: string[];
+  image?: Img;
+  cards: { title: string; text?: string; href?: string }[];
+};
 
 /** Every page of the old site built from sections (home, about, contact, services, service areas). */
 export type Page = {

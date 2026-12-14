@@ -1,12 +1,19 @@
 import type { Page, Section } from "@/lib/types";
-import { getPages, getSiteSettings } from "@/lib/content";
+import { getPageAddition, getPages, getSiteSettings } from "@/lib/content";
+import { applyAddition, hasAddition, type PageAdditionDoc } from "@/lib/page-addition";
 import { breadcrumbSchema, faqSchema, pageBreadcrumbs, pageFaqs } from "@/lib/schema";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { Sections } from "@/components/sections/Sections";
 import { JsonLd } from "@/components/ui/JsonLd";
 
-/** A page built from sections (home, about, contact, services, service areas). */
-export async function SectionPage({ page }: { page: Page }) {
+/**
+ * A page built from sections (home, about, contact, services, service areas). A published TTR OS page addition for
+ * its address (lib/page-addition.ts) is applied on top of its own copy; without one the page is exactly as before.
+ * `addition`: a given addition instead of Sanity's (only the preview-only demo page uses it).
+ */
+export async function SectionPage({ page: own, addition }: { page: Page; addition?: PageAdditionDoc | null }) {
+  const add = addition !== undefined ? addition : await getPageAddition(own.slug ? `/${own.slug}/` : "/");
+  const page = hasAddition(add) ? applyAddition(own, add) : own;
   const settings = await getSiteSettings();
   const faqs = pageFaqs(page);
   const crumbs = pageBreadcrumbs(page);
@@ -40,7 +47,8 @@ async function withReviews(page: Page): Promise<Section[]> {
  * footer's call band. Same sections and words as the live home page, only the order differs; anything not
  * listed keeps its place at the end.
  */
-const HOME_ORDER: Section["_type"][] = ["homeHero", "benefits", "services", "insurance", "projects", "reviews", "faq", "help"];
+// "addition": sections a TTR OS page addition adds (lib/page-addition.ts) go before the questions, as on other pages.
+const HOME_ORDER: Section["_type"][] = ["homeHero", "benefits", "services", "insurance", "projects", "reviews", "addition", "faq", "help"];
 function homeOrder(sections: Section[]): Section[] {
   const rank = (s: Section) => {
     const i = HOME_ORDER.indexOf(s._type);

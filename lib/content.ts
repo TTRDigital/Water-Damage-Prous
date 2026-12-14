@@ -7,6 +7,7 @@ import { fallbackSettings } from "@/lib/data/site";
 import { fallbackPages } from "@/lib/data/pages";
 import { fallbackCategories, fallbackPosts, fallbackTextPages } from "@/lib/data/posts";
 import type { Category, ContentPage, Img, Page, Post, Section, SiteSettings, TextPage } from "@/lib/types";
+import type { PageAdditionDoc } from "@/lib/page-addition";
 
 /* ==========================================================================
    Content layer
@@ -125,6 +126,18 @@ export const getPages = cache(async (): Promise<Page[]> => {
   const cms = await sanityFetch<Partial<Page>[]>(`*[_type == "page"] | order(order asc) ${PAGE}`, {}, ["page"]);
   const pages = mergeBySlug(fallbackPages, localizeAll(cms, fallbackPages), blankPage, (p) => ({ ...p, sections: p.sections.map(normalizeSection).filter((s): s is Section => !!s) }));
   return withFinalHrefs(pages.sort((a, b) => a.order - b.order));
+});
+
+/**
+ * The TTR OS addition to the page at `path` (lib/page-addition.ts), newest first: published only, or its draft in a
+ * signed TTR OS preview (lib/sanity/fetch.ts reads drafts only in draft mode).
+ */
+export const getPageAddition = cache(async (path: string): Promise<PageAdditionDoc | null> => {
+  return sanityFetch<PageAdditionDoc | null>(
+    `*[_type == "pageAddition" && path == $path] | order(_updatedAt desc)[0]{ _id, path, h1, intro, firstSentence{ from, to }, leadSentence, sections[]{ _key, heading, body, bullets, "image": image${IMG}, cards[]{ _key, title, text, href } } }`,
+    { path },
+    ["pageAddition"],
+  );
 });
 
 export async function getPage(slug: string): Promise<Page | undefined> {
