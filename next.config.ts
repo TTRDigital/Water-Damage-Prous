@@ -40,7 +40,19 @@ const nextConfig: NextConfig = {
     ];
   },
   async redirects() {
-    return [...movedPages, ...footerLinks].map(([from, to]) => ({ source: `/${from}`, destination: to, statusCode: 301 }));
+    return [
+      // TTR-3814: the production project's vercel.app addresses send every page, with its path and query, to the real
+      // domain (and stay noindex, headers() below). The Studio (/cms), the API and Next's own files keep working there.
+      // Preview deployments (water-damage-prous-git-<branch>-ttr15.vercel.app) do not match: they stay for staging.
+      // The path pattern takes the whole path, trailing slash included (a plain /:path* would not).
+      {
+        source: "/:path((?!cms(?:/|$)|api/|_next/).*)",
+        has: [{ type: "host" as const, value: "water-damage-prous(?:-ttr15)?\\.vercel\\.app" }],
+        destination: "https://waterdamageprous.com/:path",
+        statusCode: 301 as const,
+      },
+      ...[...movedPages, ...footerLinks].map(([from, to]) => ({ source: `/${from}`, destination: to, statusCode: 301 as const })),
+    ];
   },
   async headers() {
     return [
