@@ -108,13 +108,23 @@ function mergeBySlug<T extends { slug: string }>(fallback: T[], cms: Partial<T>[
 
 /* ---------- Site settings ---------- */
 
+/**
+ * Water Damage Pro has no BBB rating of its own, so no BBB badge is shown. Any BBB badge is
+ * dropped here, so a value still held in Sanity's Site settings (trust badges or footer badges)
+ * can't put one back on the site.
+ */
+const isBbbBadge = (b: string) => /\bBBB\b|better business bureau/i.test(b);
+function withoutBbb(s: SiteSettings): SiteSettings {
+  return { ...s, trustBadges: s.trustBadges.filter((b) => !isBbbBadge(b)), footer: { ...s.footer, badges: s.footer.badges.filter((b) => !isBbbBadge(b)) } };
+}
+
 export const getSiteSettings = cache(async (): Promise<SiteSettings> => {
   const cms = await sanityFetch<Partial<SiteSettings>>(
     `*[_id == "siteSettings"][0]{ ..., "logo": logo${IMG}, "logoFull": logoFull${IMG} }`,
     {},
     ["siteSettings"],
   );
-  return withFinalHrefs(merge(fallbackSettings, localize(cms, fallbackSettings)));
+  return withFinalHrefs(withoutBbb(merge(fallbackSettings, localize(cms, fallbackSettings))));
 });
 
 /* ---------- Section pages (home, about, contact, services, service areas) ---------- */
