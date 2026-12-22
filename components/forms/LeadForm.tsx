@@ -79,9 +79,12 @@ export function LeadForm({
 
   useEffect(() => {
     loadedAt.current = now();
-    // Sent without JavaScript: /api/lead sends the visitor back with ?sent=1.
+    // Posted the plain way (no JavaScript, or the fallback in onSubmit): /api/lead sends the visitor back with
+    // ?sent=1, or ?error=1 when the lead was not delivered.
     const sentWithoutJs = () => {
-      if (new URLSearchParams(window.location.search).get("sent") === "1") setStatus("done");
+      const q = new URLSearchParams(window.location.search);
+      if (q.get("sent") === "1") setStatus("done");
+      else if (q.get("error") === "1") setStatus("error");
     };
     sentWithoutJs();
   }, []);
