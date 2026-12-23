@@ -3,6 +3,7 @@
 import { Fragment, useEffect, useId, useRef, useState, type ReactNode } from "react";
 import type { HelpSection } from "@/lib/types";
 import { ATTRIBUTION_STORAGE_KEY, attributionKeys } from "@/lib/lead-options";
+import { keepTyped } from "@/lib/keep-typed";
 import { within } from "@/lib/time-limit";
 
 /* How long the form waits for its send before it posts itself the plain way (the fallback below). */
@@ -79,6 +80,8 @@ export function LeadForm({
 
   useEffect(() => {
     loadedAt.current = now();
+    // Touched before this ran, so nobody saw when: count from the page's start.
+    if (ref.current && keepTyped(ref.current)) startedAt.current = Math.round(performance.timeOrigin);
     // Posted the plain way (no JavaScript, or the fallback in onSubmit): /api/lead sends the visitor back with
     // ?sent=1, or ?error=1 when the lead was not delivered.
     const sentWithoutJs = () => {
