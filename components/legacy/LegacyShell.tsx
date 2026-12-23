@@ -1,7 +1,8 @@
 import type { ReactNode } from "react";
 import { getSiteSettings } from "@/lib/content";
 import { businessSchema } from "@/lib/schema";
-import { legacyFooter, legacyHeader, legacyStylesheet } from "@/lib/data/legacy";
+import { legacyStylesheet } from "@/lib/data/legacy";
+import { LegacyFooter, LegacyHeader } from "@/components/legacy/LegacyParts";
 import { LegacyStylesheet } from "@/components/legacy/LegacyStylesheet";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { LegacyScripts } from "@/components/legacy/LegacyScripts";
@@ -25,7 +26,6 @@ const THEME = "wp-custom-logo wp-embed-responsive wp-theme-hello-elementor jkit-
  */
 export async function LegacyShell({ bodyClass, children }: { bodyClass: string; children: ReactNode }) {
   const settings = await getSiteSettings();
-  const { class: footerClass, ...footerAttrs } = legacyFooter.attrs;
   return (
     <div className={`${bodyClass} ${THEME} wdp-legacy`}>
       <LegacyStylesheet href={legacyStylesheet} />
@@ -34,9 +34,9 @@ export async function LegacyShell({ bodyClass, children }: { bodyClass: string; 
       <a className="skip-link screen-reader-text" href="#content">
         Skip to content
       </a>
-      <div className={legacyHeader.className} dangerouslySetInnerHTML={{ __html: legacyHeader.html }} />
+      <LegacyHeader />
       {children}
-      <footer {...footerAttrs} className={footerClass} dangerouslySetInnerHTML={{ __html: legacyFooter.html }} />
+      <LegacyFooter />
       <CallBar phone={settings.phone} phoneHref={settings.phoneHref} />
       <LegacyScripts />
       <ChatWidget />
