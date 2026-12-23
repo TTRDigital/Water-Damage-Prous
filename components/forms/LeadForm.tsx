@@ -31,6 +31,10 @@ const FIELDS: Record<HelpSection["form"]["variant"], Field[]> = {
 
 const now = () => Date.now();
 
+/* The thank-you or the call-us line can appear off the screen: the form shrinks to the thank-you, and someone sent back
+   by /api/lead lands elsewhere on the page. As a ref it runs once, when the note appears. */
+const showNote = (note: HTMLElement | null) => note?.scrollIntoView({ block: "center" });
+
 /* Client checks; app/api/lead/route.ts checks the same on the server. */
 function check(f: FieldName, v: string): string | undefined {
   const t = v.trim();
@@ -172,7 +176,7 @@ export function LeadForm({
 
   if (status === "done")
     return (
-      <div className="wdp-form" role="status">
+      <div ref={showNote} className="wdp-form" role="status">
         <div className="wdp-form__done">
           <h3>Thank you, we got your message.</h3>
           <p>
@@ -258,7 +262,7 @@ export function LeadForm({
         <input id={id("website_url")} name="website_url" type="text" tabIndex={-1} autoComplete="off" />
       </div>
       {status === "error" ? (
-        <p className="wdp-form__error" role="alert">
+        <p ref={showNote} className="wdp-form__error" role="alert">
           Sorry, something went wrong. Please call <a href={phoneHref}>{phone}</a>.
         </p>
       ) : null}
