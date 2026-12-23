@@ -54,3 +54,13 @@ test("what was typed and ticked is entered again", async () => {
 test("an untouched form is left as it is", () => {
   assert.equal(keepTyped({ elements: [field({})] } as unknown as HTMLFormElement), false);
 });
+
+test("a box unticked just before the fields are entered again stays unticked", async () => {
+  const name = field({ value: "Pat Example" });
+  const box = field({ type: "checkbox", value: "on", checked: true });
+  const form = { elements: redrawing(name, box) };
+  keepTyped(form as unknown as HTMLFormElement);
+  box.checked = false;
+  await new Promise((r) => setTimeout(r, 5));
+  assert.deepEqual([name.value, box.checked, box.seen], ["Pat Example", false, []]);
+});

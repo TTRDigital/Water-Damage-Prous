@@ -23,8 +23,8 @@ export function keepTyped(form: HTMLFormElement): boolean {
   // Not inside React's own effect, where it would put off the redraw and read the fields after emptying them.
   setTimeout(() => {
     // Read again for a key pressed since, and all before the first event: React redraws after each one, and that
-    // wipes the fields it wasn't told about yet.
-    for (const [el, value] of new Map([...before, ...filledFields(form)])) {
+    // wipes the fields it wasn't told about yet. A box counts only as it is now: one just unticked stays unticked.
+    for (const [el, value] of new Map([...before.filter(([el]) => el.type !== "checkbox"), ...filledFields(form)])) {
       if (el.type === "checkbox") {
         (el as HTMLInputElement).checked = false;
         el.click();
