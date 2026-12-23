@@ -1685,6 +1685,15 @@ textarea.wdp-field {
   text-align: left;
   cursor: pointer;
 }
+.wdp-consent b {
+  display: block;
+  font-size: 15px;
+  color: var(--wdp-ink);
+}
+.wdp-consent a {
+  color: var(--wdp-red-ink);
+  text-decoration: underline;
+}
 .wdp-consent input {
   width: 18px;
   height: 18px;
@@ -4243,7 +4252,7 @@ textarea.wdp-field {
     }
   }
 }
-/* ---- Privacy and Accessibility (components/pages/LegalPage.tsx): a short navy title band, as dark as the photo
+/* ---- Privacy, Terms and Accessibility (components/pages/LegalPage.tsx): a short navy title band, as dark as the photo
    heroes so the header's white text reads, then the text in the site's prose style (.wdp-text). */
 .wdp-legal-hero {
   background: var(--wdp-navy);

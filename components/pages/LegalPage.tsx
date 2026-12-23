@@ -1,9 +1,10 @@
 import type { LegalPage as LegalData } from "@/lib/data/legal";
 import { getSiteSettings } from "@/lib/content";
 import { SiteShell } from "@/components/layout/SiteShell";
+import { Rich } from "@/components/ui/Rich";
 
 /**
- * A plain text page (the footer's Privacy and Accessibility): a short navy title band (the header's white
+ * A plain text page (the footer's Privacy, Terms and Accessibility): a short navy title band (the header's white
  * text needs a dark top, as on the photo heroes) and the text in the site's prose style (.wdp-text).
  */
 export async function LegalPage({ page }: { page: LegalData }) {
@@ -30,7 +31,9 @@ export async function LegalPage({ page }: { page: LegalData }) {
                   ))}
                 </ul>
               ) : (
-                <p key={i}>{b.p}</p>
+                <p key={i}>
+                  <Rich text={b.p} />
+                </p>
               ),
             )}
           </div>

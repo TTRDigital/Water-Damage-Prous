@@ -85,6 +85,7 @@ export const fallbackSettings: SiteSettings = {
     copyright: "© 2026 Water Damage Pro · Serving VA · DC · MD",
     legalLinks: [
       { label: "Privacy", href: "/privacy/" },
+      { label: "Terms", href: "/terms/" },
       { label: "Sitemap", href: "/sitemap/" },
       { label: "Accessibility", href: "/accessibility/" },
     ],

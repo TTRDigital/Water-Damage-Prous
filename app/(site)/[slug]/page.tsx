@@ -54,7 +54,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const r = await resolve(slug);
   if (!r) {
-    // The footer's Privacy and Accessibility pages (lib/data/legal.ts), when no other page has the address.
+    // The footer's Privacy, Terms and Accessibility pages (lib/data/legal.ts), when no other page has the address.
     const legal = legalPages.find((l) => l.slug === slug);
     return legal ? pageMetadata({ ...legal.seo, noIndex: legal.draft }, `/${slug}/`) : {};
   }
