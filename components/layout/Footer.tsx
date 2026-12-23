@@ -5,6 +5,18 @@ import { Photo } from "@/components/ui/Photo";
 import { photo } from "@/lib/photos";
 
 /**
+ * The legal bar's links, with Terms after Privacy. Terms is added here, not only in lib/data/site.ts, because a list of
+ * links saved in Sanity replaces the built-in one whole, and one saved before /terms/ existed would leave it out.
+ */
+function legalLinks(links: Link[]): Link[] {
+  // A link typed in Sanity may lack the last slash.
+  const goesTo = (l: Link, path: string) => l.href === path || `${l.href}/` === path;
+  if (links.some((l) => goesTo(l, "/terms/"))) return links;
+  const at = links.findIndex((l) => goesTo(l, "/privacy/")) + 1;
+  return [...links.slice(0, at), { label: "Terms", href: "/terms/" }, ...links.slice(at)];
+}
+
+/**
  * The old site's footer: call band, brand + badges, link columns, contact, legal bar (Site settings).
  * `linkLabels`: links of the area columns this page labels differently (as the old pages did).
  */
@@ -81,7 +93,7 @@ export function Footer({ settings: s, linkLabels = [] }: { settings: SiteSetting
         <div className="wdp-container wdp-footer__bar-in">
           <span>{f.copyright}</span>
           <span>
-            {f.legalLinks.map((l, i) => (
+            {legalLinks(f.legalLinks).map((l, i) => (
               <Fragment key={l.href}>
                 {i ? " · " : null}
                 <a href={l.href}>{l.label}</a>

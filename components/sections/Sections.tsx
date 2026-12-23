@@ -300,7 +300,7 @@ function Help({ s, ctx }: { s: HelpSection; ctx: Ctx }) {
             ))}
           </ul>
         </div>
-        <LeadForm form={s.form} businessName={ctx.settings.name} phone={ctx.settings.phone} phoneHref={ctx.settings.phoneHref} trackPage={ctx.trackPage} lockIcon={<LockIcon />} />
+        <LeadForm form={s.form} phone={ctx.settings.phone} phoneHref={ctx.settings.phoneHref} trackPage={ctx.trackPage} lockIcon={<LockIcon />} />
       </div>
     </section>
   );

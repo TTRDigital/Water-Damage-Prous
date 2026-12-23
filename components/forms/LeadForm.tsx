@@ -1,6 +1,7 @@
 "use client";
 
 import { Fragment, useEffect, useId, useRef, useState, type ReactNode } from "react";
+import { TEXTING_CONSENT } from "@/lib/texting";
 import type { HelpSection } from "@/lib/types";
 import { ATTRIBUTION_STORAGE_KEY, attributionKeys } from "@/lib/lead-options";
 
@@ -42,14 +43,12 @@ function check(f: FieldName, v: string): string | undefined {
  */
 export function LeadForm({
   form,
-  businessName,
   phone,
   phoneHref,
   trackPage,
   lockIcon,
 }: {
   form: HelpSection["form"];
-  businessName: string;
   phone: string;
   phoneHref: string;
   trackPage: string;
@@ -63,8 +62,7 @@ export function LeadForm({
   const ref = useRef<HTMLFormElement>(null);
   const startedAt = useRef(0);
   const [values, setValues] = useState<Partial<Record<FieldName, string>>>({});
-  const [consent, setConsent] = useState(false);
-  const [errors, setErrors] = useState<Partial<Record<FieldName | "consent", string>>>({});
+  const [errors, setErrors] = useState<Partial<Record<FieldName, string>>>({});
   const [status, setStatus] = useState<"idle" | "sending" | "done" | "error">("idle");
 
   useEffect(() => {
@@ -81,12 +79,14 @@ export function LeadForm({
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (status === "sending") return;
-    const next: Partial<Record<FieldName | "consent", string>> = {};
+    // Texts are optional: the box starts empty, and the form sends either way. Read from the page itself, so a tick made
+    // before this script loaded counts too.
+    const texts = (ref.current?.elements.namedItem("sms_consent") as HTMLInputElement | null)?.checked === true;
+    const next: Partial<Record<FieldName, string>> = {};
     for (const f of fields) {
       const msg = check(f.name, values[f.name] ?? "");
       if (msg) next[f.name] = msg;
     }
-    if (!consent) next.consent = "Please agree so we can contact you.";
     setErrors(next);
     const bad = Object.keys(next);
     if (bad.length) {
@@ -109,7 +109,7 @@ export function LeadForm({
           form: form.variant,
           form_name: form.title,
           ...Object.fromEntries(fields.map((f) => [f.name, values[f.name] ?? ""])),
-          consent: true,
+          sms_consent: texts,
           website_url: honeypot,
           elapsed_ms: now() - startedAt.current,
           page_url: window.location.href,
@@ -188,29 +188,25 @@ export function LeadForm({
           </Fragment>
         );
       })}
-      <label className="wdp-consent" htmlFor={id("consent")}>
-        <input
-          id={id("consent")}
-          name="consent"
-          value="yes"
-          type="checkbox"
-          checked={consent}
-          aria-invalid={errors.consent ? true : undefined}
-          aria-describedby={errors.consent ? id("consent-err") : undefined}
-          onChange={(e) => {
-            setConsent(e.target.checked);
-            if (e.target.checked) setErrors((er) => ({ ...er, consent: undefined }));
-          }}
-        />
-        <span>
-          I agree to be contacted by {businessName} by phone, text or email about my request. Message and data rates may apply. Reply STOP to opt out.
-        </span>
-      </label>
-      {errors.consent ? (
-        <p className="wdp-form__error" id={id("consent-err")}>
-          {errors.consent}
-        </p>
-      ) : null}
+      {/* Only the box and its bold line tick it: a tap that misses a link in the small print must not count as a yes. */}
+      <div className="wdp-consent">
+        <input id={id("sms_consent")} name="sms_consent" value="yes" type="checkbox" aria-describedby={id("sms_consent-words")} />
+        <div>
+          <label htmlFor={id("sms_consent")}>Text me too (optional)</label>
+          {/* The links open in a new tab, so nothing typed in the form is lost. */}
+          <span id={id("sms_consent-words")}>
+            {TEXTING_CONSENT} See our{" "}
+            <a href="/privacy/" target="_blank" rel="noopener">
+              Privacy Policy
+            </a>{" "}
+            and{" "}
+            <a href="/terms/" target="_blank" rel="noopener">
+              Terms
+            </a>
+            .
+          </span>
+        </div>
+      </div>
       <input type="hidden" name="form_name" value={form.title} />
       <div className="wdp-honeypot" aria-hidden="true">
         <label htmlFor={id("website_url")}>Leave this field empty</label>
