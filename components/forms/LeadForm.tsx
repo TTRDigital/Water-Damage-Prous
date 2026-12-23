@@ -62,8 +62,6 @@ export function LeadForm({
   const ref = useRef<HTMLFormElement>(null);
   const startedAt = useRef(0);
   const [values, setValues] = useState<Partial<Record<FieldName, string>>>({});
-  // Texts are optional: the box starts empty, and the form sends either way.
-  const [texts, setTexts] = useState(false);
   const [errors, setErrors] = useState<Partial<Record<FieldName, string>>>({});
   const [status, setStatus] = useState<"idle" | "sending" | "done" | "error">("idle");
 
@@ -81,6 +79,9 @@ export function LeadForm({
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (status === "sending") return;
+    // Texts are optional: the box starts empty, and the form sends either way. Read from the page itself, so a tick made
+    // before this script loaded counts too.
+    const texts = (ref.current?.elements.namedItem("sms_consent") as HTMLInputElement | null)?.checked === true;
     const next: Partial<Record<FieldName, string>> = {};
     for (const f of fields) {
       const msg = check(f.name, values[f.name] ?? "");
@@ -187,22 +188,25 @@ export function LeadForm({
           </Fragment>
         );
       })}
-      <label className="wdp-consent" htmlFor={id("sms_consent")}>
-        <input id={id("sms_consent")} name="sms_consent" value="yes" type="checkbox" checked={texts} onChange={(e) => setTexts(e.target.checked)} />
-        <span>
-          <b>Text me too (optional)</b>
+      {/* Only the box and its bold line tick it: a tap that misses a link in the small print must not count as a yes. */}
+      <div className="wdp-consent">
+        <input id={id("sms_consent")} name="sms_consent" value="yes" type="checkbox" aria-describedby={id("sms_consent-words")} />
+        <div>
+          <label htmlFor={id("sms_consent")}>Text me too (optional)</label>
           {/* The links open in a new tab, so nothing typed in the form is lost. */}
-          {TEXTING_CONSENT} See our{" "}
-          <a href="/privacy/" target="_blank" rel="noopener">
-            Privacy Policy
-          </a>{" "}
-          and{" "}
-          <a href="/terms/" target="_blank" rel="noopener">
-            Terms
-          </a>
-          .
-        </span>
-      </label>
+          <span id={id("sms_consent-words")}>
+            {TEXTING_CONSENT} See our{" "}
+            <a href="/privacy/" target="_blank" rel="noopener">
+              Privacy Policy
+            </a>{" "}
+            and{" "}
+            <a href="/terms/" target="_blank" rel="noopener">
+              Terms
+            </a>
+            .
+          </span>
+        </div>
+      </div>
       <input type="hidden" name="form_name" value={form.title} />
       <div className="wdp-honeypot" aria-hidden="true">
         <label htmlFor={id("website_url")}>Leave this field empty</label>

@@ -1683,11 +1683,18 @@ textarea.wdp-field {
   line-height: 1.5;
   color: var(--wdp-muted);
   text-align: left;
+}
+.wdp-consent input,
+.wdp-consent label {
   cursor: pointer;
 }
-.wdp-consent b {
+.wdp-consent label {
   display: block;
+  margin-top: -6px;
+  padding: 6px 0 2px; /* a line tall enough to tap */
+  line-height: 1.5;
   font-size: 15px;
+  font-weight: 700;
   color: var(--wdp-ink);
 }
 .wdp-consent a {

@@ -9,8 +9,10 @@ import { photo } from "@/lib/photos";
  * links saved in Sanity replaces the built-in one whole, and one saved before /terms/ existed would leave it out.
  */
 function legalLinks(links: Link[]): Link[] {
-  if (links.some((l) => l.href === "/terms/")) return links;
-  const at = links.findIndex((l) => l.href === "/privacy/") + 1;
+  // A link typed in Sanity may lack the last slash.
+  const goesTo = (l: Link, path: string) => l.href === path || `${l.href}/` === path;
+  if (links.some((l) => goesTo(l, "/terms/"))) return links;
+  const at = links.findIndex((l) => goesTo(l, "/privacy/")) + 1;
   return [...links.slice(0, at), { label: "Terms", href: "/terms/" }, ...links.slice(at)];
 }
 
