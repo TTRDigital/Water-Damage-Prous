@@ -4,6 +4,7 @@ import { Fragment, useEffect, useId, useRef, useState, type ReactNode } from "re
 import type { HelpSection } from "@/lib/types";
 import { ATTRIBUTION_STORAGE_KEY, attributionKeys } from "@/lib/lead-options";
 import { keepTyped } from "@/lib/keep-typed";
+import { hasAreaCode } from "@/lib/phone";
 import { within } from "@/lib/time-limit";
 
 /* How long the form waits for its send before it posts itself the plain way (the fallback below). */
@@ -39,7 +40,7 @@ const showNote = (note: HTMLElement | null) => note?.scrollIntoView({ block: "ce
 function check(f: FieldName, v: string): string | undefined {
   const t = v.trim();
   if (f === "name") return t.length < 2 ? "Please enter your full name." : undefined;
-  if (f === "phone") return !/^[0-9()#&+*\-=. ]+$/.test(t) || t.replace(/\D/g, "").length < 10 ? "Please enter a phone number with area code." : undefined;
+  if (f === "phone") return hasAreaCode(t) ? undefined : "Please enter a phone number with area code.";
   if (f === "email") return t && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(t) ? "Please enter a valid email address." : undefined;
   return v.length > 3000 ? "Please keep this under 3,000 characters." : undefined;
 }

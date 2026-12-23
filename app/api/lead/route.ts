@@ -11,6 +11,7 @@
 import { checkBotId } from "botid/server";
 import { MIN_FILL_MS } from "@/lib/lead-options";
 import { readAnswer, safeVerdict, signature, signedBody } from "@/lib/lead-forward";
+import { cleanPhone, hasAreaCode } from "@/lib/phone";
 
 export const dynamic = "force-dynamic";
 
@@ -103,7 +104,7 @@ export async function POST(req: Request) {
   const comment = form === "comment";
   const lead = {
     name: text(input, "name", 120),
-    phone: text(input, "phone", 40),
+    phone: cleanPhone(text(input, "phone", 60)),
     email: text(input, "email", 200),
     address: text(input, "address", 300),
     details: form === "quick" ? text(input, "issue", 3000) : text(input, "message", 3000),
@@ -118,7 +119,7 @@ export async function POST(req: Request) {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email)) errors.email = "Please enter a valid email address.";
   } else {
     if (lead.name.length < 2) errors.name = "Please enter your full name.";
-    if (!/^[0-9()#&+*\-=. ]+$/.test(lead.phone) || lead.phone.replace(/\D/g, "").length < 10) errors.phone = "Please enter a phone number with area code.";
+    if (!hasAreaCode(lead.phone)) errors.phone = "Please enter a phone number with area code.";
     if (lead.email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email)) errors.email = "Please enter a valid email address.";
     if (input.consent !== true) errors.consent = "Please agree so we can contact you.";
   }
