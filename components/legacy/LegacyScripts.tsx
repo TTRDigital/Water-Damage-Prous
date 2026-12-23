@@ -85,6 +85,8 @@ export function LegacyScripts() {
         p.setAttribute("role", "status");
         p.textContent = text;
         form.before(p);
+        // It goes above the form, which on a phone is off the screen after a press on the button below it.
+        p.scrollIntoView({ block: "center" });
       };
       if (new URLSearchParams(window.location.search).get("sent") === "1") note("comment-awaiting-moderation", "Your comment is awaiting moderation.");
 
