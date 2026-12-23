@@ -1332,7 +1332,7 @@ export const fallbackPages: Page[] = [
         "_type": "cities",
         "kicker": "Water Damage Restoration Near You",
         "heading": "Serving your city across the DMV.",
-        "intro": "Local crews, fast response in 40+ cities — find yours:",
+        "intro": "Local crews, 24/7 — find yours:",
         "links": [
           {
             "label": "Water Damage Restoration in Arlington",
@@ -11777,13 +11777,7 @@ export const fallbackPages: Page[] = [
     "seo": {
       "title": "Water Damage Restoration in Winchester, VA - Water Damage Pro",
       "description": "Water damage restoration in Winchester, VA: 24/7 flood, fire & storm cleanup. IICRC-certified & insured, and we bill insurance. Call (571) 210-2498."
-    },
-    "footerLinkLabels": [
-      {
-        "href": "/vienna/",
-        "label": "Winchester"
-      }
-    ]
+    }
   },
   {
     "slug": "fredericksburg",
@@ -12733,12 +12727,6 @@ export const fallbackPages: Page[] = [
     "seo": {
       "title": "Water Damage Restoration in Martinsburg, WV - Water Damage Pro",
       "description": "Water damage restoration in Martinsburg, WV: 24/7 flood, fire & storm cleanup. IICRC-certified & insured, and we bill insurance. Call (571) 210-2498."
-    },
-    "footerLinkLabels": [
-      {
-        "href": "/vienna/",
-        "label": "Martinsburg"
-      }
-    ]
+    }
   }
 ];
