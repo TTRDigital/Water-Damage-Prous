@@ -62,7 +62,7 @@ export const fallbackSettings: SiteSettings = {
         ],
       },
       {
-        // No "WV" here: the footer names the same states as the header, VA, DC and MD (manager's fix 7, TTR-3973).
+        // No West Virginia here: the footer names the same places as the header, VA, DC and MD (TTR-3973).
         heading: "DC · MD",
         ariaLabel: "DC and Maryland service areas",
         links: [
@@ -70,9 +70,7 @@ export const fallbackSettings: SiteSettings = {
           { label: "Bethesda", href: "/bethesda/" },
           { label: "Rockville", href: "/rockville/" },
           { label: "Frederick", href: "/frederick/" },
-          { label: "Winchester", href: "/winchester/" },
           { label: "Fredericksburg", href: "/fredericksburg/" },
-          { label: "Martinsburg", href: "/martinsburg/" },
         ],
       },
     ],
@@ -89,7 +87,7 @@ export const fallbackSettings: SiteSettings = {
       { label: "Accessibility", href: "/accessibility/" },
     ],
   },
-  // The old site's LocalBusiness areaServed list.
+  // The old site's LocalBusiness areaServed list, without West Virginia (TTR-3973).
   areaServed: [
     "Vienna VA",
     "McLean VA",
@@ -108,7 +106,6 @@ export const fallbackSettings: SiteSettings = {
     "Frederick MD",
     "Winchester VA",
     "Fredericksburg VA",
-    "Martinsburg WV",
   ],
 };
 
