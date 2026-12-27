@@ -25,22 +25,23 @@
  *   https://code.dccouncil.gov/us/dc/council/code/sections/34-2704
  */
 const POWER = "Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company.";
-const STAY_OUT = "Stay out of water near outlets, cords or appliances.";
+const FIRE = "If water is getting into outlets, lights or the panel, call the fire department.";
+const STAY_OUT = "If water is near outlets, cords, appliances or the panel, stay out of it.";
 const PLUGGED_IN = "Don’t touch wet electronics that are still plugged in.";
 const WHILE_YOU_WAIT = `${STAY_OUT} ${POWER} If it’s safe, stop the water source and move valuables up off the floor. ${PLUGGED_IN}`;
 const LEAVE_OFF =
   "If water reached outlets, cords, appliances or the panel, leave the power off until an electrician has checked it. Don’t restart a furnace, water heater or other appliance that got wet until a professional has checked it.";
 const QUICK_ANSWER =
-  "Look before you step in. If water is near outlets, cords, appliances or the electrical panel, stay out of it. Turn off the power first, but only from a dry spot, and only if the panel itself is dry. If you can’t, call an electrician or your electric company. " +
-  "Then close the main shut-off valve (usually where the line enters the house, in the basement or utility room), if you can get to it without stepping in that water.";
+  "Look before you step in. If no water is near anything electrical, close the main shut-off valve right away (usually where the line enters the house, in the basement or utility room). " +
+  "If water is near outlets, lights, cords, appliances or the panel, stay out of it. Turn off the power only from a dry spot, and only if the panel itself is dry; if you can’t, call an electrician or your electric company. Close the valve too, if you can get to it without stepping in that water.";
 
 export const SAFER_WORDS: readonly (readonly [old: string, now: string])[] = [
   // Burst pipe article
   ["Minute 0–10: Stop the water", "Minute 0–10: Check for electrical danger, then stop the water"],
   [
     "Shut off the main water valve — usually near where the line enters the house, in the basement or utility room. If the burst is at a single fixture and you know its local shut-off, use that instead. Then turn off electricity to any area where water is near outlets, appliances, or the panel.",
-    "Look before you step in. If water is near outlets, cords, appliances or the electrical panel, stay out of it. Turn off the power first, but only if you can reach the main breaker from a dry spot and the panel itself is dry. If you can’t, call an electrician or your electric company. If water is getting into outlets or the panel, call the fire department.\n\n" +
-      "Then shut off the main water valve, if you can get to it without stepping in that water. If no water is near anything electrical, go straight to the valve. It is usually near where the line enters the house, in the basement or utility room. If the burst is at a single fixture and you know its local shut-off, use that instead.",
+    "Look before you step in. If no water is near outlets, lights, cords, appliances or the electrical panel, go straight to the main water valve and shut it off. It is usually near where the line enters the house, in the basement or utility room. If the burst is at a single fixture and you know its local shut-off, use that instead.\n\n" +
+      `If water is near anything electrical, stay out of it. Turn off the power first, but only if you can reach the main breaker from a dry spot and the panel itself is dry. If you can’t, call an electrician or your electric company. ${FIRE} Close the valve in the meantime if you can get to it without stepping in that water; if you can’t, call a plumber or your water company.`,
   ],
   // The same line, in case the paragraph around it was edited
   ["Then turn off electricity to any area where water is near outlets, appliances, or the panel.", `${STAY_OUT} ${POWER}`],
@@ -55,7 +56,7 @@ export const SAFER_WORDS: readonly (readonly [old: string, now: string])[] = [
   // Its "Quick Answers", which are only in Sanity. The second line is for an answer that was cut into paragraphs.
   ["Stop the water. Close the main shut-off valve, usually where the line enters the house in the basement or utility room.", QUICK_ANSWER],
   ["Close the main shut-off valve, usually where the line enters the house in the basement or utility room.", QUICK_ANSWER],
-  ["Every other step comes after the water stops.", "If water is getting into outlets or the panel, call the fire department."],
+  ["Every other step comes after the water stops.", FIRE],
   ["Only if water is kept away from power.", "Not if water is near outlets, cords, appliances or the panel. Stay out."],
   ["Turn off electricity to any area where water is near outlets, appliances or the panel.", POWER],
   ["After that, move electronics, papers, photos and upholstered furniture out of the wet area or up onto blocks.", `After that, where it’s safe, move papers, photos, dry electronics and upholstered furniture out of the wet area or up onto blocks. ${PLUGGED_IN}`],
@@ -64,38 +65,38 @@ export const SAFER_WORDS: readonly (readonly [old: string, now: string])[] = [
   ["If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor.", WHILE_YOU_WAIT],
   ["If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up.", WHILE_YOU_WAIT],
 
-  // Emergency page, the steps (lib/safer-words.ts also puts the power before the water)
-  ["Turn off electricity to wet areas — never step into water near outlets.", "Only if you can reach the breaker from a dry spot and the panel itself is dry. Never step into water near outlets or appliances."],
-  ["Shut off the main water supply if the source is a pipe or appliance.", "If the source is a pipe or appliance, shut off the main water valve, if you can get to it without stepping in that water."],
+  // Emergency page, the steps (lib/safer-words.ts also puts this one first, under a new title)
+  ["Turn off electricity to wet areas — never step into water near outlets.", `${STAY_OUT} ${POWER}`],
+  ["Shut off the main water supply if the source is a pipe or appliance.", "If the source is a pipe or appliance, shut off the main water valve, if you can get to it without stepping in water near anything electrical."],
   ["Lift furniture, electronics, and belongings up off the wet floor.", `Lift furniture and belongings off the wet floor. ${PLUGGED_IN}`],
 
   // Alexandria page
-  ["If it’s safe, shut off the water at the main valve and turn off electricity to affected areas.", `${STAY_OUT} ${POWER}\n\nShut off the water at the main valve, if you can get to it without stepping in that water.`],
+  ["If it’s safe, shut off the water at the main valve and turn off electricity to affected areas.", `${STAY_OUT} ${POWER}\n\nShut off the water at the main valve, if you can get to it without stepping in water near anything electrical.`],
   ["Move valuables, electronics, and furniture out of the water’s path.", `If it’s safe, move valuables and furniture out of the water’s path. ${PLUGGED_IN}`],
 
   // Flooded basement guide
   [
     "Before you step into the water, stop. If the water is anywhere near",
-    "If you smell gas, leave right away. Don’t touch light switches, the breaker or anything electrical, and don’t use your phone until you’re a safe distance outside. Then call 911 and your gas company.\n\nBefore you step into the water, stop and look. If the water is anywhere near",
+    "If you smell gas, leave right away. Don’t touch light switches, the breaker or anything electrical, and don’t use your phone until you’re a safe distance outside. Then call 911 and your gas company, and don’t go back in until they say it’s safe.\n\nBefore you step into the water, stop and look. If the water is anywhere near",
   ],
   [
     "If you can safely reach your main breaker from a dry location, shut off power to the basement. If you can’t reach it without standing in water, call an electrician or your utility.",
-    "If you can safely reach your main breaker from a dry location, and the panel itself is dry, shut off power to the basement. If you can’t, call an electrician or your electric company.",
+    `If you can safely reach your main breaker from a dry location, and the panel itself is dry, shut off power to the basement. If you can’t, call an electrician or your electric company. ${FIRE}`,
   ],
   ["If the flooding is severe or you smell gas, leave the house and call for help from outside.", "If the flooding is severe, leave the house and call for help from outside."],
-  ["If it’s a plumbing leak, shut off your water at the main valve.", "If it’s a plumbing leak, shut off your water at the main valve, if you can get to it without stepping in water near anything electrical."],
+  ["If it’s a plumbing leak, shut off your water at the main valve.", "If it’s a plumbing leak, shut off your water at the main valve, if you can get to it without stepping in water near anything electrical. If you can’t, call a plumber or your water company."],
   [
     " If it’s storm groundwater, there’s no valve to close; your priority shifts straight to extraction.",
-    "\n\nIf it’s storm groundwater, there’s no valve to close. Don’t rush to pump out a deep basement: emptying it too fast can make the walls or floor collapse. Wait until water no longer covers the ground outside, and have a professional pump it out in stages, about a foot at first, checking the next day whether it has come back.\n\n" +
+    "\n\nIf it’s storm groundwater, there’s no valve to close. Don’t rush to pump out deep water: emptying a basement too fast can make the walls or floor collapse. Wait until water no longer covers the ground outside, and have a professional pump it out in stages, about a foot at first. If the water has come back the next day, it’s too early to pump more.\n\n" +
       "Never run a gasoline pump or generator in the house, basement or garage, or within 20 feet of a door, window or vent: the carbon monoxide can kill.",
   ],
   [
     "If the water is shallow and clean (from rain or a supply line, not sewage), you can begin moving undamaged items upstairs and pulling out what’s salvageable. For small amounts, a wet/dry shop vac and towels help.",
-    "If the water is shallow, came from a clean supply line, and is nowhere near anything electrical (or the power to the basement is off), you can begin moving undamaged items upstairs and pulling out what’s salvageable. For small amounts, towels help. A wet/dry shop vac does too, but only if the water never reached outlets, cords, appliances or the panel, and never while you’re standing in water.",
+    "If the water is shallow, came from a clean supply line, and never reached anything electrical, you can begin moving undamaged items upstairs and pulling out what’s salvageable. For small amounts, a wet/dry shop vac and towels help, but never use a plug-in vacuum, fan or dehumidifier while you’re standing in water.",
   ],
   [
     "That’s when you need professional water extraction.",
-    `At that point you need professional water extraction.\n\nStay out of storm water that ran in from outside: it can carry sewage and chemicals. If you must go in, first be sure the power to the basement is off. Then wear rubber boots, rubber gloves and goggles, and keep the water off any cuts.\n\n${LEAVE_OFF}`,
+    `At that point you need professional water extraction.\n\nStay out of storm water that ran in from outside: it can carry sewage and chemicals. If you must go in, wait until an electrician or your electric company says the power is safely off. Then wear rubber boots, rubber gloves and goggles, and keep the water off any cuts.\n\n${LEAVE_OFF}`,
   ],
   [
     "For a small amount of clean water, you can remove items, extract with a wet/dry vac, and run fans and a dehumidifier. But anything more than an inch,",
@@ -113,7 +114,7 @@ export const SAFER_WORDS: readonly (readonly [old: string, now: string])[] = [
   // Potomac: a sewage backup, and a wet ceiling
   [
     "Avoid touching the water or anything soaked in it without protection",
-    "Don’t step into water near outlets, cords or appliances, even for a photo. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry\n\n" +
+    "Don’t step into water near outlets, cords or appliances, even for a photo. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company\n\n" +
       "If you have to touch anything the sewage reached, wear rubber boots, waterproof gloves and goggles, and wash with soap and clean water afterward",
   ],
   [
@@ -123,7 +124,10 @@ export const SAFER_WORDS: readonly (readonly [old: string, now: string])[] = [
 
   // House water damage: British words that an American reader may not know, and a dry panel
   ["keep away from wet electrics", "keep away from wet outlets, cords and appliances"],
-  ["Turn off the water at the stopcock if the problem is", "Turn off the main water valve, if you can get to it without stepping in water near anything electrical, when the problem is"],
+  [
+    "Turn off the water at the stopcock if the problem is a burst pipe, a leaking appliance or a failed fitting.",
+    "If the problem is a burst pipe, a leaking appliance or a failed fitting, turn off the main water valve, if you can get to it without stepping in water near anything electrical.",
+  ],
   ["Keep away from wet sockets, appliances and light fittings.", "Keep away from wet outlets, appliances and light fixtures."],
   [
     "If water has reached electrics, do not touch them, and only switch off power at the consumer unit if you can reach it safely from a dry spot.",
@@ -133,6 +137,7 @@ export const SAFER_WORDS: readonly (readonly [old: string, now: string])[] = [
   ["Whether water has reached any electrics", "Whether water has reached anything electrical"],
 
   // Residential water damage: the same
+  ["First, make sure everyone is safe, then stop the water at its source if you can.", "First, make sure everyone is safe. Then stop the water at its source, if you can do it without stepping in water near anything electrical."],
   ["Most homes have a main stopcock or shut-off valve.", "Most homes have a main water shut-off valve."],
   ["If water is near sockets, appliances or the fuse box, do not touch them.", "If water is near outlets, appliances or the electrical panel, stay out of it and do not touch them."],
   [
@@ -146,7 +151,7 @@ export const SAFER_WORDS: readonly (readonly [old: string, now: string])[] = [
   ["If you cannot reach it safely, stay out of the affected area and do not touch any electrical items.", "If you can’t, stay out of the affected area, do not touch anything electrical, and call an electrician or your electric company."],
 
   // Water extraction cost
-  ["Stop the water source if you can, for example by shutting off the main water valve.", "Stop the water source if you can do it without stepping in water near anything electrical, for example by shutting off the main water valve."],
+  ["Stop the water source if you can, for example by shutting off the main water valve.", "Stop the water source, for example by shutting off the main water valve, if you can do it without stepping in water near anything electrical."],
   ["Turn off power to the area only if you can do so safely.", POWER],
   ["Move furniture, rugs, electronics and important papers out of the wet area if it is safe.", `If it is safe, move furniture, rugs, dry electronics and important papers out of the wet area. ${PLUGGED_IN}`],
   [

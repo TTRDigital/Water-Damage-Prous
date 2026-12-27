@@ -21,12 +21,12 @@ const burstPipe = p(
   { markDefs: [{ _type: "link", _key: "l0", href: "/water-damage-restoration/" }] },
 );
 
-test("the burst pipe article checks for electrical danger before the valve, and keeps its link and the ceiling warning", () => {
+test("the burst pipe article sends nobody to the valve through water near electricity, and keeps its link and the ceiling warning", () => {
   const out = withSaferWords([burstPipe]);
   assert.equal(out.length, 2);
-  assert.match(said(out)[0], /^Look before you step in\. .*stay out of it\. .*dry spot and the panel itself is dry/);
-  assert.match(said(out)[1], /^Then shut off the main water valve, if you can get to it without stepping in that water\..* do not stand under a bulging section\.$/);
-  assert.deepEqual(out[1].children.filter((c) => c.marks.length).map((c) => [c.text, c.marks]), [["main water valve", ["l0"]]]);
+  assert.match(said(out)[0], /^Look before you step in\. If no water is near .* go straight to the main water valve/);
+  assert.match(said(out)[1], /^If water is near anything electrical, stay out of it\. .*dry spot and the panel itself is dry\. .*without stepping in that water; .* do not stand under a bulging section\.$/);
+  assert.deepEqual(out[0].children.filter((c) => c.marks.length).map((c) => [c.text, c.marks]), [["main water valve", ["l0"]]]);
   assert.equal(new Set(out.flatMap((b) => [b._key, ...b.children.map((c) => c._key)])).size, 6);
 });
 
@@ -57,9 +57,9 @@ test("a new paragraph in a list becomes its own item", () => {
   assert.deepEqual(withSaferWords([item]).map((b) => [b.listItem, b.level]), [["number", 1], ["number", 1]]);
 });
 
-test("the emergency steps put the power before the water, and no other steps move", () => {
+test("the emergency steps start with a look at the water, and no other steps move", () => {
   const steps = (...titles: string[]) => titles.map((title) => ({ title, text: "" }));
-  assert.deepEqual(withSaferWords({ items: steps("Stop the water", "Cut the power", "Move valuables") }).items, steps("Cut the power", "Stop the water", "Move valuables"));
+  assert.deepEqual(withSaferWords({ items: steps("Stop the water", "Cut the power", "Move valuables") }).items, steps("Look before you step in", "Stop the water", "Move valuables"));
   assert.deepEqual(withSaferWords({ items: steps("Stop the water", "Call us") }).items, steps("Stop the water", "Call us"));
 });
 

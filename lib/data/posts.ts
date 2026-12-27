@@ -358,20 +358,6 @@ export const fallbackPosts: Post[] = [
         "_type": "block",
         "_key": "k0032",
         "style": "normal",
-        "markDefs": [],
-        "children": [
-          {
-            "_type": "span",
-            "_key": "k0901",
-            "text": "Look before you step in. If water is near outlets, cords, appliances or the electrical panel, stay out of it. Turn off the power first, but only if you can reach the main breaker from a dry spot and the panel itself is dry. If you can’t, call an electrician or your electric company. If water is getting into outlets or the panel, call the fire department.",
-            "marks": []
-          }
-        ]
-      },
-      {
-        "_type": "block",
-        "_key": "k0902",
-        "style": "normal",
         "markDefs": [
           {
             "_type": "link",
@@ -382,13 +368,13 @@ export const fallbackPosts: Post[] = [
         "children": [
           {
             "_type": "span",
-            "_key": "k0903",
-            "text": "Then shut off the ",
+            "_key": "k0901",
+            "text": "Look before you step in. If no water is near outlets, lights, cords, appliances or the electrical panel, go straight to the ",
             "marks": []
           },
           {
             "_type": "span",
-            "_key": "k0904",
+            "_key": "k0902",
             "text": "main water valve",
             "marks": [
               "k002f"
@@ -396,8 +382,22 @@ export const fallbackPosts: Post[] = [
           },
           {
             "_type": "span",
+            "_key": "k0903",
+            "text": " and shut it off. It is usually near where the line enters the house, in the basement or utility room. If the burst is at a single fixture and you know its local shut-off, use that instead.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0904",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
             "_key": "k0905",
-            "text": ", if you can get to it without stepping in that water. If no water is near anything electrical, go straight to the valve. It is usually near where the line enters the house, in the basement or utility room. If the burst is at a single fixture and you know its local shut-off, use that instead. If water is coming through a ceiling, do not stand under a bulging section.",
+            "text": "If water is near anything electrical, stay out of it. Turn off the power first, but only if you can reach the main breaker from a dry spot and the panel itself is dry. If you can’t, call an electrician or your electric company. If water is getting into outlets, lights or the panel, call the fire department. Close the valve in the meantime if you can get to it without stepping in that water; if you can’t, call a plumber or your water company. If water is coming through a ceiling, do not stand under a bulging section.",
             "marks": []
           }
         ]
@@ -2055,7 +2055,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k090a",
-            "text": "If you smell gas, leave right away. Don’t touch light switches, the breaker or anything electrical, and don’t use your phone until you’re a safe distance outside. Then call 911 and your gas company.",
+            "text": "If you smell gas, leave right away. Don’t touch light switches, the breaker or anything electrical, and don’t use your phone until you’re a safe distance outside. Then call 911 and your gas company, and don’t go back in until they say it’s safe.",
             "marks": []
           }
         ]
@@ -2083,7 +2083,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k090e",
-            "text": " Water conducts electricity, and a charged puddle can be fatal. If you can safely reach your main breaker from a dry location, and the panel itself is dry, shut off power to the basement. If you can’t, call an electrician or your electric company. Never risk it. If the flooding is severe, leave the house and call for help from outside.",
+            "text": " Water conducts electricity, and a charged puddle can be fatal. If you can safely reach your main breaker from a dry location, and the panel itself is dry, shut off power to the basement. If you can’t, call an electrician or your electric company. If water is getting into outlets, lights or the panel, call the fire department. Never risk it. If the flooding is severe, leave the house and call for help from outside.",
             "marks": []
           }
         ]
@@ -2159,7 +2159,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k0915",
-            "text": ". If it’s a plumbing leak, shut off your water at the main valve, if you can get to it without stepping in water near anything electrical. If it’s a ",
+            "text": ". If it’s a plumbing leak, shut off your water at the main valve, if you can get to it without stepping in water near anything electrical. If you can’t, call a plumber or your water company. If it’s a ",
             "marks": []
           },
           {
@@ -2201,7 +2201,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k091b",
-            "text": "If it’s storm groundwater, there’s no valve to close. Don’t rush to pump out a deep basement: emptying it too fast can make the walls or floor collapse. Wait until water no longer covers the ground outside, and have a professional pump it out in stages, about a foot at first, checking the next day whether it has come back.",
+            "text": "If it’s storm groundwater, there’s no valve to close. Don’t rush to pump out deep water: emptying a basement too fast can make the walls or floor collapse. Wait until water no longer covers the ground outside, and have a professional pump it out in stages, about a foot at first. If the water has come back the next day, it’s too early to pump more.",
             "marks": []
           }
         ]
@@ -2291,7 +2291,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k091e",
-            "text": "If the water is shallow, came from a clean supply line, and is nowhere near anything electrical (or the power to the basement is off), you can begin moving undamaged items upstairs and pulling out what’s salvageable. For small amounts, towels help. A wet/dry shop vac does too, but only if the water never reached outlets, cords, appliances or the panel, and never while you’re standing in water. But standing water more than an inch or two, or water that’s been sitting for hours, is beyond DIY. It has already wicked into drywall, subfloor, and framing where you can’t see it, and that hidden moisture is what causes mold and rot later. At that point you need ",
+            "text": "If the water is shallow, came from a clean supply line, and never reached anything electrical, you can begin moving undamaged items upstairs and pulling out what’s salvageable. For small amounts, a wet/dry shop vac and towels help, but never use a plug-in vacuum, fan or dehumidifier while you’re standing in water. But standing water more than an inch or two, or water that’s been sitting for hours, is beyond DIY. It has already wicked into drywall, subfloor, and framing where you can’t see it, and that hidden moisture is what causes mold and rot later. At that point you need ",
             "marks": []
           },
           {
@@ -2319,7 +2319,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k0922",
-            "text": "Stay out of storm water that ran in from outside: it can carry sewage and chemicals. If you must go in, first be sure the power to the basement is off. Then wear rubber boots, rubber gloves and goggles, and keep the water off any cuts.",
+            "text": "Stay out of storm water that ran in from outside: it can carry sewage and chemicals. If you must go in, wait until an electrician or your electric company says the power is safely off. Then wear rubber boots, rubber gloves and goggles, and keep the water off any cuts.",
             "marks": []
           }
         ]
@@ -3921,7 +3921,7 @@ export const fallbackTextPages: TextPage[] = [
           {
             "_type": "span",
             "_key": "k092e",
-            "text": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company.",
+            "text": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company.",
             "marks": []
           }
         ],
@@ -3937,7 +3937,7 @@ export const fallbackTextPages: TextPage[] = [
           {
             "_type": "span",
             "_key": "k0930",
-            "text": "Shut off the water at the main valve, if you can get to it without stepping in that water.",
+            "text": "Shut off the water at the main valve, if you can get to it without stepping in water near anything electrical.",
             "marks": []
           }
         ],

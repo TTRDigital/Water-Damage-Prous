@@ -81,10 +81,10 @@ function editBlock(block: PtBlock): PtBlock[] {
 const isBlock = (v: unknown): v is PtBlock => !!v && typeof v === "object" && (v as PtBlock)._type === "block";
 const titled = (v: unknown, title: string) => !!v && typeof v === "object" && (v as { title?: unknown }).title === title;
 
-/** On the emergency page the power comes before the water: the way to the valve may be wet. */
-function powerFirst(items: unknown[]): unknown[] {
+/** On the emergency page the step about electricity comes before the valve, since the way to the valve may be wet. */
+function lookFirst(items: unknown[]): unknown[] {
   const water = items.findIndex((x, i) => titled(x, "Stop the water") && titled(items[i + 1], "Cut the power"));
-  return water < 0 ? items : items.toSpliced(water, 2, items[water + 1], items[water]);
+  return water < 0 ? items : items.toSpliced(water, 2, { ...(items[water + 1] as object), title: "Look before you step in" }, items[water]);
 }
 
 /** Structured data typed into Sanity is JSON in a string: its texts are swapped one by one, so it stays valid. */
@@ -101,7 +101,7 @@ function editJson(json: string): string {
 /** `value` with every text on the list swapped. The SEO fields, addresses and anything that isn't on the list stay as they are. */
 export function withSaferWords<T>(value: T): T {
   if (typeof value === "string") return editText(value) as T;
-  if (Array.isArray(value)) return powerFirst(value.flatMap((x) => (isBlock(x) ? editBlock(x) : [withSaferWords(x)]))) as T;
+  if (Array.isArray(value)) return lookFirst(value.flatMap((x) => (isBlock(x) ? editBlock(x) : [withSaferWords(x)]))) as T;
   if (!value || typeof value !== "object") return value;
   return Object.fromEntries(
     Object.entries(value).map(([k, x]) => [k, k === "seo" ? x : k === "structuredData" && typeof x === "string" ? editJson(x) : withSaferWords(x)]),
