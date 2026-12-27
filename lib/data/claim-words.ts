@@ -39,6 +39,7 @@ export const CLAIM_LABELS: Words = [
   // Insurance claims page: its name (also in the menu), headings, cards and buttons
   ["Insurance Claims Assistance", "Insurance Billing & Records"],
   ["Claims Help Near You", "Insurance Billing Near You"],
+  ...["Arlington", "Alexandria", "McLean", "Fairfax", "Vienna", "Tysons", "Reston", "Washington DC", "Bethesda"].map((town) => [`Insurance Claims Help in ${town}`, `Direct Insurance Billing in ${town}`] as const),
   ["Insurance Claims, *Handled For You*", "Insurance Claims, *Billed Directly*"],
   ["Start My Claim", "Get Help Now"],
   ["Adjuster Coordination", "We Meet Your Adjuster"],
@@ -73,8 +74,7 @@ export const CLAIM_SENTENCES: Words = [
   ["and we can work with your adjuster from day one.", "and we can answer your adjuster’s questions about our estimate from day one."],
   ["We document everything and bill your insurance directly, and can help you understand your coverage.", "We document everything and bill your insurance directly. Your insurer or agent can tell you what your policy covers."],
 
-  // Insurance claims page. The first one is its links to the towns.
-  ["Insurance Claims Help in ", "Direct Insurance Billing in "],
+  // Insurance claims page
   [
     "We document the damage, file the claim, coordinate with your adjuster, and bill your insurance directly — so you deal with the water, not the paperwork.",
     "We document the damage, answer your adjuster’s questions about our estimate, and bill your insurance directly. You file the claim, backed by our records.",
@@ -105,7 +105,7 @@ export const CLAIM_SENTENCES: Words = [
 
   // The insurance article, and the Alexandria page
   ["we’ll walk you through both the cleanup and the claim.", "we’ll walk you through the cleanup and the records we give you for your claim. Your insurer or agent can tell you what’s covered."],
-  ["works with insurance adjusters every day", "meets insurance adjusters every day"],
+  ["works with insurance adjusters every day across the DMV.", "answers insurance adjusters’ questions about its estimates."],
   ["Insurance coordination.", "Insurance records and billing."],
   [
     "We document the damage thoroughly and work directly with your insurance company to help your claim move forward.",

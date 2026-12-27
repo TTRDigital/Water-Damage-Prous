@@ -1611,7 +1611,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k00d5",
-            "text": "Water Damage Pro is IICRC-certified, fully insured, and meets insurance adjusters every day across the DMV. We document the loss the way insurers require and ",
+            "text": "Water Damage Pro is IICRC-certified, fully insured, and answers insurance adjusters’ questions about its estimates. We document the loss the way insurers require and ",
             "marks": []
           },
           {
