@@ -3821,8 +3821,8 @@ export const fallbackPages: Page[] = [
             "label": "Insurance Claims Assistance"
           }
         ],
-        "heading": "Damage Documented, *Insurance Billed Directly*",
-        "sub": "We document the damage, write a detailed estimate, answer your adjuster’s questions about it, and bill your insurance directly. You file the claim, with our records to back it up. In most covered claims, you pay only your deductible.",
+        "heading": "Insurance Claims, *Billed Directly*",
+        "sub": "We document the damage, answer your adjuster’s questions about our estimate, and bill your insurance directly. You file the claim, backed by our records. In most covered claims, you pay only your deductible.",
         "buttons": [
           {
             "label": "Call (571) 210-2498",
@@ -3839,7 +3839,7 @@ export const fallbackPages: Page[] = [
         ],
         "ticks": [
           "We Bill Insurance Directly",
-          "Answers For Your Adjuster",
+          "We Meet Your Adjuster",
           "You Pick Your Contractor"
         ]
       },
@@ -3878,7 +3878,7 @@ export const fallbackPages: Page[] = [
         "_type": "split",
         "variant": "default",
         "kicker": "Clear Records For Your Claim",
-        "heading": "You file the claim. We document the damage and send the bill.",
+        "heading": "You file. We document the damage and bill your insurer.",
         "paragraphs": [
           "A water loss is stressful enough without having to prove it. From the first visit, we photograph and measure everything, write a detailed scope and estimate, and give you copies to send with your claim — then we bill your carrier directly.",
           "You stay in control the whole way. In most covered claims, your only out-of-pocket cost is your deductible — and because you choose your own restoration company, you never have to settle for your insurer’s “preferred” vendor."
@@ -3922,7 +3922,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "icon": "adjuster",
-            "title": "Answers For Your Adjuster",
+            "title": "We Meet Your Adjuster",
             "text": "We meet your adjuster on-site and answer questions about our estimate."
           },
           {
@@ -4098,7 +4098,7 @@ export const fallbackPages: Page[] = [
         "_type": "help",
         "anchor": "help",
         "kicker": "Get Started",
-        "heading": "Let’s get the damage documented.",
+        "heading": "Let’s get your repair started.",
         "lead": "Send us the details and we’ll call you right back — 24/7. We’ll document the damage and give you the photos, readings and estimate for your claim.",
         "ticks": [
           "We document everything for your claim",

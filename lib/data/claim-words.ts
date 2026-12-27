@@ -35,16 +35,16 @@ export const CLAIM_LABELS: Words = [
   ["We Handle Insurance", "We Bill Insurance"],
 
   // Insurance claims page
-  ["Insurance Claims, *Handled For You*", "Damage Documented, *Insurance Billed Directly*"],
+  ["Insurance Claims, *Handled For You*", "Insurance Claims, *Billed Directly*"],
   ["Start My Claim", "Get Help Now"],
-  ["Adjuster Coordination", "Answers For Your Adjuster"],
+  ["Adjuster Coordination", "We Meet Your Adjuster"],
   ["The Paperwork Is On Us", "Clear Records For Your Claim"],
-  ["We handle the claim, so you don’t have to.", "You file the claim. We document the damage and send the bill."],
+  ["We handle the claim, so you don’t have to.", "You file. We document the damage and bill your insurer."],
   ["Everything your claim needs, done right.", "The records your claim needs, done right."],
   ["Claim Advocacy", "Full Scope, In Writing"],
   ["File the Claim", "You File the Claim"],
   ["Start Your Claim", "Get Started"],
-  ["Let’s get your claim started.", "Let’s get the damage documented."],
+  ["Let’s get your claim started.", "Let’s get your repair started."],
   ["Get Claim Help Now", "Get Help Now"],
   ["Get Claim Help →", "Get Help Now →"],
 ];
@@ -72,7 +72,7 @@ export const CLAIM_SENTENCES: Words = [
   // Insurance claims page
   [
     "We document the damage, file the claim, coordinate with your adjuster, and bill your insurance directly — so you deal with the water, not the paperwork.",
-    "We document the damage, write a detailed estimate, answer your adjuster’s questions about it, and bill your insurance directly. You file the claim, with our records to back it up.",
+    "We document the damage, answer your adjuster’s questions about our estimate, and bill your insurance directly. You file the claim, backed by our records.",
   ],
   [
     "A water loss is stressful enough without fighting with your insurance company. From the first visit, we photograph and measure everything, build a detailed scope your adjuster will accept, and file it all for your claim — then we bill your carrier directly.",
