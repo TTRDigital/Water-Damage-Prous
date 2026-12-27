@@ -949,7 +949,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k007c",
-            "text": " and we’ll walk you through the cleanup and the records we give you for your claim.",
+            "text": " and we’ll walk you through the cleanup and the records we give you for your claim. Your insurer or agent can tell you what’s covered.",
             "marks": []
           }
         ]
@@ -1611,7 +1611,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k00d5",
-            "text": "Water Damage Pro is IICRC-certified, fully insured, and works with insurance adjusters every day across the DMV. We document the loss the way insurers require and ",
+            "text": "Water Damage Pro is IICRC-certified, fully insured, and meets insurance adjusters every day across the DMV. We document the loss the way insurers require and ",
             "marks": []
           },
           {
@@ -1830,7 +1830,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k00f5",
-            "text": " and we’ll walk you through the cleanup and the records we give you for your claim.",
+            "text": " and we’ll walk you through the cleanup and the records we give you for your claim. Your insurer or agent can tell you what’s covered.",
             "marks": []
           }
         ]

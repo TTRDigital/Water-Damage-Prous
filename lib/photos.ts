@@ -26,7 +26,7 @@ export const photos = {
   "office-dry": { alt: "Air movers drying an office floor between rows of cubicles", width: 1920, height: 1440, sizes: [480, 640, 800, 1600, 1920], pos: "40% 60%" },
   team: { alt: "The Water Damage Pro team in front of their truck and office", width: 1520, height: 1520, sizes: [480, 640, 760, 1520], pos: "50% 70%" },
   containment: { alt: "Technician setting up plastic containment and air movers in a hallway", width: 1448, height: 1086, sizes: [480, 640, 800, 1440], pos: "25% 55%" },
-  consult: { alt: "Water Damage Pro technician going over a claim on a laptop with a homeowner", width: 1448, height: 1086, sizes: [480, 640, 800, 1440], pos: "50% 40%" },
+  consult: { alt: "Water Damage Pro technician going over the estimate on a laptop with a homeowner", width: 1448, height: 1086, sizes: [480, 640, 800, 1440], pos: "50% 40%" },
   "kitchen-extract": { alt: "Technician extracting water from a kitchen floor with an air mover", width: 2400, height: 1800, sizes: [480, 640, 800, 1440, 2400], pos: "40% 50%" },
   "hall-dry": { alt: "Air movers and a dehumidifier drying a commercial hallway", width: 1600, height: 1200, sizes: [480, 640, 800, 1440], pos: "50% 60%" },
 } as const;

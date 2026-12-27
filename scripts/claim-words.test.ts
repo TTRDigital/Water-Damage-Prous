@@ -42,7 +42,7 @@ test("the town in the insurance band stays", () => {
 
 test("bold words and links around a swap stay, and one that runs over several spans is swapped once", () => {
   const call = withClaimWords(p(["Call "], ["(571) 210-2498", "strong", "l0"], [" and we’ll walk you through both the cleanup and the claim."]));
-  assert.deepEqual(call.children.map((c) => [c.text, c.marks]), [["Call ", []], ["(571) 210-2498", ["strong", "l0"]], [" and we’ll walk you through the cleanup and the records we give you for your claim.", []]]);
+  assert.deepEqual(call.children.map((c) => [c.text, c.marks]), [["Call ", []], ["(571) 210-2498", ["strong", "l0"]], [" and we’ll walk you through the cleanup and the records we give you for your claim. Your insurer or agent can tell you what’s covered.", []]]);
 
   const split = withClaimWords(p(["Insurance coordination.", "strong"], [" We document the damage thoroughly and "], ["work directly", "l0"], [" with your insurance company to help your claim move forward. Call us."]));
   assert.deepEqual(split.children.map((c) => [c.text, c.marks]), [
@@ -69,6 +69,6 @@ test("other text stays as it is: the built-in content, a second pass, an editor'
 });
 
 test("the built-in pages don't offer to file, handle or negotiate a claim, or to explain coverage", () => {
-  const offers = /\b(we|we’ll|and) (help you )?(file|handle|manage|open|negotiate)( (the|your))?( (whole|entire|insurance))* claim|understand your coverage|re-inspection|claim is accurate|walk you through (your|filing|both)|start (my|your) claim|claim advocacy/i;
+  const offers = /\b(we|we’ll|and) (help you )?(file|handle|manage|open|negotiate)( (the|your))?( (whole|entire|insurance))* claim|understand your coverage|re-inspection|claim is accurate|walk you through (your|filing|both)|start (my|your) claim|claim advocacy|claims assistance|claims help near|works? with insurance adjusters/i;
   assert.deepEqual([...JSON.stringify(builtIn).matchAll(new RegExp(offers, "gi"))].map((m) => m[0]), []);
 });

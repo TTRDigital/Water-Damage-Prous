@@ -3361,7 +3361,7 @@ export const fallbackPages: Page[] = [
             "answer": "Yes. We carry a large fleet of commercial air movers and dehumidifiers and can scale crews for offices, warehouses, retail centers, and multi-tenant buildings of any size."
           },
           {
-            "question": "Will you coordinate with our property manager and insurance?",
+            "question": "Will you coordinate with our property manager and bill our insurance?",
             "answer": "Yes. We document everything, coordinate with your property manager and tenants, answer your adjuster’s questions about our estimate, and bill your commercial insurance directly."
           },
           {
@@ -3782,7 +3782,7 @@ export const fallbackPages: Page[] = [
   {
     "slug": "insurance-claims",
     "kind": "service",
-    "name": "Insurance Claims Assistance",
+    "name": "Insurance Billing & Records",
     "order": 9,
     "sections": [
       {
@@ -3818,7 +3818,7 @@ export const fallbackPages: Page[] = [
             "href": "/#services"
           },
           {
-            "label": "Insurance Claims Assistance"
+            "label": "Insurance Billing & Records"
           }
         ],
         "heading": "Insurance Claims, *Billed Directly*",
@@ -3885,7 +3885,7 @@ export const fallbackPages: Page[] = [
         ],
         "image": {
           "src": "/images/uploads/2026/12/wdp-consult-1440.jpg",
-          "alt": "Water Damage Pro specialist reviewing an insurance claim with a homeowner at their kitchen table",
+          "alt": "Water Damage Pro specialist going over the estimate with a homeowner at their kitchen table",
           "width": 1440,
           "height": 1080,
           "picture": {
@@ -4029,44 +4029,44 @@ export const fallbackPages: Page[] = [
       },
       {
         "_type": "cities",
-        "kicker": "Claims Help Near You",
+        "kicker": "Insurance Billing Near You",
         "heading": "We help homeowners across the DMV.",
         "intro": "Local crews, 24/7 — find yours:",
         "links": [
           {
-            "label": "Insurance Claims Help in Arlington",
+            "label": "Direct Insurance Billing in Arlington",
             "href": "/arlington/"
           },
           {
-            "label": "Insurance Claims Help in Alexandria",
+            "label": "Direct Insurance Billing in Alexandria",
             "href": "/water-damage-restoration-alexandria-va/"
           },
           {
-            "label": "Insurance Claims Help in McLean",
+            "label": "Direct Insurance Billing in McLean",
             "href": "/mclean/"
           },
           {
-            "label": "Insurance Claims Help in Fairfax",
+            "label": "Direct Insurance Billing in Fairfax",
             "href": "/fairfax/"
           },
           {
-            "label": "Insurance Claims Help in Vienna",
+            "label": "Direct Insurance Billing in Vienna",
             "href": "/vienna/"
           },
           {
-            "label": "Insurance Claims Help in Tysons",
+            "label": "Direct Insurance Billing in Tysons",
             "href": "/tysons/"
           },
           {
-            "label": "Insurance Claims Help in Reston",
+            "label": "Direct Insurance Billing in Reston",
             "href": "/reston/"
           },
           {
-            "label": "Insurance Claims Help in Washington DC",
+            "label": "Direct Insurance Billing in Washington DC",
             "href": "/washington-dc/"
           },
           {
-            "label": "Insurance Claims Help in Bethesda",
+            "label": "Direct Insurance Billing in Bethesda",
             "href": "/bethesda/"
           }
         ]
