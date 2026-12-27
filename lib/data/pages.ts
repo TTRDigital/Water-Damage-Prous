@@ -140,7 +140,7 @@ export const fallbackPages: Page[] = [
           {
             "icon": "list",
             "title": "INSURANCE MADE EASY",
-            "text": "We work directly with your insurance company."
+            "text": "We bill your insurance company directly."
           },
           {
             "icon": "house",
@@ -157,7 +157,7 @@ export const fallbackPages: Page[] = [
         "lead": "Send us the details and we’ll call you right back — 24/7. No obligation, no pressure.",
         "ticks": [
           "We respond fast, day or night",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured crew"
         ],
         "form": {
@@ -278,7 +278,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -308,7 +308,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, structural cleaning, odor treatment, and full restoration after a house fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -351,7 +351,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -360,13 +360,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -458,7 +458,7 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "question": "Will my insurance cover water damage?",
-            "answer": "Most sudden, accidental water damage (burst pipes, appliance failures, storms) is covered by standard homeowner policies. We document everything and bill your insurance directly, so in most cases you only pay your deductible. Not sure? Call us — we’ll help you find out fast."
+            "answer": "Most sudden, accidental water damage (burst pipes, appliance failures, storms) is covered by standard homeowner policies. We document everything and bill your insurance directly, so in most cases you only pay your deductible. Not sure? Your insurer or agent can tell you, and our photos and moisture readings show them the damage."
           },
           {
             "question": "How fast can you actually get here?",
@@ -645,7 +645,7 @@ export const fallbackPages: Page[] = [
           {
             "icon": "card",
             "title": "We Bill Insurance Directly",
-            "text": "We handle the claim so you only pay your deductible."
+            "text": "In most covered claims, you pay only your deductible."
           },
           {
             "icon": "bolt",
@@ -678,7 +678,7 @@ export const fallbackPages: Page[] = [
             "text": "Extraction, drying, cleanup, and full restoration."
           },
           {
-            "title": "We Handle Insurance",
+            "title": "We Bill Insurance",
             "text": "We document and bill your carrier directly."
           },
           {
@@ -690,7 +690,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -699,13 +699,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -770,7 +770,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "Do you help with insurance claims?",
-            "answer": "Yes. We document everything, coordinate with your adjuster, and bill your insurance directly, so most homeowners only pay their deductible."
+            "answer": "Yes. We document everything, answer your adjuster’s questions about our estimate, and bill your insurance directly, so most homeowners only pay their deductible."
           }
         ]
       },
@@ -1080,7 +1080,7 @@ export const fallbackPages: Page[] = [
         "heading": "Water damage gets worse by the hour. We stop it fast.",
         "paragraphs": [
           "A burst pipe or flooded basement can soak floors, walls, and belongings in minutes — and mold can begin within 24–48 hours. Our IICRC-certified crews respond 24/7 to extract the water, dry the structure completely, and restore your home to normal.",
-          "From the first call to the final repair, we document everything for your insurance and manage the claim for you — so you can focus on your family, not the paperwork."
+          "From the first call to the final repair, we document everything for your insurance and bill it directly — so you can focus on your family, not the invoices."
         ],
         "image": {
           "src": "/images/uploads/2026/12/wdp-flood-house-1440.jpg",
@@ -1203,7 +1203,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -1212,13 +1212,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -1258,7 +1258,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -1288,7 +1288,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, structural cleaning, odor treatment, and full restoration after a house fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -1415,7 +1415,7 @@ export const fallbackPages: Page[] = [
         "lead": "Send us the details and we’ll call you right back — 24/7. No obligation, no pressure.",
         "ticks": [
           "We respond fast, day or night",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured crew"
         ],
         "form": {
@@ -1558,7 +1558,7 @@ export const fallbackPages: Page[] = [
         "heading": "Standing water is the emergency. We remove it fast.",
         "paragraphs": [
           "Every hour that water sits, it soaks deeper into floors, subfloor, drywall, and framing — and mold clocks start ticking. Water extraction is the critical first move, and our crews respond 24/7 with truck-mounted extractors and submersible pumps to pull the water out fast.",
-          "Once the standing water is gone, we roll straight into [full drying and restoration](/water-damage-restoration/ \"color:var(--wdp-red-ink);font-weight:700\") — one team, start to finish, and we handle your insurance claim."
+          "Once the standing water is gone, we roll straight into [full drying and restoration](/water-damage-restoration/ \"color:var(--wdp-red-ink);font-weight:700\") — one team, start to finish, and we bill your insurance directly."
         ],
         "image": {
           "src": "/images/uploads/2026/12/wdp-extract-orange-2400.jpg",
@@ -1681,7 +1681,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -1690,13 +1690,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -1736,7 +1736,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -1766,7 +1766,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, structural cleaning, odor treatment, and full restoration after a house fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -1893,7 +1893,7 @@ export const fallbackPages: Page[] = [
         "lead": "Send us the details and we’ll call you right back — 24/7. No obligation, no pressure.",
         "ticks": [
           "We respond fast, day or night",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured crew"
         ],
         "form": {
@@ -2159,7 +2159,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -2168,13 +2168,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -2214,7 +2214,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -2244,7 +2244,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, structural cleaning, odor treatment, and full restoration after a house fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -2351,7 +2351,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "Is fire damage covered by insurance?",
-            "answer": "Fire and smoke damage is covered by virtually all homeowner policies. We document everything and bill your insurance directly, and we can work with your adjuster from day one."
+            "answer": "Fire and smoke damage is covered by virtually all homeowner policies. We document everything and bill your insurance directly, and we can answer your adjuster’s questions about our estimate from day one."
           },
           {
             "question": "Do you handle the water damage from putting the fire out?",
@@ -2371,7 +2371,7 @@ export const fallbackPages: Page[] = [
         "lead": "Send us the details and we’ll call you right back — 24/7. No obligation, no pressure.",
         "ticks": [
           "We respond fast, day or night",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured crew"
         ],
         "form": {
@@ -2637,7 +2637,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -2646,13 +2646,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -2692,7 +2692,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -2722,7 +2722,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, structural cleaning, odor treatment, and full restoration after a house fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -2849,7 +2849,7 @@ export const fallbackPages: Page[] = [
         "lead": "Send us the details and we’ll call you right back — 24/7. No obligation, no pressure.",
         "ticks": [
           "We respond fast, day or night",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured crew"
         ],
         "form": {
@@ -3166,7 +3166,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your commercial carrier directly and handle the entire claim — documentation, adjuster coordination, and final invoice — so your team can focus on running the business.",
+        "lead": "We bill your commercial carrier directly and document the whole loss — photos, moisture records, and final invoice — so your team can focus on running the business.",
         "steps": [
           {
             "label": "STEP 1",
@@ -3175,13 +3175,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster & property manager."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate, and keep your property manager posted."
           },
           {
             "label": "STEP 3",
             "title": "You reopen",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -3221,7 +3221,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted water across an office floor and ran high-capacity drying after hours to reopen on schedule.",
             "meta": [
               "⏱ After-hours crew",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -3362,7 +3362,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "Will you coordinate with our property manager and insurance?",
-            "answer": "Yes. We document everything, coordinate with your property manager, tenants, and adjuster, and bill your commercial insurance directly — so you’re not stuck managing the claim."
+            "answer": "Yes. We document everything, coordinate with your property manager and tenants, answer your adjuster’s questions about our estimate, and bill your commercial insurance directly."
           },
           {
             "question": "Do you protect sensitive equipment and documents?",
@@ -3378,7 +3378,7 @@ export const fallbackPages: Page[] = [
         "lead": "Send us the details and we’ll call you right back — 24/7. Priority dispatch for commercial emergencies.",
         "ticks": [
           "Rapid response, day or night",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured crews"
         ],
         "form": {
@@ -3642,7 +3642,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -3651,13 +3651,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -3821,8 +3821,8 @@ export const fallbackPages: Page[] = [
             "label": "Insurance Claims Assistance"
           }
         ],
-        "heading": "Insurance Claims, *Handled For You*",
-        "sub": "We document the damage, file the claim, coordinate with your adjuster, and bill your insurance directly — so you deal with the water, not the paperwork. In most covered claims, you pay only your deductible.",
+        "heading": "Damage Documented, *Insurance Billed Directly*",
+        "sub": "We document the damage, write a detailed estimate, answer your adjuster’s questions about it, and bill your insurance directly. You file the claim, with our records to back it up. In most covered claims, you pay only your deductible.",
         "buttons": [
           {
             "label": "Call (571) 210-2498",
@@ -3832,14 +3832,14 @@ export const fallbackPages: Page[] = [
             "phoneIcon": true
           },
           {
-            "label": "Start My Claim",
+            "label": "Get Help Now",
             "href": "#help",
             "style": "ghost"
           }
         ],
         "ticks": [
           "We Bill Insurance Directly",
-          "Adjuster Coordination",
+          "Answers For Your Adjuster",
           "You Pick Your Contractor"
         ]
       },
@@ -3877,10 +3877,10 @@ export const fallbackPages: Page[] = [
       {
         "_type": "split",
         "variant": "default",
-        "kicker": "The Paperwork Is On Us",
-        "heading": "We handle the claim, so you don’t have to.",
+        "kicker": "Clear Records For Your Claim",
+        "heading": "You file the claim. We document the damage and send the bill.",
         "paragraphs": [
-          "A water loss is stressful enough without fighting with your insurance company. From the first visit, we photograph and measure everything, build a detailed scope your adjuster will accept, and file it all for your claim — then we bill your carrier directly.",
+          "A water loss is stressful enough without having to prove it. From the first visit, we photograph and measure everything, write a detailed scope and estimate, and give you copies to send with your claim — then we bill your carrier directly.",
           "You stay in control the whole way. In most covered claims, your only out-of-pocket cost is your deductible — and because you choose your own restoration company, you never have to settle for your insurer’s “preferred” vendor."
         ],
         "image": {
@@ -3907,8 +3907,8 @@ export const fallbackPages: Page[] = [
       {
         "_type": "services",
         "kicker": "What We Do For Your Claim",
-        "heading": "Everything your claim needs, done right.",
-        "intro": "We speak the insurance company’s language so your claim is accurate, complete, and paid.",
+        "heading": "The records your claim needs, done right.",
+        "intro": "We write it up the way insurers expect, so your claim has clear proof behind it.",
         "items": [
           {
             "icon": "clipboard",
@@ -3922,8 +3922,8 @@ export const fallbackPages: Page[] = [
           },
           {
             "icon": "adjuster",
-            "title": "Adjuster Coordination",
-            "text": "We meet and work with your adjuster on-site so nothing gets missed."
+            "title": "Answers For Your Adjuster",
+            "text": "We meet your adjuster on-site and answer questions about our estimate."
           },
           {
             "icon": "scope",
@@ -3932,13 +3932,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "icon": "shield-check",
-            "title": "Claim Advocacy",
+            "title": "Full Scope, In Writing",
             "text": "We make sure the estimate reflects the full, correct scope of work."
           },
           {
             "icon": "phone",
             "title": "One Point of Contact",
-            "text": "We manage the whole claim so you’re not chasing anyone."
+            "text": "One team runs the whole job, so you’re not chasing contractors."
           }
         ]
       },
@@ -3953,12 +3953,12 @@ export const fallbackPages: Page[] = [
             "text": "We stop the damage and document everything immediately."
           },
           {
-            "title": "File the Claim",
-            "text": "We help you open the claim and submit the documentation."
+            "title": "You File the Claim",
+            "text": "You open the claim with your insurer. We give you the photos, readings and estimate to send."
           },
           {
             "title": "Meet the Adjuster",
-            "text": "We meet your adjuster on-site and align on the full scope."
+            "text": "We meet your adjuster on-site and answer questions about our estimate."
           },
           {
             "title": "Restore",
@@ -3974,7 +3974,7 @@ export const fallbackPages: Page[] = [
         "_type": "coverage",
         "kicker": "Is It Covered?",
         "heading": "What insurance usually pays for.",
-        "intro": "Most policies cover sudden, accidental water damage. Here’s a quick guide — call us and we’ll help you find out for sure.",
+        "intro": "Most policies cover sudden, accidental water damage. Here’s a quick guide — your insurer or agent can tell you for sure.",
         "cards": [
           {
             "tone": "yes",
@@ -4001,12 +4001,12 @@ export const fallbackPages: Page[] = [
             ]
           }
         ],
-        "note": "Every policy is different. Don’t guess — call us and we’ll review your situation and help you understand your coverage before you file."
+        "note": "Every policy is different. Don’t guess — ask your insurer or agent what yours covers. We’ll give you photos and moisture readings to show them."
       },
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -4015,13 +4015,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -4086,20 +4086,20 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What if my claim is denied or underpaid?",
-            "answer": "We provide detailed photo, moisture, and scope documentation to justify the correct scope of work, and we can work with your adjuster or request a re-inspection to help get the claim paid correctly."
+            "answer": "You can ask your insurer to take another look. We’ll give you our photos, moisture readings and scope of work, and answer your insurer’s questions about our estimate. For help negotiating, talk to a licensed public adjuster or an attorney."
           },
           {
             "question": "Should I call you or my insurance company first?",
-            "answer": "Call us first. The faster we stop the damage and document it, the stronger your claim — and we’ll walk you through filing with your insurer so nothing is missed."
+            "answer": "Call us first. The faster we stop the damage and document it, the stronger your claim. Then report it to your insurer right away. We’ll give you the photos, readings and estimate to send."
           }
         ]
       },
       {
         "_type": "help",
         "anchor": "help",
-        "kicker": "Start Your Claim",
-        "heading": "Let’s get your claim started.",
-        "lead": "Send us the details and we’ll call you right back — 24/7. We’ll document the damage and walk you through your insurance claim.",
+        "kicker": "Get Started",
+        "heading": "Let’s get the damage documented.",
+        "lead": "Send us the details and we’ll call you right back — 24/7. We’ll document the damage and give you the photos, readings and estimate for your claim.",
         "ticks": [
           "We document everything for your claim",
           "We bill your insurance directly",
@@ -4109,9 +4109,9 @@ export const fallbackPages: Page[] = [
           "variant": "quick",
           "ratingValue": "5.0",
           "ratingText": "· Trusted by DMV homeowners",
-          "title": "Get Claim Help Now",
+          "title": "Get Help Now",
           "sub": "Tell us what’s happening — we respond fast, 24/7.",
-          "button": "Get Claim Help →",
+          "button": "Get Help Now →",
           "safe": "No obligation · We call back in minutes",
           "fields": [
             {
@@ -4368,7 +4368,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -4377,13 +4377,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -4423,7 +4423,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -4453,7 +4453,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, structural cleaning, odor treatment, and full restoration after a house fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -4564,7 +4564,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "Is sewage cleanup covered by insurance?",
-            "answer": "Sudden sewage backups are covered by many homeowner policies, often through a sewer-backup endorsement. We document everything and bill your insurance directly, and can help you understand your coverage."
+            "answer": "Sudden sewage backups are covered by many homeowner policies, often through a sewer-backup endorsement. We document everything and bill your insurance directly. Your insurer or agent can tell you what your policy covers."
           },
           {
             "question": "How fast can you respond?",
@@ -4580,7 +4580,7 @@ export const fallbackPages: Page[] = [
         "lead": "Send us the details and we’ll call you right back — 24/7. No obligation, no pressure.",
         "ticks": [
           "We respond fast, day or night",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured crew"
         ],
         "form": {
@@ -4859,7 +4859,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Vienna homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Vienna homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -4868,13 +4868,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -4914,7 +4914,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -4944,7 +4944,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -4974,7 +4974,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -5052,7 +5052,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Vienna crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -5331,7 +5331,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most McLean homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most McLean homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -5340,13 +5340,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -5386,7 +5386,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -5416,7 +5416,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -5446,7 +5446,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -5524,7 +5524,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local McLean crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -5809,7 +5809,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Tysons homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Tysons homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -5818,13 +5818,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -5864,7 +5864,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -5894,7 +5894,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -5924,7 +5924,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -6002,7 +6002,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Tysons crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -6287,7 +6287,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Falls Church homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Falls Church homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -6296,13 +6296,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -6342,7 +6342,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -6372,7 +6372,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -6402,7 +6402,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -6480,7 +6480,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Falls Church crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -6765,7 +6765,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Fairfax homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Fairfax homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -6774,13 +6774,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -6820,7 +6820,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -6850,7 +6850,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -6880,7 +6880,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -6958,7 +6958,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Fairfax crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -7243,7 +7243,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Reston homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Reston homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -7252,13 +7252,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -7298,7 +7298,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -7328,7 +7328,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -7358,7 +7358,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -7436,7 +7436,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Reston crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -7721,7 +7721,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Arlington homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Arlington homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -7730,13 +7730,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -7776,7 +7776,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -7806,7 +7806,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -7836,7 +7836,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -7914,7 +7914,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Arlington crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -8199,7 +8199,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Ashburn homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Ashburn homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -8208,13 +8208,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -8254,7 +8254,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -8284,7 +8284,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -8314,7 +8314,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -8392,7 +8392,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Ashburn crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -8677,7 +8677,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Leesburg homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Leesburg homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -8686,13 +8686,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -8732,7 +8732,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -8762,7 +8762,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -8792,7 +8792,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -8870,7 +8870,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Leesburg crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -9155,7 +9155,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Washington homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Washington homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -9164,13 +9164,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -9210,7 +9210,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -9240,7 +9240,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -9270,7 +9270,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -9348,7 +9348,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Washington crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -9633,7 +9633,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Bethesda homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Bethesda homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -9642,13 +9642,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -9688,7 +9688,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -9718,7 +9718,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -9748,7 +9748,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -9826,7 +9826,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Bethesda crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -10111,7 +10111,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Rockville homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Rockville homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -10120,13 +10120,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -10166,7 +10166,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -10196,7 +10196,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -10226,7 +10226,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -10304,7 +10304,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Rockville crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -10589,7 +10589,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Silver Spring homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Silver Spring homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -10598,13 +10598,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -10644,7 +10644,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -10674,7 +10674,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -10704,7 +10704,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -10782,7 +10782,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Silver Spring crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -11067,7 +11067,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Frederick homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Frederick homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -11076,13 +11076,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -11122,7 +11122,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -11152,7 +11152,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -11182,7 +11182,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -11260,7 +11260,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Frederick crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -11545,7 +11545,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Winchester homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Winchester homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -11554,13 +11554,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -11600,7 +11600,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -11630,7 +11630,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -11660,7 +11660,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -11738,7 +11738,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Winchester crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -12023,7 +12023,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Fredericksburg homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Fredericksburg homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -12032,13 +12032,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -12078,7 +12078,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -12108,7 +12108,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -12138,7 +12138,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -12216,7 +12216,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Fredericksburg crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
@@ -12501,7 +12501,7 @@ export const fallbackPages: Page[] = [
       {
         "_type": "insurance",
         "heading": "We work with all insurance companies.",
-        "lead": "We bill your insurance directly and handle the entire claim for you — from documentation to the final invoice — so most Martinsburg homeowners only pay their deductible.",
+        "lead": "We bill your insurance directly and document everything for your claim — from the first photo to the final invoice — so most Martinsburg homeowners only pay their deductible.",
         "steps": [
           {
             "label": "STEP 1",
@@ -12510,13 +12510,13 @@ export const fallbackPages: Page[] = [
           },
           {
             "label": "STEP 2",
-            "title": "We file & bill",
-            "text": "We coordinate directly with your adjuster."
+            "title": "You file, we bill",
+            "text": "We answer your adjuster’s questions about our estimate."
           },
           {
             "label": "STEP 3",
             "title": "You relax",
-            "text": "Pay your deductible — we handle the rest."
+            "text": "Pay your deductible — we do the work and bill the rest."
           }
         ],
         "carriersLabel": "All major carriers, including:",
@@ -12556,7 +12556,7 @@ export const fallbackPages: Page[] = [
             "text": "Extracted the water, dried the structure, and restored the flooring. Insurance billed directly.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -12586,7 +12586,7 @@ export const fallbackPages: Page[] = [
             "text": "Emergency extraction and drying after storm water entered the home.",
             "meta": [
               "⏱ Same-day start",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           },
           {
@@ -12616,7 +12616,7 @@ export const fallbackPages: Page[] = [
             "text": "Soot removal, odor treatment, and full restoration after a kitchen fire.",
             "meta": [
               "⏱ Fast response",
-              "✓ Insurance handled"
+              "✓ Insurance billed"
             ]
           }
         ]
@@ -12694,7 +12694,7 @@ export const fallbackPages: Page[] = [
         "lead": "Call now for the fastest local response, or send the details and we’ll call you right back — 24/7.",
         "ticks": [
           "Local Martinsburg crew, dispatched fast",
-          "We coordinate your insurance claim",
+          "We bill your insurance directly",
           "Certified, licensed & insured"
         ],
         "form": {
