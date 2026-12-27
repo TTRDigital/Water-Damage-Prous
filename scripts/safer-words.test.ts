@@ -23,11 +23,12 @@ const burstPipe = p(
 
 test("the burst pipe article sends nobody to the valve through water near electricity, and keeps its link and the ceiling warning", () => {
   const out = withSaferWords([burstPipe]);
-  assert.equal(out.length, 2);
-  assert.match(said(out)[0], /^Look before you step in\. If no water is near .* go straight to the main water valve/);
-  assert.match(said(out)[1], /^If water is near anything electrical, stay out of it\. .*dry spot and the panel itself is dry\. .*without stepping in that water; .* do not stand under a bulging section\.$/);
+  assert.equal(out.length, 3);
+  assert.match(said(out)[0], /^Look before you step in\. If you’re sure no water is near .* go straight to the main water valve/);
+  assert.match(said(out)[1], /^If water is near anything electrical, or you can’t tell, stay out of it\. If you smell gas, .* Otherwise, turn off .* without stepping in water, and the panel, the floor and your hands are dry\. .* call the fire department\.$/);
+  assert.match(said(out)[2], /^Close the valve in the meantime only if .* without stepping in water that could be touching anything electrical\. .* do not stand under a bulging section\.$/);
   assert.deepEqual(out[0].children.filter((c) => c.marks.length).map((c) => [c.text, c.marks]), [["main water valve", ["l0"]]]);
-  assert.equal(new Set(out.flatMap((b) => [b._key, ...b.children.map((c) => c._key)])).size, 6);
+  assert.equal(new Set(out.flatMap((b) => [b._key, ...b.children.map((c) => c._key)])).size, 8);
 });
 
 test("every old line is swapped, in a paragraph, in plain text and in structured data", () => {
@@ -66,12 +67,15 @@ test("the emergency steps start with a look at the water, and no other steps mov
 test("the answers that search engines get are the ones on the page", () => {
   const faq = [p([["Frequently asked questions"]], { style: "h2" }), p([["How do I clean a flooded basement myself?"]], { style: "h3" }), p([["For a small amount of clean water, you can remove items, extract with a wet/dry vac, and run fans and a dehumidifier. But anything more than an inch, water that’s been sitting, or any sewage backup needs professional extraction."]])];
   const [answer] = postFaqs(withSaferWords(faq));
-  assert.match(answer.answer, /^Do it yourself only if .* leave the power off until an electrician has checked it\./);
+  assert.match(answer.answer, /^Do it yourself only if .* stay out, and leave the power off until an electrician has checked it\./);
 });
 
-test("wherever the built-in text says how to turn off the power, it says from where", () => {
+test("wherever the text says how to turn off the power, it asks for a dry way there, a dry panel and dry hands, and warns of gas first", () => {
   const texts = (v: unknown): string[] => (typeof v === "string" ? [v] : !v || typeof v !== "object" ? [] : (v as PtBlock)._type === "block" ? said([v as PtBlock]) : Object.values(v).flatMap(texts));
-  const power = texts(builtIn).filter((t) => /(turn|shut|cut|switch) off (the )?(power|electricity)|\bbreaker\b/i.test(t) && !/^If you smell gas/.test(t));
-  assert.ok(power.length >= 21, String(power.length));
-  for (const t of power) assert.match(t, /from a dry (spot|location),? and the panel itself is dry/);
+  const power = [...texts(builtIn), ...SAFER_WORDS.map(([, now]) => now)].filter((t) => /(turn|shut|cut|switch) off (the )?(power|electricity) at|\bmain breaker\b/i.test(t));
+  assert.ok(power.length >= 35, String(power.length));
+  for (const t of power) assert.match(t, /without stepping in water, and the panel, the floor and your hands are dry/);
+  // The basement guide warns of gas at the start of the same step.
+  const noGas = power.filter((t) => !/smell gas[^]*main breaker/.test(t));
+  assert.ok(noGas.length <= 2, noGas.join("\n"));
 });

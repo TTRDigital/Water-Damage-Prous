@@ -466,7 +466,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll walk you through the rest on the phone while our team heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll walk you through the rest on the phone while our team heads your way."
           }
         ]
       }
@@ -3623,15 +3623,15 @@ export const fallbackPages: Page[] = [
         "items": [
           {
             "title": "Look before you step in",
-            "text": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company."
+            "text": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician."
           },
           {
             "title": "Stop the water",
-            "text": "If the source is a pipe or appliance, shut off the main water valve, if you can get to it without stepping in water near anything electrical."
+            "text": "If the source is a pipe or appliance, shut off the main water valve, if you can get to it without stepping in water that could be touching anything electrical."
           },
           {
             "title": "Move valuables",
-            "text": "Lift furniture and belongings off the wet floor. Don’t touch wet electronics that are still plugged in."
+            "text": "If you can do it without stepping in water that could be touching anything electrical, lift furniture and belongings off the wet floor. Don’t touch or unplug anything electrical that is wet, or while you are wet."
           },
           {
             "title": "Call us",
@@ -3722,7 +3722,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us and we’ll guide you on the phone while our team heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us and we’ll guide you on the phone while our team heads your way."
           },
           {
             "question": "Do you bill my insurance?",
@@ -5040,7 +5040,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Vienna crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Vienna crew heads your way."
           }
         ]
       },
@@ -5512,7 +5512,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our McLean crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our McLean crew heads your way."
           }
         ]
       },
@@ -5990,7 +5990,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Tysons crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Tysons crew heads your way."
           }
         ]
       },
@@ -6468,7 +6468,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Falls Church crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Falls Church crew heads your way."
           }
         ]
       },
@@ -6946,7 +6946,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Fairfax crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Fairfax crew heads your way."
           }
         ]
       },
@@ -7424,7 +7424,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Reston crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Reston crew heads your way."
           }
         ]
       },
@@ -7902,7 +7902,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Arlington crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Arlington crew heads your way."
           }
         ]
       },
@@ -8380,7 +8380,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Ashburn crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Ashburn crew heads your way."
           }
         ]
       },
@@ -8858,7 +8858,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Leesburg crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Leesburg crew heads your way."
           }
         ]
       },
@@ -9336,7 +9336,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Washington crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Washington crew heads your way."
           }
         ]
       },
@@ -9814,7 +9814,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Bethesda crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Bethesda crew heads your way."
           }
         ]
       },
@@ -10292,7 +10292,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Rockville crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Rockville crew heads your way."
           }
         ]
       },
@@ -10770,7 +10770,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Silver Spring crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Silver Spring crew heads your way."
           }
         ]
       },
@@ -11248,7 +11248,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Frederick crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Frederick crew heads your way."
           }
         ]
       },
@@ -11726,7 +11726,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Winchester crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Winchester crew heads your way."
           }
         ]
       },
@@ -12204,7 +12204,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Fredericksburg crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Fredericksburg crew heads your way."
           }
         ]
       },
@@ -12682,7 +12682,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If water is near outlets, cords, appliances or the panel, stay out of it. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Martinsburg crew heads your way."
+            "answer": "If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it. If you smell gas, leave at once on foot and touch nothing electrical, not even a light switch or a phone. Call 911 from a safe distance outside. Otherwise, turn off the power at the main breaker only if you can get there without stepping in water, and the panel, the floor and your hands are dry. If not, call your electric company or an electrician. If you can do it without stepping in water that could be touching anything electrical, stop the water source and move valuables up off the floor. Don’t touch or unplug anything electrical that is wet, or while you are wet. Then call us — we’ll guide you on the phone while our Martinsburg crew heads your way."
           }
         ]
       },
