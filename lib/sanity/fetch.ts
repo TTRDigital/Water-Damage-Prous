@@ -1,5 +1,6 @@
 import "server-only";
 
+import { withClaimWords } from "@/lib/claim-words";
 import { isPreview } from "@/lib/preview";
 import { apiVersion, dataset, projectId } from "@/sanity/env";
 
@@ -18,6 +19,7 @@ async function previewToken(): Promise<string | undefined> {
  * - Published content comes from the API CDN and is kept for REVALIDATE_SECONDS; the publish webhook
  *   (app/api/revalidate) clears it at once (tag "sanity").
  * - In draft preview the live API is read with SANITY_READ_TOKEN (the CDN only has published content) and nothing is cached.
+ * - The insurance wording is corrected here, as the text comes in (lib/claim-words.ts).
  * - Never throws: returns null on any failure so pages fall back to lib/content.ts defaults and the site keeps working.
  */
 export async function sanityFetch<T>(
@@ -46,7 +48,7 @@ export async function sanityFetch<T>(
       return null;
     }
     const json = (await res.json()) as { result?: T };
-    return json.result ?? null;
+    return withClaimWords(json.result ?? null);
   } catch (error) {
     console.warn("[sanity] fetch failed, using fallbacks", error);
     return null;

@@ -118,7 +118,7 @@ export const PHOTOS: Record<string, JobPhoto> = {
   arrival: { key: "crew-arrival", alt: "Water Damage Pro technician arriving at a home at dusk with drying equipment", w: 1448, h: 966, widths: [480, 640, 800, 1200], caption: "On the way, day or night" },
   extract: { key: "extract-living-room", alt: "Water Damage Pro technician extracting water from a living room floor", w: 1448, h: 1086, widths: [480, 640, 800, 1200], caption: "Extracting standing water" },
   hardwood: { key: "extract-hardwood", alt: "Technician extracting water from a hardwood floor with air movers running", w: 1448, h: 1086, widths: [480, 640, 800, 1200], caption: "Water out, air movers on" },
-  claim: { key: "claim-help", alt: "Water Damage Pro specialist going over a claim with a homeowner at the kitchen table", w: 1448, h: 1086, widths: [480, 640, 800, 1200], caption: "Help with the claim" },
+  claim: { key: "claim-help", alt: "Water Damage Pro specialist going over the estimate with a homeowner at the kitchen table", w: 1448, h: 1086, widths: [480, 640, 800, 1200], caption: "Going over the estimate" },
   team: { key: "team-storefront", alt: "The Water Damage Pro team in uniform in front of their storefront and truck in Vienna, VA", w: 760, h: 760, widths: [480, 640, 760], caption: "Our team in Vienna, VA" },
   fleet: { key: "equipment-warehouse", alt: "Water Damage Pro warehouse stocked with air movers and dehumidifiers ready to go", w: 1200, h: 900, widths: [480, 640, 800, 1200], caption: "Drying equipment, ready to go" },
   hallway: { key: "hallway-drying", alt: "Hallway floor protected with plastic while air movers dry it", w: 1448, h: 1086, widths: [480, 640, 800, 1200], caption: "Drying, with the floor protected" },

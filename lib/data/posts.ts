@@ -949,7 +949,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k007c",
-            "text": " and we’ll walk you through both the cleanup and the claim.",
+            "text": " and we’ll walk you through the cleanup and the records we give you for your claim. Your insurer or agent can tell you what’s covered.",
             "marks": []
           }
         ]
@@ -1611,7 +1611,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k00d5",
-            "text": "Water Damage Pro is IICRC-certified, fully insured, and works with insurance adjusters every day across the DMV. We document the loss the way insurers require and ",
+            "text": "Water Damage Pro is IICRC-certified, fully insured, and answers insurance adjusters’ questions about its estimates. We document the loss the way insurers require and ",
             "marks": []
           },
           {
@@ -1830,7 +1830,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k00f5",
-            "text": " and we’ll walk you through both the cleanup and the claim.",
+            "text": " and we’ll walk you through the cleanup and the records we give you for your claim. Your insurer or agent can tell you what’s covered.",
             "marks": []
           }
         ]
@@ -3745,7 +3745,7 @@ export const fallbackTextPages: TextPage[] = [
           {
             "_type": "span",
             "_key": "k01f6",
-            "text": "Insurance coordination.",
+            "text": "Insurance records and billing.",
             "marks": [
               "strong"
             ]
@@ -3753,7 +3753,7 @@ export const fallbackTextPages: TextPage[] = [
           {
             "_type": "span",
             "_key": "k01f7",
-            "text": " We document the damage thoroughly and work directly with your insurance company to help your claim move forward.",
+            "text": " We document the damage thoroughly, answer your insurance company’s questions about our estimate, and bill them directly.",
             "marks": []
           }
         ]
