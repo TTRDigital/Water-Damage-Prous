@@ -57,7 +57,7 @@ export const fallbackPosts: Post[] = [
           {
             "_type": "span",
             "_key": "k0005",
-            "text": "Clean water from a supply line is handled differently from storm water or sewage, which can carry contaminants and require protective equipment and sanitizing. If the source is sewage or you are unsure, keep people and pets out until it is assessed.",
+            "text": "Clean water from a supply line is handled differently from storm water or sewage, which can carry contaminants and require protective equipment and sanitizing. If the source is sewage or storm water, or you are unsure, keep people and pets out until it is assessed. If water is near outlets, lights, cords, appliances or the panel, or you can’t tell, stay out of it.",
             "marks": []
           }
         ]

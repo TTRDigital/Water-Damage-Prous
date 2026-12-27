@@ -171,6 +171,12 @@ export const SAFER_WORDS: readonly (readonly [old: string, now: string])[] = [
     "do not start removing walls or flooring yourself. Document the damage first. In an older home, have the materials checked for asbestos and lead paint before anyone disturbs them.",
   ],
 
+  // What flooded basement cleanup involves
+  [
+    "If the source is sewage or you are unsure, keep people and pets out until it is assessed.",
+    `If the source is sewage or storm water, or you are unsure, keep people and pets out until it is assessed. ${STAY_OUT}`,
+  ],
+
   // Restoration companies near me
   [
     "If a pipe, appliance or fixture is leaking, turn off the water supply to it or the main shut-off valve.",
