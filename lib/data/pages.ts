@@ -466,7 +466,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up. Then call us — we’ll walk you through the rest on the phone while our team heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll walk you through the rest on the phone while our team heads your way."
           }
         ]
       }
@@ -3622,16 +3622,16 @@ export const fallbackPages: Page[] = [
         "intro": "Only if it’s safe to do so — otherwise leave it to our crew.",
         "items": [
           {
-            "title": "Stop the water",
-            "text": "Shut off the main water supply if the source is a pipe or appliance."
+            "title": "Cut the power",
+            "text": "Only if you can reach the breaker from a dry spot and the panel itself is dry. Never step into water near outlets or appliances."
           },
           {
-            "title": "Cut the power",
-            "text": "Turn off electricity to wet areas — never step into water near outlets."
+            "title": "Stop the water",
+            "text": "If the source is a pipe or appliance, shut off the main water valve, if you can get to it without stepping in that water."
           },
           {
             "title": "Move valuables",
-            "text": "Lift furniture, electronics, and belongings up off the wet floor."
+            "text": "Lift furniture and belongings off the wet floor. Don’t touch wet electronics that are still plugged in."
           },
           {
             "title": "Call us",
@@ -3722,7 +3722,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us and we’ll guide you on the phone while our team heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us and we’ll guide you on the phone while our team heads your way."
           },
           {
             "question": "Do you bill my insurance?",
@@ -5040,7 +5040,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Vienna crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Vienna crew heads your way."
           }
         ]
       },
@@ -5512,7 +5512,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our McLean crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our McLean crew heads your way."
           }
         ]
       },
@@ -5990,7 +5990,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Tysons crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Tysons crew heads your way."
           }
         ]
       },
@@ -6468,7 +6468,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Falls Church crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Falls Church crew heads your way."
           }
         ]
       },
@@ -6946,7 +6946,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Fairfax crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Fairfax crew heads your way."
           }
         ]
       },
@@ -7424,7 +7424,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Reston crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Reston crew heads your way."
           }
         ]
       },
@@ -7902,7 +7902,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Arlington crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Arlington crew heads your way."
           }
         ]
       },
@@ -8380,7 +8380,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Ashburn crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Ashburn crew heads your way."
           }
         ]
       },
@@ -8858,7 +8858,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Leesburg crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Leesburg crew heads your way."
           }
         ]
       },
@@ -9336,7 +9336,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Washington crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Washington crew heads your way."
           }
         ]
       },
@@ -9814,7 +9814,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Bethesda crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Bethesda crew heads your way."
           }
         ]
       },
@@ -10292,7 +10292,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Rockville crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Rockville crew heads your way."
           }
         ]
       },
@@ -10770,7 +10770,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Silver Spring crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Silver Spring crew heads your way."
           }
         ]
       },
@@ -11248,7 +11248,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Frederick crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Frederick crew heads your way."
           }
         ]
       },
@@ -11726,7 +11726,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Winchester crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Winchester crew heads your way."
           }
         ]
       },
@@ -12204,7 +12204,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Fredericksburg crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Fredericksburg crew heads your way."
           }
         ]
       },
@@ -12682,7 +12682,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What should I do right now, before you arrive?",
-            "answer": "If it’s safe: stop the water source, turn off electricity to affected areas, and move valuables up off the floor. Then call us — we’ll guide you on the phone while our Martinsburg crew heads your way."
+            "answer": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company. If it’s safe, stop the water source and move valuables up off the floor. Don’t touch wet electronics that are still plugged in. Then call us — we’ll guide you on the phone while our Martinsburg crew heads your way."
           }
         ]
       },

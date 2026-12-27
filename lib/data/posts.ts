@@ -348,8 +348,8 @@ export const fallbackPosts: Post[] = [
         "children": [
           {
             "_type": "span",
-            "_key": "k002c",
-            "text": "Minute 0–10: Stop the water",
+            "_key": "k0900",
+            "text": "Minute 0–10: Check for electrical danger, then stop the water",
             "marks": []
           }
         ]
@@ -357,6 +357,20 @@ export const fallbackPosts: Post[] = [
       {
         "_type": "block",
         "_key": "k0032",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0901",
+            "text": "Look before you step in. If water is near outlets, cords, appliances or the electrical panel, stay out of it. Turn off the power first, but only if you can reach the main breaker from a dry spot and the panel itself is dry. If you can’t, call an electrician or your electric company. If water is getting into outlets or the panel, call the fire department.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0902",
         "style": "normal",
         "markDefs": [
           {
@@ -368,13 +382,13 @@ export const fallbackPosts: Post[] = [
         "children": [
           {
             "_type": "span",
-            "_key": "k002e",
-            "text": "Shut off the ",
+            "_key": "k0903",
+            "text": "Then shut off the ",
             "marks": []
           },
           {
             "_type": "span",
-            "_key": "k0030",
+            "_key": "k0904",
             "text": "main water valve",
             "marks": [
               "k002f"
@@ -382,8 +396,8 @@ export const fallbackPosts: Post[] = [
           },
           {
             "_type": "span",
-            "_key": "k0031",
-            "text": " — usually near where the line enters the house, in the basement or utility room. If the burst is at a single fixture and you know its local shut-off, use that instead. Then turn off electricity to any area where water is near outlets, appliances, or the panel. If water is coming through a ceiling, do not stand under a bulging section.",
+            "_key": "k0905",
+            "text": ", if you can get to it without stepping in that water. If no water is near anything electrical, go straight to the valve. It is usually near where the line enters the house, in the basement or utility room. If the burst is at a single fixture and you know its local shut-off, use that instead. If water is coming through a ceiling, do not stand under a bulging section.",
             "marks": []
           }
         ]
@@ -410,8 +424,8 @@ export const fallbackPosts: Post[] = [
         "children": [
           {
             "_type": "span",
-            "_key": "k0035",
-            "text": "Move electronics, documents, photographs, and upholstered furniture out of the wet area or up onto blocks. Pull back wet rugs and padding if you can do it safely — soaked padding holds water against the floor. Photograph everything before you move it: those photos are part of your insurance record.",
+            "_key": "k0906",
+            "text": "Stay out of water that is near anything electrical. Don’t touch wet electronics that are still plugged in. Where it’s safe, move documents, photographs, dry electronics, and upholstered furniture out of the wet area or up onto blocks. Pull back wet rugs and padding if you can do it safely — soaked padding holds water against the floor. Photograph everything before you move it: those photos are part of your insurance record.",
             "marks": []
           }
         ]
@@ -438,8 +452,22 @@ export const fallbackPosts: Post[] = [
         "children": [
           {
             "_type": "span",
-            "_key": "k0039",
-            "text": "Towels and a wet/dry vacuum help with shallow water, but skip three things: a household vacuum on standing water (electrical hazard), space heaters aimed at wet walls (they dry the surface and trap moisture inside), and bleach on suspected mold (it does not fix a moisture problem). Open interior doors and run fans toward — not into — wet rooms if it is safe.",
+            "_key": "k0907",
+            "text": "If water reached outlets, cords, appliances or the panel, leave the power off until an electrician has checked it. Don’t restart a furnace, water heater or other appliance that got wet until a professional has checked it.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0908",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0909",
+            "text": "If everything electrical stayed dry, towels and a wet/dry vacuum help with shallow water. Never use a plug-in vacuum, fan or dehumidifier while standing in water. And skip three things: a household vacuum on standing water (electrical hazard), space heaters aimed at wet walls (they dry the surface and trap moisture inside), and bleach on suspected mold (it does not fix a moisture problem). Open interior doors and run fans toward — not into — wet rooms if it is safe.",
             "marks": []
           }
         ]
@@ -2026,13 +2054,27 @@ export const fallbackPosts: Post[] = [
         "children": [
           {
             "_type": "span",
-            "_key": "k010d",
-            "text": "Before you step into the water, stop. If the water is anywhere near outlets, the electrical panel, or plugged-in appliances, ",
+            "_key": "k090a",
+            "text": "If you smell gas, leave right away. Don’t touch light switches, the breaker or anything electrical, and don’t use your phone until you’re a safe distance outside. Then call 911 and your gas company.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k090b",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k090c",
+            "text": "Before you step into the water, stop and look. If the water is anywhere near outlets, the electrical panel, or plugged-in appliances, ",
             "marks": []
           },
           {
             "_type": "span",
-            "_key": "k010e",
+            "_key": "k090d",
             "text": "do not enter the basement.",
             "marks": [
               "strong"
@@ -2040,8 +2082,8 @@ export const fallbackPosts: Post[] = [
           },
           {
             "_type": "span",
-            "_key": "k010f",
-            "text": " Water conducts electricity, and a charged puddle can be fatal. If you can safely reach your main breaker from a dry location, shut off power to the basement. If you can’t reach it without standing in water, call an electrician or your utility. Never risk it. If the flooding is severe or you smell gas, leave the house and call for help from outside.",
+            "_key": "k090e",
+            "text": " Water conducts electricity, and a charged puddle can be fatal. If you can safely reach your main breaker from a dry location, and the panel itself is dry, shut off power to the basement. If you can’t, call an electrician or your electric company. Never risk it. If the flooding is severe, leave the house and call for help from outside.",
             "marks": []
           }
         ]
@@ -2074,13 +2116,13 @@ export const fallbackPosts: Post[] = [
         "children": [
           {
             "_type": "span",
-            "_key": "k0113",
+            "_key": "k090f",
             "text": "Water in a basement usually comes from one of three places: a ",
             "marks": []
           },
           {
             "_type": "span",
-            "_key": "k0114",
+            "_key": "k0910",
             "text": "failed sump pump or heavy groundwater",
             "marks": [
               "strong"
@@ -2088,13 +2130,13 @@ export const fallbackPosts: Post[] = [
           },
           {
             "_type": "span",
-            "_key": "k0115",
+            "_key": "k0911",
             "text": " during a storm, a ",
             "marks": []
           },
           {
             "_type": "span",
-            "_key": "k0116",
+            "_key": "k0912",
             "text": "burst or leaking pipe or water heater",
             "marks": [
               "strong"
@@ -2102,13 +2144,13 @@ export const fallbackPosts: Post[] = [
           },
           {
             "_type": "span",
-            "_key": "k0117",
+            "_key": "k0913",
             "text": ", or a ",
             "marks": []
           },
           {
             "_type": "span",
-            "_key": "k0118",
+            "_key": "k0914",
             "text": "sewer backup",
             "marks": [
               "strong"
@@ -2116,13 +2158,13 @@ export const fallbackPosts: Post[] = [
           },
           {
             "_type": "span",
-            "_key": "k0119",
-            "text": ". If it’s a plumbing leak, shut off your water at the main valve. If it’s a ",
+            "_key": "k0915",
+            "text": ". If it’s a plumbing leak, shut off your water at the main valve, if you can get to it without stepping in water near anything electrical. If it’s a ",
             "marks": []
           },
           {
             "_type": "span",
-            "_key": "k011b",
+            "_key": "k0916",
             "text": "sewage backup",
             "marks": [
               "k011a"
@@ -2130,13 +2172,13 @@ export const fallbackPosts: Post[] = [
           },
           {
             "_type": "span",
-            "_key": "k011c",
+            "_key": "k0917",
             "text": " (you’ll know from the smell and dark, dirty water), keep everyone away. That’s ",
             "marks": []
           },
           {
             "_type": "span",
-            "_key": "k011d",
+            "_key": "k0918",
             "text": "Category 3 “black water”",
             "marks": [
               "strong"
@@ -2144,8 +2186,36 @@ export const fallbackPosts: Post[] = [
           },
           {
             "_type": "span",
-            "_key": "k011e",
-            "text": ", a health hazard that needs professional handling. If it’s storm groundwater, there’s no valve to close; your priority shifts straight to extraction.",
+            "_key": "k0919",
+            "text": ", a health hazard that needs professional handling.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k091a",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k091b",
+            "text": "If it’s storm groundwater, there’s no valve to close. Don’t rush to pump out a deep basement: emptying it too fast can make the walls or floor collapse. Wait until water no longer covers the ground outside, and have a professional pump it out in stages, about a foot at first, checking the next day whether it has come back.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k091c",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k091d",
+            "text": "Never run a gasoline pump or generator in the house, basement or garage, or within 20 feet of a door, window or vent: the carbon monoxide can kill.",
             "marks": []
           }
         ]
@@ -2220,13 +2290,13 @@ export const fallbackPosts: Post[] = [
         "children": [
           {
             "_type": "span",
-            "_key": "k0128",
-            "text": "If the water is shallow and clean (from rain or a supply line, not sewage), you can begin moving undamaged items upstairs and pulling out what’s salvageable. For small amounts, a wet/dry shop vac and towels help. But standing water more than an inch or two, or water that’s been sitting for hours, is beyond DIY. It has already wicked into drywall, subfloor, and framing where you can’t see it, and that hidden moisture is what causes mold and rot later. That’s when you need ",
+            "_key": "k091e",
+            "text": "If the water is shallow, came from a clean supply line, and is nowhere near anything electrical (or the power to the basement is off), you can begin moving undamaged items upstairs and pulling out what’s salvageable. For small amounts, towels help. A wet/dry shop vac does too, but only if the water never reached outlets, cords, appliances or the panel, and never while you’re standing in water. But standing water more than an inch or two, or water that’s been sitting for hours, is beyond DIY. It has already wicked into drywall, subfloor, and framing where you can’t see it, and that hidden moisture is what causes mold and rot later. At that point you need ",
             "marks": []
           },
           {
             "_type": "span",
-            "_key": "k012a",
+            "_key": "k091f",
             "text": "professional water extraction",
             "marks": [
               "k0129"
@@ -2234,8 +2304,36 @@ export const fallbackPosts: Post[] = [
           },
           {
             "_type": "span",
-            "_key": "k012b",
+            "_key": "k0920",
             "text": ".",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0921",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0922",
+            "text": "Stay out of storm water that ran in from outside: it can carry sewage and chemicals. If you must go in, first be sure the power to the basement is off. Then wear rubber boots, rubber gloves and goggles, and keep the water off any cuts.",
+            "marks": []
+          }
+        ]
+      },
+      {
+        "_type": "block",
+        "_key": "k0923",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0924",
+            "text": "If water reached outlets, cords, appliances or the panel, leave the power off until an electrician has checked it. Don’t restart a furnace, water heater or other appliance that got wet until a professional has checked it.",
             "marks": []
           }
         ]
@@ -2600,8 +2698,8 @@ export const fallbackPosts: Post[] = [
         "children": [
           {
             "_type": "span",
-            "_key": "k015e",
-            "text": "For a small amount of clean water, you can remove items, extract with a wet/dry vac, and run fans and a dehumidifier. But anything more than an inch, water that’s been sitting, or any sewage backup needs professional extraction. The moisture you can’t see in the walls and subfloor is what causes long-term damage.",
+            "_key": "k0925",
+            "text": "Do it yourself only if it’s a small amount from a clean supply line that never reached outlets, cords, appliances or the panel. Then you can remove items, extract with a wet/dry vac, and run fans and a dehumidifier, but never while standing in water. If water reached anything electrical, leave the power off until an electrician has checked it. Storm water that ran in from outside, anything more than an inch, water that’s been sitting, or any sewage backup needs professional extraction. The moisture you can’t see in the walls and subfloor is what causes long-term damage.",
             "marks": []
           }
         ]
@@ -2823,13 +2921,13 @@ export const fallbackPosts: Post[] = [
         "children": [
           {
             "_type": "span",
-            "_key": "k017a",
+            "_key": "k0926",
             "text": "The ground around your house should slope ",
             "marks": []
           },
           {
             "_type": "span",
-            "_key": "k017b",
+            "_key": "k0927",
             "text": "away",
             "marks": [
               "em"
@@ -2837,13 +2935,13 @@ export const fallbackPosts: Post[] = [
           },
           {
             "_type": "span",
-            "_key": "k017c",
+            "_key": "k0928",
             "text": " from the foundation. Over time, soil settles and creates a slope ",
             "marks": []
           },
           {
             "_type": "span",
-            "_key": "k017d",
+            "_key": "k0929",
             "text": "toward",
             "marks": [
               "em"
@@ -2851,13 +2949,13 @@ export const fallbackPosts: Post[] = [
           },
           {
             "_type": "span",
-            "_key": "k017e",
+            "_key": "k092a",
             "text": " the house, funneling rainwater straight down against the walls where it seeps in. ",
             "marks": []
           },
           {
             "_type": "span",
-            "_key": "k017f",
+            "_key": "k092b",
             "text": "Fix:",
             "marks": [
               "strong"
@@ -2865,8 +2963,8 @@ export const fallbackPosts: Post[] = [
           },
           {
             "_type": "span",
-            "_key": "k0180",
-            "text": " re-grade so the ground drops about six inches over the first ten feet away from the foundation.",
+            "_key": "k092c",
+            "text": " re-grade so the ground drops about six inches over the first ten feet from the foundation. Before any digging, contact 811 so buried lines can be marked: at least three working days ahead in Virginia and Maryland, and four in DC.",
             "marks": []
           }
         ]
@@ -3213,8 +3311,8 @@ export const fallbackPosts: Post[] = [
         "children": [
           {
             "_type": "span",
-            "_key": "k01b1",
-            "text": "Re-grade soil to slope away from the house",
+            "_key": "k092d",
+            "text": "Contact 811, then re-grade the soil to slope away from the house",
             "marks": []
           }
         ],
@@ -3822,8 +3920,24 @@ export const fallbackTextPages: TextPage[] = [
         "children": [
           {
             "_type": "span",
-            "_key": "k0201",
-            "text": "If it’s safe, shut off the water at the main valve and turn off electricity to affected areas.",
+            "_key": "k092e",
+            "text": "Stay out of water near outlets, cords or appliances. Turn off the power only if you can reach the breaker from a dry spot and the panel itself is dry; if not, call an electrician or your electric company.",
+            "marks": []
+          }
+        ],
+        "listItem": "number",
+        "level": 1
+      },
+      {
+        "_type": "block",
+        "_key": "k092f",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "_key": "k0930",
+            "text": "Shut off the water at the main valve, if you can get to it without stepping in that water.",
             "marks": []
           }
         ],
@@ -3838,8 +3952,8 @@ export const fallbackTextPages: TextPage[] = [
         "children": [
           {
             "_type": "span",
-            "_key": "k0203",
-            "text": "Move valuables, electronics, and furniture out of the water’s path.",
+            "_key": "k0931",
+            "text": "If it’s safe, move valuables and furniture out of the water’s path. Don’t touch wet electronics that are still plugged in.",
             "marks": []
           }
         ],
