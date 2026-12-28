@@ -9,6 +9,9 @@ import { Photo } from "@/components/ui/Photo";
 
 /** Category archives (/category/<slug>/), as on the old site (its other template): title, photo and excerpt of each post. */
 
+/** The page the "Guides" menu opens (lib/nav.ts). It lists every article, whatever its category, so a new one never goes missing. */
+const GUIDES = "water-damage-guides";
+
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
@@ -26,7 +29,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
   const [cats, posts] = await Promise.all([getCategories(), getPosts()]);
   const cat = cats.find((c) => c.slug === slug);
   if (!cat) notFound();
-  const list = posts.filter((p) => p.category === slug);
+  const list = posts.filter((p) => p.category === slug || (slug === GUIDES && !p.seo.noIndex));
   return (
     <LegacyShell bodyClass={`archive category category-${slug}${cat.wpId ? ` category-${cat.wpId}` : ""}`}>
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: cat.title, path: `/category/${slug}/` }])} />
