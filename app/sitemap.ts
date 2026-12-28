@@ -3,7 +3,9 @@ import { getCategories, getContentPages, getPages, getPosts, getTextPages } from
 import { absoluteUrl } from "@/lib/site";
 import { legalPages } from "@/lib/data/legal";
 
-export const revalidate = 300;
+// Written at each visit: as a stored file, sites like this one kept serving the list made at deploy time on Vercel, so
+// pages published later were missing from it. The content itself is still kept for 5 minutes (lib/sanity/fetch.ts).
+export const dynamic = "force-dynamic";
 
 /** Every indexable page. */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
