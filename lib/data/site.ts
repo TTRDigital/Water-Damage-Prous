@@ -70,9 +70,7 @@ export const fallbackSettings: SiteSettings = {
           { label: "Bethesda", href: "/bethesda/" },
           { label: "Rockville", href: "/rockville/" },
           { label: "Frederick", href: "/frederick/" },
-          { label: "Winchester", href: "/winchester/" },
           { label: "Fredericksburg", href: "/fredericksburg/" },
-          { label: "Martinsburg", href: "/martinsburg/" },
         ],
       },
     ],
@@ -106,11 +104,13 @@ export const fallbackSettings: SiteSettings = {
     "Rockville MD",
     "Silver Spring MD",
     "Frederick MD",
-    "Winchester VA",
     "Fredericksburg VA",
-    "Martinsburg WV",
   ],
 };
+
+/** The service area (the client, Dec 23; TTR-3973: "We do not serve West Virginia"): VA, DC and MD only. Winchester and Martinsburg come off every list
+ *  (the footer, the menu, the schema's areaServed), even while the CMS still holds them, like REMOVED_CONTACTS below. Their own pages stay where they are. */
+export const NOT_SERVED = { state: "WV", paths: ["/winchester/", "/martinsburg/"], names: ["Winchester", "Martinsburg"] };
 
 /** Addresses Kia asked to take off the website (Dec 14, TTR-4005). Any contact card showing one is left out, even while the CMS still holds it. */
 export const REMOVED_CONTACTS = ["waterdamageprous@gmail.com"];
