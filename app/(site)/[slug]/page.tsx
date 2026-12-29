@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
-import { getCategories, getContentPages, getPages, getPosts, getTextPages, usesNewDesign } from "@/lib/content";
+import { getCategories, getContentPages, getPageAddition, getPages, getPosts, getTextPages, usesNewDesign } from "@/lib/content";
+import { applyAdditionToBody } from "@/lib/page-addition";
 import { pageMetadata } from "@/lib/seo";
 import { articleSchema, breadcrumbSchema, faqSchema, postFaqs } from "@/lib/schema";
 import { SectionPage, pageImage } from "@/components/pages/SectionPage";
@@ -83,7 +84,8 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
   if (r.kind === "content") return <ContentPageView page={r.content} />;
 
   if (r.kind === "post") {
-    const { post } = r;
+    // A published TTR OS page addition for this address (TTR-6092): its H1, opening words and sections, on either post template.
+    const post = applyAdditionToBody(r.post, await getPageAddition(`/${slug}/`));
     const categories = await getCategories();
     const cat = categories.find((c) => c.slug === post.category);
     // A post TTR OS made, or an old one TTR OS marked (ttrDesign "v2"), uses the new-page design; the old site's other posts keep the old post template.
@@ -115,7 +117,7 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
     );
   }
 
-  const { text } = r;
+  const text = applyAdditionToBody(r.text, await getPageAddition(`/${slug}/`));   // the same for the old site's text page (TTR-6092)
   return (
     <LegacyShell path={`/${text.slug}/`} bodyClass={`wp-singular page-template-default page${text.wpId ? ` page-id-${text.wpId}` : ""}`}>
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: text.title, path: `/${text.slug}/` }])} />
