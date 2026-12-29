@@ -21,16 +21,17 @@ const THEME = "wp-custom-logo wp-embed-responsive wp-theme-hello-elementor jkit-
  * ElementsKit header and Elementor footer exactly as the old site printed them (lib/data/legacy.ts),
  * on the old site's own stylesheets (public/legacy/legacy.css), with the redesign over them
  * (public/legacy/theme.css). The phone call bar is added for phones.
- * `bodyClass`: the old page's own body classes, here on the wrapper.
+ * `bodyClass`: the old page's own body classes, here on the wrapper. `path`: the page's address, for its
+ * structured data from seo/overrides.json (components/ui/JsonLd.tsx).
  */
-export async function LegacyShell({ bodyClass, children }: { bodyClass: string; children: ReactNode }) {
+export async function LegacyShell({ bodyClass, path, children }: { bodyClass: string; path?: string; children: ReactNode }) {
   const settings = await getSiteSettings();
   const { class: footerClass, ...footerAttrs } = legacyFooter.attrs;
   return (
     <div className={`${bodyClass} ${THEME} wdp-legacy`}>
       <LegacyStylesheet href={legacyStylesheet} />
       <LegacyStylesheet href={themeStylesheet} />
-      <JsonLd data={businessSchema(settings)} />
+      <JsonLd data={businessSchema(settings)} path={path} />
       <a className="skip-link screen-reader-text" href="#content">
         Skip to content
       </a>

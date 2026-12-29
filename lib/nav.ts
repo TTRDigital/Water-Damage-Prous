@@ -1,5 +1,6 @@
 import type { Link, NavGroup, NavItem, SiteSettings } from "@/lib/types";
 import { getContentPages, getPages, getPosts } from "@/lib/content";
+import { NOT_SERVED } from "@/lib/data/site";
 
 /**
  * The header menu with its dropdowns, built from the site's own pages so a new page shows up by itself:
@@ -10,7 +11,6 @@ import { getContentPages, getPages, getPosts } from "@/lib/content";
 const STATES: [string, RegExp][] = [
   ["Virginia", /, VA$/],
   ["DC & Maryland", /, (DC|MD)$/],
-  ["West Virginia", /, WV$/],
 ];
 
 export async function getNav(settings: SiteSettings): Promise<NavItem[]> {
@@ -20,7 +20,8 @@ export async function getNav(settings: SiteSettings): Promise<NavItem[]> {
   const services: NavGroup[] = [{ links: live(pages.filter((p) => p.kind === "service")).map((p) => ({ label: p.name, href: `/${p.slug}/` })) }];
 
   // The city pages, plus the old site's Alexandria page (its own template, listed in the footer).
-  const cities: Link[] = live(pages.filter((p) => p.kind === "location")).map((p) => ({ label: p.name, href: `/${p.slug}/` }));
+  // Not Winchester or Martinsburg: the client doesn't serve West Virginia (Dec 23; TTR-3973). Their pages stay; they're just not listed.
+  const cities: Link[] = live(pages.filter((p) => p.kind === "location")).map((p) => ({ label: p.name, href: `/${p.slug}/` })).filter((c) => !NOT_SERVED.paths.includes(c.href));
   const alexandria = settings.footer.columns.flatMap((c) => c.links).find((l) => l.href === "/water-damage-restoration-alexandria-va/");
   if (alexandria && !cities.some((c) => c.href === alexandria.href)) cities.push({ label: "Alexandria, VA", href: alexandria.href });
   const locations: NavGroup[] = STATES.map(([heading, re]) => ({ heading, links: cities.filter((c) => re.test(c.label)) })).filter((g) => g.links.length);

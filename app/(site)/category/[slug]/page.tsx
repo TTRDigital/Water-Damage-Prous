@@ -28,7 +28,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
   if (!cat) notFound();
   const list = posts.filter((p) => p.category === slug);
   return (
-    <LegacyShell bodyClass={`archive category category-${slug}${cat.wpId ? ` category-${cat.wpId}` : ""}`}>
+    <LegacyShell path={`/category/${slug}/`} bodyClass={`archive category category-${slug}${cat.wpId ? ` category-${cat.wpId}` : ""}`}>
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: cat.title, path: `/category/${slug}/` }])} />
       <main id="content" className="site-main">
         <div className="page-header">
