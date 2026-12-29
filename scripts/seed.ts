@@ -137,7 +137,6 @@ async function build() {
     tagline: s.tagline,
     phone: s.phone,
     phoneHref: s.phoneHref,
-    email: s.email,
     street: s.street,
     city: s.city,
     region: s.region,

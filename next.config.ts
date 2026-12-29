@@ -40,7 +40,18 @@ const nextConfig: NextConfig = {
     ];
   },
   async redirects() {
-    return [...movedPages, ...footerLinks].map(([from, to]) => ({ source: `/${from}`, destination: to, statusCode: 301 }));
+    return [
+      // The project's own vercel.app address sends visitors to the domain (TTR OS self-audit, duplicate_hosts; TTR-5679). Kept on it:
+      // signed draft previews (the draft mode cookie), the API, the Studio, the build files and the Sanity image path.
+      {
+        source: "/:path((?!api/|cms|_next/|sanity-cdn/).*)",
+        has: [{ type: "host" as const, value: "water-damage-prous.vercel.app" }],
+        missing: [{ type: "cookie" as const, key: "__prerender_bypass" }],
+        destination: "https://waterdamageprous.com/:path",
+        statusCode: 308 as const,
+      },
+      ...[...movedPages, ...footerLinks].map(([from, to]) => ({ source: `/${from}`, destination: to, statusCode: 301 as const })),
+    ];
   },
   async headers() {
     return [

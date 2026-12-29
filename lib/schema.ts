@@ -18,7 +18,6 @@ export function businessSchema(s: SiteSettings) {
     name: s.name,
     url: absoluteUrl("/"),
     telephone: s.phoneHref.replace(/^tel:/, ""),
-    email: s.email,
     image: absoluteUrl("/images/uploads/2026/07/hero-flood-1448.jpg"),
     logo: absoluteUrl(s.logoFull.src),
     address: { "@type": "PostalAddress", streetAddress: s.street, addressLocality: s.city, addressRegion: s.region, postalCode: s.postalCode, addressCountry: "US" },

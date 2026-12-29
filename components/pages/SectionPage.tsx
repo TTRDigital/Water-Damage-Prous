@@ -19,7 +19,7 @@ export async function SectionPage({ page: own, addition }: { page: Page; additio
   const crumbs = pageBreadcrumbs(page);
   const sections = await withReviews(page);
   return (
-    <SiteShell onHome={page.slug === ""} footerLinkLabels={page.footerLinkLabels}>
+    <SiteShell path={page.slug ? `/${page.slug}/` : "/"} onHome={page.slug === ""} footerLinkLabels={page.footerLinkLabels}>
       {crumbs ? <JsonLd data={breadcrumbSchema(crumbs)} /> : null}
       {faqs.length ? <JsonLd data={faqSchema(faqs)} /> : null}
       <Sections sections={sections} settings={settings} trackPage={page.slug || "home"} />

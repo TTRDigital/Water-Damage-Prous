@@ -7,7 +7,6 @@ export const fallbackSettings: SiteSettings = {
   tagline: "FAST · LOCAL · TRUSTED",
   phone: "(571) 210-2498",
   phoneHref: "tel:+15712102498",
-  email: "waterdamageprous@gmail.com",
   street: "8858 Glenridge Ct",
   city: "Vienna",
   region: "VA",
@@ -16,8 +15,8 @@ export const fallbackSettings: SiteSettings = {
   latitude: 38.9012,
   longitude: -77.2653,
   hoursText: "Open 24/7 · 365 days",
-  // The header and footer logo had empty alt text (the link has an aria-label / the name follows).
-  logo: { src: "/images/uploads/2026/07/logo-icon.png", alt: "", width: 123, height: 120 },
+  // The header and footer logo icon: TTR OS's alt text check counts an empty alt as missing on every page (TTR-5679), so it says what it is, like logoFull.
+  logo: { src: "/images/uploads/2026/07/logo-icon.png", alt: "Water Damage Pro logo", width: 123, height: 120 },
   logoFull: { src: "/images/uploads/2025/04/Asset-13-1-removebg-preview.png", alt: "Water Damage Pro logo", width: 195, height: 222 },
   menu: [
     { label: "Services", href: "/#services" },
@@ -71,9 +70,7 @@ export const fallbackSettings: SiteSettings = {
           { label: "Bethesda", href: "/bethesda/" },
           { label: "Rockville", href: "/rockville/" },
           { label: "Frederick", href: "/frederick/" },
-          { label: "Winchester", href: "/winchester/" },
           { label: "Fredericksburg", href: "/fredericksburg/" },
-          { label: "Martinsburg", href: "/martinsburg/" },
         ],
       },
     ],
@@ -107,8 +104,13 @@ export const fallbackSettings: SiteSettings = {
     "Rockville MD",
     "Silver Spring MD",
     "Frederick MD",
-    "Winchester VA",
     "Fredericksburg VA",
-    "Martinsburg WV",
   ],
 };
+
+/** The service area (the client, Dec 23; TTR-3973: "We do not serve West Virginia"): VA, DC and MD only. Winchester and Martinsburg come off every list
+ *  (the footer, the menu, the schema's areaServed), even while the CMS still holds them, like REMOVED_CONTACTS below. Their own pages stay where they are. */
+export const NOT_SERVED = { state: "WV", paths: ["/winchester/", "/martinsburg/"], names: ["Winchester", "Martinsburg"] };
+
+/** Addresses Kia asked to take off the website (Dec 14, TTR-4005). Any contact card showing one is left out, even while the CMS still holds it. */
+export const REMOVED_CONTACTS = ["waterdamageprous@gmail.com"];

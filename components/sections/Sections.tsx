@@ -1,3 +1,4 @@
+import { REMOVED_CONTACTS } from "@/lib/data/site";
 import { Fragment, type CSSProperties, type ReactNode } from "react";
 import type {
   AdditionSection,
@@ -231,7 +232,7 @@ function Benefits({ s }: { s: BenefitsSection }) {
             <div className="wdp-benefit__pic" aria-hidden="true">
               {/* Speed: put in once the page has loaded, like the service cards' photos (the box is square by CSS). */}
               <noscript data-later="">
-                <Photo img={{ ...pics[i], alt: "" }} sizes="250px" />
+                <Photo img={pics[i]} sizes="250px" />
               </noscript>
               <span className="wdp-benefit__ico">
                 <Icon name={it.icon} />
@@ -280,7 +281,7 @@ function Help({ s, ctx }: { s: HelpSection; ctx: Ctx }) {
     <section className="wdp-help" id={s.anchor ?? "help"} aria-labelledby="wdp-help-heading">
       {/* The crew arriving at night: "we respond fast, day or night". */}
       <div className="wdp-help__media" aria-hidden="true">
-        <Photo img={photo("night-van", { sizes: "(max-width:900px) 100vw, 60vw", alt: "" })} sizes="60vw" />
+        <Photo img={photo("night-van", { sizes: "(max-width:900px) 100vw, 60vw" })} sizes="60vw" />
       </div>
       <div className="wdp-container wdp-help__grid">
         <div>
@@ -480,7 +481,7 @@ function Steps({ s, ctx }: { s: StepsSection; ctx: Ctx }) {
             {s.items.map((it, i) => (
               <div key={i} className="wdp-step" data-i={i}>
                 <div className="wdp-step__thumb" aria-hidden="true">
-                  <Photo img={photo(keys[i], { sizes: "84px", alt: "" })} sizes="84px" />
+                  <Photo img={photo(keys[i], { sizes: "84px" })} sizes="84px" />
                 </div>
                 <div className="wdp-step__n">{i + 1}</div>
                 <div className="wdp-step__body">
@@ -493,7 +494,7 @@ function Steps({ s, ctx }: { s: StepsSection; ctx: Ctx }) {
           <div className="wdp-flow__stage" aria-hidden="true">
             {pics.map((p, i) => (
               <div key={i} className="wdp-flow__pic" data-i={i} data-active={i === 0 ? "true" : "false"}>
-                <Photo img={{ ...p, alt: "" }} sizes="44vw" />
+                <Photo img={p} sizes="44vw" />
               </div>
             ))}
           </div>
@@ -510,7 +511,7 @@ function ContactMethods({ s, ctx }: { s: ContactMethodsSection; ctx: Ctx }) {
       <div className="wdp-container">
         <Head s={s} id={id} />
         <div className="wdp-cmethods">
-          {s.items.map((it, i) => (
+          {s.items.filter((it) => !REMOVED_CONTACTS.some((x) => `${it.href ?? ""} ${it.value}`.toLowerCase().includes(x))).map((it, i) => (
             <div key={i} className="wdp-cmethod">
               <span className="wdp-cmethod__ico" aria-hidden="true">
                 <Icon name={it.icon} />
