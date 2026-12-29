@@ -68,7 +68,7 @@ A page made in Sanity whose address changes later: add old → new to `lib/renam
 
 ## Hosting on SiteGround
 
-`npm run build` writes the whole site to `out/`: HTML pages, `_next/` scripts, `images/uploads/` (the old media library files), `legacy/` (the old template's stylesheet and icon fonts), `api/lead.php` and `.htaccess`. `.github/workflows/deploy-siteground.yml` runs lint, typecheck and the build on every push to this branch or `main`, when Sanity publishes and from Actions > "Deploy to SiteGround" > Run workflow, and uploads over FTPS into `./public_html/` (only changed files). Until the FTP secrets exist it only builds (the site zip is kept as a run artifact for 14 days).
+`npm run build` writes the whole site to `out/`: HTML pages, `_next/` scripts, `images/uploads/` (the old media library files), `legacy/` (the old template's stylesheet and icon fonts), `api/lead.php` and `.htaccess`. The site is served by Vercel, which builds every push. The old SiteGround upload job (`.github/workflows/deploy-siteground.yml`) was removed on Dec 28, 2026 (TTR-5679); it is in the git history if it is ever needed again.
 
 | Secret | Value |
 |---|---|
