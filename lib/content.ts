@@ -4,6 +4,7 @@ import { sanityFetch } from "@/lib/sanity/fetch";
 import { clean, merge } from "@/lib/merge";
 import { fillMissingAlt } from "@/lib/seo-overrides";
 import { withFinalHrefs } from "@/lib/links";
+import { servedOnly } from "@/lib/service-area";
 import { fallbackSettings } from "@/lib/data/site";
 import { fallbackPages } from "@/lib/data/pages";
 import { fallbackCategories, fallbackPosts, fallbackTextPages } from "@/lib/data/posts";
@@ -115,7 +116,7 @@ export const getSiteSettings = cache(async (): Promise<SiteSettings> => {
     {},
     ["siteSettings"],
   );
-  return fillMissingAlt(withFinalHrefs(merge(fallbackSettings, localize(cms, fallbackSettings))));
+  return servedOnly(fillMissingAlt(withFinalHrefs(merge(fallbackSettings, localize(cms, fallbackSettings)))));
 });
 
 /* ---------- Section pages (home, about, contact, services, service areas) ---------- */

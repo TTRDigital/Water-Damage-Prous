@@ -78,7 +78,7 @@ export const fallbackPages: Page[] = [
         ],
         "eyebrow": "⚡ 24/7 Emergency · IICRC Certified",
         "heading": "Water damage?\nWe’ll be there *fast.*",
-        "lead": "Emergency water, fire & storm damage restoration across Northern Virginia, DC, Maryland & WV — and we bill your insurance directly.",
+        "lead": "Emergency water, fire & storm damage restoration across Northern Virginia, DC & Maryland — and we bill your insurance directly.",
         "buttons": [
           {
             "label": "Call (571) 210-2498",
@@ -404,7 +404,7 @@ export const fallbackPages: Page[] = [
         "anchor": "locations",
         "kicker": "Where We Work",
         "heading": "Click your city.",
-        "lead": "Based in Vienna and on-site fast across VA, DC, MD & the WV Panhandle — 40+ cities. Tap a city to see it on the map.",
+        "lead": "Based in Vienna and on-site fast across VA, DC & MD. Tap a city to see it on the map.",
         "groups": [
           {
             "label": "Northern Virginia",
@@ -422,16 +422,14 @@ export const fallbackPages: Page[] = [
             ]
           },
           {
-            "label": "DC · Maryland · WV Panhandle",
+            "label": "DC · Maryland",
             "cities": [
               "Washington DC",
               "Bethesda",
               "Rockville",
               "Silver Spring",
               "Frederick",
-              "Winchester",
-              "Fredericksburg",
-              "Martinsburg"
+              "Fredericksburg"
             ]
           }
         ],
@@ -715,7 +713,7 @@ export const fallbackPages: Page[] = [
         "_type": "cities",
         "kicker": "Where We Work",
         "heading": "Proudly serving the DMV.",
-        "intro": "Based in Vienna — on-site fast across 40+ cities:",
+        "intro": "Based in Vienna — on-site fast across the DMV:",
         "links": [
           {
             "label": "Water Damage Restoration in Vienna",
@@ -766,7 +764,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What areas do you serve?",
-            "answer": "We’re based in Vienna, VA and serve Northern Virginia, Washington DC, Maryland, and the West Virginia Panhandle — 40+ cities across the DMV."
+            "answer": "We’re based in Vienna, VA and serve Northern Virginia, Washington DC and Maryland."
           },
           {
             "question": "Do you help with insurance claims?",
@@ -943,7 +941,7 @@ export const fallbackPages: Page[] = [
         "background": "paper",
         "kicker": "Where We Work",
         "heading": "On-site fast across the DMV.",
-        "intro": "Based in Vienna, VA — serving 40+ cities across Northern Virginia, DC, Maryland & the WV Panhandle.",
+        "intro": "Based in Vienna, VA — serving Northern Virginia, DC & Maryland.",
         "query": "Vienna, VA",
         "zoom": 10,
         "title": "Water Damage Pro service area map — Vienna, VA and the DMV",
@@ -964,7 +962,7 @@ export const fallbackPages: Page[] = [
           },
           {
             "question": "What areas do you serve?",
-            "answer": "We’re based in Vienna, VA and serve Northern Virginia, Washington DC, Maryland, and the West Virginia Panhandle — 40+ cities across the DMV."
+            "answer": "We’re based in Vienna, VA and serve Northern Virginia, Washington DC and Maryland."
           },
           {
             "question": "Do you bill my insurance?",
@@ -1021,7 +1019,7 @@ export const fallbackPages: Page[] = [
           }
         ],
         "heading": "Water Damage Restoration *in the DMV*",
-        "sub": "24/7 emergency water extraction, drying, and full restoration across Northern Virginia, DC, Maryland & the WV Panhandle. IICRC certified, insured, and we bill your insurance directly.",
+        "sub": "24/7 emergency water extraction, drying, and full restoration across Northern Virginia, DC & Maryland. IICRC certified, insured, and we bill your insurance directly.",
         "buttons": [
           {
             "label": "Call (571) 210-2498",
@@ -1332,7 +1330,7 @@ export const fallbackPages: Page[] = [
         "_type": "cities",
         "kicker": "Water Damage Restoration Near You",
         "heading": "Serving your city across the DMV.",
-        "intro": "Local crews, fast response in 40+ cities — find yours:",
+        "intro": "Local crews across the DMV — find yours:",
         "links": [
           {
             "label": "Water Damage Restoration in Arlington",
@@ -1499,7 +1497,7 @@ export const fallbackPages: Page[] = [
           }
         ],
         "heading": "Emergency Water Extraction *& Removal*",
-        "sub": "Standing water removed fast, 24/7, across Northern Virginia, DC, Maryland & the WV Panhandle. Truck-mounted extraction and submersible pumps — and we bill your insurance directly.",
+        "sub": "Standing water removed fast, 24/7, across Northern Virginia, DC & Maryland. Truck-mounted extraction and submersible pumps — and we bill your insurance directly.",
         "buttons": [
           {
             "label": "Call (571) 210-2498",
@@ -1930,8 +1928,8 @@ export const fallbackPages: Page[] = [
       }
     ],
     "seo": {
-      "title": "Emergency Water Extraction & Removal in VA, DC, MD & WV",
-      "description": "Emergency water extraction & removal in Northern VA, DC, MD & WV. Fast 24/7 response to flooding & standing water. IICRC-certified. (571) 210-2498."
+      "title": "Emergency Water Extraction & Removal in VA, DC & MD",
+      "description": "Emergency water extraction & removal in Northern VA, DC & MD. Fast 24/7 response to flooding & standing water. IICRC-certified. (571) 210-2498."
     }
   },
   {
@@ -1977,7 +1975,7 @@ export const fallbackPages: Page[] = [
           }
         ],
         "heading": "Fire & Smoke Damage *Restoration*",
-        "sub": "Complete fire, smoke, and soot restoration across Northern Virginia, DC, Maryland & the WV Panhandle — from emergency board-up to full rebuild. We bill your insurance directly.",
+        "sub": "Complete fire, smoke, and soot restoration across Northern Virginia, DC & Maryland — from emergency board-up to full rebuild. We bill your insurance directly.",
         "buttons": [
           {
             "label": "Call (571) 210-2498",
@@ -2408,7 +2406,7 @@ export const fallbackPages: Page[] = [
       }
     ],
     "seo": {
-      "title": "Fire & Smoke Damage Restoration in VA, DC, MD & WV",
+      "title": "Fire & Smoke Damage Restoration in VA, DC & MD",
       "description": "Fire & smoke damage restoration across the DMV. We clean soot, remove odor & rebuild fast. 24/7 IICRC-certified crews, we bill insurance. (571) 210-2498."
     }
   },
@@ -2455,7 +2453,7 @@ export const fallbackPages: Page[] = [
           }
         ],
         "heading": "Storm & Fallen Tree *Damage Restoration*",
-        "sub": "Emergency storm response across Northern Virginia, DC, Maryland & the WV Panhandle — roof tarping, tree & debris removal, water cleanup, and full rebuild. We bill your insurance directly.",
+        "sub": "Emergency storm response across Northern Virginia, DC & Maryland — roof tarping, tree & debris removal, water cleanup, and full rebuild. We bill your insurance directly.",
         "buttons": [
           {
             "label": "Call (571) 210-2498",
@@ -2886,8 +2884,8 @@ export const fallbackPages: Page[] = [
       }
     ],
     "seo": {
-      "title": "Storm & Fallen Tree Damage Restoration in VA, DC, MD & WV",
-      "description": "Storm & fallen-tree damage restoration in Northern VA, DC, MD & WV. Fast tarping, water removal & repairs, 24/7. Insured & IICRC-certified. Call (571) 210-2498."
+      "title": "Storm & Fallen Tree Damage Restoration in VA, DC & MD",
+      "description": "Storm & fallen-tree damage restoration in Northern VA, DC & MD. Fast tarping, water removal & repairs, 24/7. Insured & IICRC-certified. Call (571) 210-2498."
     }
   },
   {
@@ -2933,7 +2931,7 @@ export const fallbackPages: Page[] = [
           }
         ],
         "heading": "Commercial Water Damage *Restoration*",
-        "sub": "Fast, large-loss water response for offices, retail, medical, warehouses & multi-tenant buildings across Northern Virginia, DC, Maryland & the WV Panhandle. We keep your business running — and bill your insurance directly.",
+        "sub": "Fast, large-loss water response for offices, retail, medical, warehouses & multi-tenant buildings across Northern Virginia, DC & Maryland. We keep your business running — and bill your insurance directly.",
         "buttons": [
           {
             "label": "Call (571) 210-2498",
@@ -3415,7 +3413,7 @@ export const fallbackPages: Page[] = [
       }
     ],
     "seo": {
-      "title": "Commercial Water Damage Restoration in VA, DC, MD & WV",
+      "title": "Commercial Water Damage Restoration in VA, DC & MD",
       "description": "Commercial water, fire & storm restoration across Northern VA, DC & MD. Fast 24/7 IICRC-certified crews cut downtime. We bill insurance. (571) 210-2498."
     }
   },
@@ -3775,7 +3773,7 @@ export const fallbackPages: Page[] = [
       }
     ],
     "seo": {
-      "title": "24/7 Emergency Water Damage Response in VA, DC, MD & WV",
+      "title": "24/7 Emergency Water Damage Response in VA, DC & MD",
       "description": "24/7 emergency water damage response across the DMV. Burst pipe or flood? We arrive fast to stop the damage & dry your property. Call (571) 210-2498."
     }
   },
@@ -4139,7 +4137,7 @@ export const fallbackPages: Page[] = [
       }
     ],
     "seo": {
-      "title": "Water Damage Insurance Claims Help in VA, DC, MD & WV",
+      "title": "Water Damage Insurance Claims Help in VA, DC & MD",
       "description": "Water damage insurance claims made easy. We document the damage & bill your insurer directly across the DMV. IICRC-certified. Call (571) 210-2498."
     }
   },
@@ -4186,7 +4184,7 @@ export const fallbackPages: Page[] = [
           }
         ],
         "heading": "Sewage Cleanup *& Biohazard Removal*",
-        "sub": "Safe, thorough sewage backup and biohazard cleanup across Northern Virginia, DC, Maryland & the WV Panhandle — extraction, disinfection, and full restoration. We bill your insurance directly.",
+        "sub": "Safe, thorough sewage backup and biohazard cleanup across Northern Virginia, DC & Maryland — extraction, disinfection, and full restoration. We bill your insurance directly.",
         "buttons": [
           {
             "label": "Call (571) 210-2498",
@@ -4617,7 +4615,7 @@ export const fallbackPages: Page[] = [
       }
     ],
     "seo": {
-      "title": "Sewage Cleanup & Biohazard Removal in VA, DC, MD & WV",
+      "title": "Sewage Cleanup & Biohazard Removal in VA, DC & MD",
       "description": "24/7 sewage cleanup & biohazard removal across the DMV. Safe, sanitized restoration after contaminated water. IICRC-certified & insured. (571) 210-2498."
     }
   },
@@ -8832,10 +8830,6 @@ export const fallbackPages: Page[] = [
           {
             "label": "Water Damage Restoration in Fairfax",
             "href": "/fairfax/"
-          },
-          {
-            "label": "Water Damage Restoration in Winchester",
-            "href": "/winchester/"
           }
         ]
       },
@@ -11216,14 +11210,6 @@ export const fallbackPages: Page[] = [
             "href": "/silver-spring/"
           },
           {
-            "label": "Water Damage Restoration in Winchester",
-            "href": "/winchester/"
-          },
-          {
-            "label": "Water Damage Restoration in Martinsburg",
-            "href": "/martinsburg/"
-          },
-          {
             "label": "Water Damage Restoration in Leesburg",
             "href": "/leesburg/"
           }
@@ -11681,10 +11667,6 @@ export const fallbackPages: Page[] = [
         "heading": "Also serving near Winchester.",
         "intro": "Local crews across the DMV — find yours:",
         "links": [
-          {
-            "label": "Water Damage Restoration in Martinsburg",
-            "href": "/martinsburg/"
-          },
           {
             "label": "Water Damage Restoration in Leesburg",
             "href": "/leesburg/"
@@ -12176,10 +12158,6 @@ export const fallbackPages: Page[] = [
             "href": "/washington-dc/"
           },
           {
-            "label": "Water Damage Restoration in Winchester",
-            "href": "/winchester/"
-          },
-          {
             "label": "Water Damage Restoration in Vienna",
             "href": "/vienna/"
           }
@@ -12637,10 +12615,6 @@ export const fallbackPages: Page[] = [
         "heading": "Also serving near Martinsburg.",
         "intro": "Local crews across the DMV — find yours:",
         "links": [
-          {
-            "label": "Water Damage Restoration in Winchester",
-            "href": "/winchester/"
-          },
           {
             "label": "Water Damage Restoration in Leesburg",
             "href": "/leesburg/"
