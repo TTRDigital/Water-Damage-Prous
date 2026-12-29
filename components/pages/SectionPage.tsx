@@ -1,6 +1,6 @@
 import type { Page, Section } from "@/lib/types";
 import { getPageAddition, getPages, getSiteSettings } from "@/lib/content";
-import { applyAddition, hasAddition, type PageAdditionDoc } from "@/lib/page-addition";
+import { applyAddition, hasAddition } from "@/lib/page-addition";
 import { breadcrumbSchema, faqSchema, pageBreadcrumbs, pageFaqs } from "@/lib/schema";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { Sections } from "@/components/sections/Sections";
@@ -9,10 +9,10 @@ import { JsonLd } from "@/components/ui/JsonLd";
 /**
  * A page built from sections (home, about, contact, services, service areas). A published TTR OS page addition for
  * its address (lib/page-addition.ts) is applied on top of its own copy; without one the page is exactly as before.
- * `addition`: a given addition instead of Sanity's (only the preview-only demo page uses it).
+ * Only a published addition (Kia's OK and the client's yes) changes the page; a draft shows only in a signed TTR OS preview.
  */
-export async function SectionPage({ page: own, addition }: { page: Page; addition?: PageAdditionDoc | null }) {
-  const add = addition !== undefined ? addition : await getPageAddition(own.slug ? `/${own.slug}/` : "/");
+export async function SectionPage({ page: own }: { page: Page }) {
+  const add = await getPageAddition(own.slug ? `/${own.slug}/` : "/");
   const page = hasAddition(add) ? applyAddition(own, add) : own;
   const settings = await getSiteSettings();
   const faqs = pageFaqs(page);

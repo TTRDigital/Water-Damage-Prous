@@ -41,6 +41,67 @@ const hasText = (blocks?: PtBlock[] | null) => plain(blocks).length > 0;
 /** The site's short text format reads *word* as an accent and [text](url) as a link: an addition's words are shown as typed. */
 const literal = (s: string) => s.replace(/\*/g, "").replace(/\[([^\]]*)\]\(([^)]*)\)/g, "$1 ($2)");
 
+/**
+ * The Sanity query for a page's addition (lib/content.ts). Ben's guard (TTR-6091): a new H1 or first sentence is visible words, so only a published
+ * addition (Kia's OK and the client's yes) reaches the live page. Visitors read the "published" perspective (lib/sanity/fetch.ts); drafts are left out
+ * here on top of that. In a signed TTR OS preview the "drafts" perspective lays the draft over the published id, so the preview still shows it.
+ */
+export const ADDITION_QUERY = `*[_type == "pageAddition" && !(_id in path("drafts.**")) && path in $paths] | order(_updatedAt desc)[0]{ _id, path, h1, intro, firstSentence{ from, to }, leadSentence, sections[]{ _key, heading, body, bullets, "image": image$IMG, cards[]{ _key, title, text, href } } }`;
+
+/** The addresses an addition for a page may carry: "/bethesda/" and "/bethesda" (the home page is "/"). */
+export function additionPaths(path: string): string[] {
+  const p = `/${String(path ?? "").split(/[?#]/)[0].replace(/^\/+|\/+$/g, "")}/`.replace(/^\/\/$/, "/");
+  return p === "/" ? ["/"] : [p, p.slice(0, -1)];
+}
+
+/**
+ * How the opening words are compared (TTR-6090, as on Valencia #34 and Alpha #49). TTR OS reads the sentence off the live page, so it arrives as
+ * the visitor reads it; the banner's own words are the site's short format, where *word* is an accent and [text](url) a link. Both sides are compared
+ * with links read as their words, the asterisks left out, entities decoded, any run of spaces as one and curly quotes straight. Letters, words and
+ * punctuation must still match exactly.
+ */
+const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: "\u00a0", rsquo: "\u2019", lsquo: "\u2018", rdquo: "\u201D", ldquo: "\u201C", ndash: "\u2013", mdash: "\u2014", hellip: "\u2026" };
+function decodeEntity(e: string): string | null {
+  if (e[1] === "#") {
+    const n = /^&#x/i.test(e) ? parseInt(e.slice(3, -1), 16) : parseInt(e.slice(2, -1), 10);
+    return Number.isFinite(n) && n > 0 ? String.fromCodePoint(n) : null;
+  }
+  return ENTITIES[e.slice(1, -1)] ?? null;
+}
+const QUOTES: Record<string, string> = { "\u2018": "'", "\u2019": "'", "\u201A": "'", "\u2032": "'", "\u201C": '"', "\u201D": '"', "\u201E": '"', "\u2033": '"' };
+const looseChar = (ch: string) => (/\s/.test(ch) || ch === "\u00a0" ? " " : (QUOTES[ch] ?? ch));
+function looseMap(text: string, marked: boolean): { s: string; start: number[]; end: number[] } {
+  let s = "";
+  const start: number[] = [],
+    end: number[] = [];
+  const re = marked ? /\]\([^)\s]*\)|\*{1,3}|\[|&#?[a-zA-Z0-9]+;|[\s\S]/gu : /&#?[a-zA-Z0-9]+;|[\s\S]/gu;
+  for (const m of text.matchAll(re)) {
+    const raw = m[0];
+    if (marked && (/^\]\(/.test(raw) || /^\*+$/.test(raw) || raw === "[")) {
+      if (end.length) end[end.length - 1] = m.index! + raw.length;
+      continue;
+    }
+    const c = looseChar(raw.length > 1 && raw.startsWith("&") ? (decodeEntity(raw) ?? raw) : raw);
+    if (c === " " && s.endsWith(" ")) {
+      end[end.length - 1] = m.index! + raw.length;
+      continue;
+    }
+    s += c;
+    start.push(m.index!);
+    end.push(m.index! + raw.length);
+  }
+  return { s, start, end };
+}
+/** Pure: where `from` (as read off the page) is in `text` (the banner's short-format words), as offsets in `text`. Null when it isn't there. */
+export function findLoose(text: string, from: string): { at: number; end: number } | null {
+  const want = looseMap(from, false).s.trim();
+  if (!want || !text) return null;
+  const m = looseMap(text, true);
+  const i = m.s.indexOf(want);
+  if (i < 0) return null;
+  return { at: m.start[i], end: m.end[i + want.length - 1] };
+}
+
 export function additionSections(docs?: AdditionSectionDoc[] | null): AdditionSection[] {
   return (docs ?? []).flatMap((d, i) => {
     const heading = d?.heading?.trim();
@@ -55,7 +116,8 @@ export function additionSections(docs?: AdditionSectionDoc[] | null): AdditionSe
 
 /** True when the addition has anything to show. An addition with nothing in it changes nothing. */
 export function hasAddition(doc: PageAdditionDoc | null | undefined): doc is PageAdditionDoc {
-  if (!doc) return false;
+  // A draft document never reaches the page by itself (Ben's guard, TTR-6091): only the published one, or the preview's overlay on its published id.
+  if (!doc || String(doc._id ?? "").startsWith("drafts.")) return false;
   const from = doc.firstSentence?.from?.trim();
   const to = doc.firstSentence?.to?.trim();
   return Boolean(doc.h1?.trim() || hasText(doc.intro) || doc.leadSentence?.trim() || (from && to) || additionSections(doc.sections).length);
@@ -84,7 +146,8 @@ export function applyAddition(page: Page, add: PageAdditionDoc): Page {
     let words: string = (s as Record<string, unknown>)[key] as string;
     if (intro) words = literal(intro);
     else {
-      if (from && to && words?.includes(from)) words = words.replace(from, literal(to));
+      const hit = from && to && words ? findLoose(words, from) : null;
+      if (hit) words = words.slice(0, hit.at) + literal(to!) + words.slice(hit.end);
       if (lead) words = words ? `${literal(lead)} ${words}` : literal(lead);
     }
     return { ...s, ...(h1 ? { heading: literal(h1) } : {}), [key]: words } as Section;

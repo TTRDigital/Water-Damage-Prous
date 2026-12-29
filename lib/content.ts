@@ -9,7 +9,7 @@ import { fallbackSettings } from "@/lib/data/site";
 import { fallbackPages } from "@/lib/data/pages";
 import { fallbackCategories, fallbackPosts, fallbackTextPages } from "@/lib/data/posts";
 import type { Category, ContentPage, Img, Page, Post, Section, SiteSettings, TextPage } from "@/lib/types";
-import type { PageAdditionDoc } from "@/lib/page-addition";
+import { ADDITION_QUERY, additionPaths, type PageAdditionDoc } from "@/lib/page-addition";
 
 /* ==========================================================================
    Content layer
@@ -139,11 +139,7 @@ export const getPages = cache(async (): Promise<Page[]> => {
  * signed TTR OS preview (lib/sanity/fetch.ts reads drafts only in draft mode).
  */
 export const getPageAddition = cache(async (path: string): Promise<PageAdditionDoc | null> => {
-  return sanityFetch<PageAdditionDoc | null>(
-    `*[_type == "pageAddition" && path == $path] | order(_updatedAt desc)[0]{ _id, path, h1, intro, firstSentence{ from, to }, leadSentence, sections[]{ _key, heading, body, bullets, "image": image${IMG}, cards[]{ _key, title, text, href } } }`,
-    { path },
-    ["pageAddition"],
-  );
+  return sanityFetch<PageAdditionDoc | null>(ADDITION_QUERY.replace("$IMG", IMG), { paths: additionPaths(path) }, ["pageAddition"]);
 });
 
 export async function getPage(slug: string): Promise<Page | undefined> {
