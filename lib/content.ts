@@ -114,7 +114,11 @@ export const getSiteSettings = cache(async (): Promise<SiteSettings> => {
     {},
     ["siteSettings"],
   );
-  return withFinalHrefs(merge(fallbackSettings, localize(cms, fallbackSettings)));
+  const s = merge(fallbackSettings, localize(cms, fallbackSettings));
+  // The CMS logo has no alt text (the query turns a missing alt into ""), which would override the fallback's. An empty alt counts as missing in
+  // TTR OS's alt text check on every page (TTR-5679), so a blank one keeps the fallback's.
+  if (s.logo && !s.logo.alt) s.logo = { ...s.logo, alt: fallbackSettings.logo.alt };
+  return withFinalHrefs(s);
 });
 
 /* ---------- Section pages (home, about, contact, services, service areas) ---------- */

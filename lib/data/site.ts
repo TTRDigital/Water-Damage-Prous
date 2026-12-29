@@ -15,8 +15,8 @@ export const fallbackSettings: SiteSettings = {
   latitude: 38.9012,
   longitude: -77.2653,
   hoursText: "Open 24/7 · 365 days",
-  // The header and footer logo had empty alt text (the link has an aria-label / the name follows).
-  logo: { src: "/images/uploads/2026/07/logo-icon.png", alt: "", width: 123, height: 120 },
+  // The header and footer logo icon: TTR OS's alt text check counts an empty alt as missing on every page (TTR-5679), so it says what it is, like logoFull.
+  logo: { src: "/images/uploads/2026/07/logo-icon.png", alt: "Water Damage Pro logo", width: 123, height: 120 },
   logoFull: { src: "/images/uploads/2025/04/Asset-13-1-removebg-preview.png", alt: "Water Damage Pro logo", width: 195, height: 222 },
   menu: [
     { label: "Services", href: "/#services" },
