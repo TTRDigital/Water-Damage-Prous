@@ -91,7 +91,7 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
     const faqs = postFaqs(post.body);
     const id = post.wpId ? `post-${post.wpId} ` : "";
     return (
-      <LegacyShell bodyClass={`wp-singular post-template-default single single-post${post.wpId ? ` postid-${post.wpId}` : ""} single-format-standard`}>
+      <LegacyShell path={`/${post.slug}/`} bodyClass={`wp-singular post-template-default single single-post${post.wpId ? ` postid-${post.wpId}` : ""} single-format-standard`}>
         <JsonLd
           data={breadcrumbSchema([
             { name: "Home", path: "/" },
@@ -117,7 +117,7 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
 
   const { text } = r;
   return (
-    <LegacyShell bodyClass={`wp-singular page-template-default page${text.wpId ? ` page-id-${text.wpId}` : ""}`}>
+    <LegacyShell path={`/${text.slug}/`} bodyClass={`wp-singular page-template-default page${text.wpId ? ` page-id-${text.wpId}` : ""}`}>
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: text.title, path: `/${text.slug}/` }])} />
       <main id="content" className={`site-main ${text.wpId ? `post-${text.wpId} ` : ""}page type-page status-publish${text.seo.image ? " has-post-thumbnail" : ""} hentry`}>
         <div className="page-header">

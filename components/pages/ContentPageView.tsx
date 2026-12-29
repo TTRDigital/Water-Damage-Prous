@@ -177,7 +177,7 @@ export async function ContentPageView({ page, post, category }: { page: ContentP
   const faqs = faqForSchema(faq);
 
   return (
-    <SiteShell ttrDesign={TTR_DESIGN}>
+    <SiteShell path={`/${page.slug}/`} ttrDesign={TTR_DESIGN}>
       <style dangerouslySetInnerHTML={{ __html: templateCss }} />
       <JsonLd data={breadcrumbSchema(crumbs(page, category).map((c) => ({ name: c.label, path: c.href ?? `/${page.slug}/` })))} />
       {post ? <JsonLd data={articleSchema(post)} /> : null}
