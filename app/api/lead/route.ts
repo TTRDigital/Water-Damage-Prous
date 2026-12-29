@@ -1,3 +1,4 @@
+import { TEXTING_CONSENT } from "@/lib/texting";
 /*
  * Lead form handler (replaces public/api/lead.php, which cannot run on Vercel). The forms post here:
  * "quick" (name, phone, address, what happened), "message" (name, phone, email, address, message) and
@@ -81,7 +82,7 @@ export async function POST(req: Request) {
     } else {
       const f = await req.formData();
       for (const [k, v] of f) if (typeof v === "string") input[k] = v;
-      input.consent = input.consent === "yes";
+      input.sms_consent = input.sms_consent === "yes";
       input.form = "comment" in input ? "comment" : "message" in input || "email" in input ? "message" : "quick";
       if (input.form === "comment") {
         // The "Leave a Reply" form keeps WordPress's field names.
@@ -116,7 +117,6 @@ export async function POST(req: Request) {
     if (lead.name.length < 2) errors.name = "Please enter your full name.";
     if (!/^[0-9()#&+*\-=. ]+$/.test(lead.phone) || lead.phone.replace(/\D/g, "").length < 10) errors.phone = "Please enter a phone number with area code.";
     if (lead.email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email)) errors.email = "Please enter a valid email address.";
-    if (input.consent !== true) errors.consent = "Please agree so we can contact you.";
   }
   if (Object.keys(errors).length) return reply(422, { ok: false, error: "Please check the form.", fields: errors }, comment);
 
@@ -127,6 +127,11 @@ export async function POST(req: Request) {
   const tooFast = elapsed !== null && elapsed < MIN_FILL_MS;
   if (trapFilled && tooFast) return reply(200, { ok: true }, comment);
   const spamCheck = trapFilled ? "suspect: hidden field filled" : tooFast ? `suspect: sent in ${elapsed} ms` : "ok";
+
+  // The optional texting box: only a tick on that very box is a yes, and the yes carries the words that were agreed to.
+  // The blog's comment form has no phone field and no box, so a comment says nothing about texts.
+  const texts = input.sms_consent === true;
+  const texting: [string, string][] = comment ? [] : [["sms_consent", texts ? "yes" : "no"], ["sms_consent_text", texts ? TEXTING_CONSENT : ""]];
 
   const referer = req.headers.get("referer") || "";
   const pick = (k: string) => text(input, k, 1000);
@@ -143,7 +148,7 @@ export async function POST(req: Request) {
       u: text(input, "landing_page", 1000) || text(input, "page_url", 1000),
     });
     const keep: [string, string][] = [["name", lead.name], ["phone", lead.phone], ["email", lead.email], ["address", lead.address], ["message", lead.details],
-      ["form", comment ? "Blog comment" : KINDS[form]], ["spam_check", spamCheck === "ok" ? "" : spamCheck],
+      ["form", comment ? "Blog comment" : KINDS[form]], ["spam_check", spamCheck === "ok" ? "" : spamCheck], ...texting,
       ...(["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid"] as const).map((k): [string, string] => [k, pick(k)])];
     for (const [k, v] of keep) if (v) os.set(`f_${k}`, v);
     sends.push(

@@ -1,7 +1,8 @@
 import type { SiteSettings } from "@/lib/types";
+import { TEXTING_PRIVACY, textingTerms } from "@/lib/texting";
 
 /*
- * The footer's Privacy and Accessibility pages (DRAFTS for Kia's review, Dec 2026). They say only what the
+ * The footer's Privacy, Terms and Accessibility pages (DRAFTS for Kia's review, Dec 2026). They say only what the
  * site actually does: what the forms collect and where it goes, the analytics and embedded services on the
  * site, and the accessibility work in the code. Kept out of search (noIndex) and the sitemap until approved:
  * once approved, set `draft: false` and they are indexed and listed (app/sitemap.ts).
@@ -9,6 +10,7 @@ import type { SiteSettings } from "@/lib/types";
  * Contact details come from Site settings, so they match the rest of the site.
  */
 
+/** `p` may hold links written as [text](/page/) (components/ui/Rich.tsx). */
 export type LegalBlock = { h2: string } | { p: string } | { ul: string[] };
 
 export type LegalPage = {
@@ -52,9 +54,11 @@ export const legalPages: LegalPage[] = [
       },
       { h2: "How we use it" },
       {
-        p: `We use what you send us to answer your request and to arrange and carry out the work you ask for. When you tick the box on a request form, you agree that ${s.name} may contact you by phone, text or email about your request. Message and data rates may apply. Reply STOP to a text to stop texts.`,
+        p: `We use what you send us to answer your request and to arrange and carry out the work you ask for. We may call or email you about it.`,
       },
       { p: "Form messages are delivered to the customer records system our website provider runs for us, where our team reads and answers them." },
+      { h2: "Text messages (SMS)" },
+      { p: TEXTING_PRIVACY },
       { h2: "Analytics and cookies" },
       {
         p: "We use Google Analytics to count visits and see which pages people use. It uses cookies, and it loads only after you scroll, tap or press a key, or after a few seconds on the page. You can turn it off in your browser with Google's opt-out add-on (tools.google.com/dlpage/gaoptout) or by blocking cookies.",
@@ -71,6 +75,25 @@ export const legalPages: LegalPage[] = [
       { p: `To ask what information we have about you, or to have it corrected or deleted, call ${s.phone}.` },
       { h2: "Changes to this page" },
       { p: "If we change what we collect or how we use it, we will update this page and the date at the top." },
+    ],
+  },
+  {
+    slug: "terms",
+    title: "Terms",
+    kicker: "Texts and forms",
+    updated: "December 2026",
+    draft: true,
+    seo: {
+      title: "Terms - Water Damage Pro",
+      description: "The terms for text messages from Water Damage Pro and for the forms on waterdamageprous.com.",
+    },
+    body: (s) => [
+      { h2: "Text messages" },
+      { p: textingTerms(s.phone) },
+      { h2: "Our forms" },
+      { p: `When you send a form on waterdamageprous.com, you ask ${s.name} to contact you about your request. It does not commit you to hire us.` },
+      { h2: "Contact us" },
+      { p: `${s.name}, ${address(s)}. Phone ${s.phone}.` },
     ],
   },
   {
