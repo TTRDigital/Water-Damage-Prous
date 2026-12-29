@@ -1,4 +1,4 @@
-import type { AdditionSection, Img, Page, PtBlock, Section } from "@/lib/types";
+import type { AdditionSection, Img, Page, PtBlock, PtSpan, Section } from "@/lib/types";
 
 /*
  * A TTR OS page addition (TTR-4331; the same contract as Alpha, Ideal, Beverly and Diamond): an approved change to
@@ -156,4 +156,75 @@ export function applyAddition(page: Page, add: PageAdditionDoc): Page {
   if (!extra.length) return { ...page, sections };
   const at = closingStart(sections);
   return { ...page, sections: [...sections.slice(0, at), ...extra, ...sections.slice(at)] };
+}
+
+/* ---------- blog posts and text pages (TTR-6092) ---------- */
+
+/**
+ * Pure: the words from `at` to `end` (offsets in the paragraph's joined text) become `to`. Inside one span: changed in place, keeping
+ * its marks. Across spans: the text before and after keeps its marks and the new words go between them as plain text.
+ */
+export function spliceSpans(kids: PtSpan[], at: number, end: number, to: string): PtSpan[] {
+  const starts: number[] = [];
+  kids.reduce((n, c) => (starts.push(n), n + (c.text ?? "").length), 0);
+  const si = starts.findIndex((st, k) => at >= st && at < st + (kids[k].text ?? "").length);
+  const ei = starts.findIndex((st, k) => end > st && end <= st + (kids[k].text ?? "").length);
+  if (si < 0 || ei < 0) return kids;
+  const t = (k: number) => kids[k].text ?? "";
+  if (si === ei) return kids.map((c, k) => (k === si ? { ...c, text: t(k).slice(0, at - starts[k]) + to + t(k).slice(end - starts[k]) } : c));
+  const before = t(si).slice(0, at - starts[si]), after = t(ei).slice(end - starts[ei]);
+  const out: PtSpan[] = [...kids.slice(0, si)];
+  if (before) out.push({ ...kids[si], text: before });
+  out.push({ _type: "span", _key: `${kids[si]._key || "s"}-add`, text: to, marks: [] });
+  if (after) out.push({ ...kids[ei], text: after });
+  return [...out, ...kids.slice(ei + 1)];
+}
+
+const blockText = (b: PtBlock) => (b.children ?? []).map((c) => c.text ?? "").join("");
+const isOpening = (b: PtBlock) => b && b._type === "block" && b.style === "normal" && !b.listItem && blockText(b).trim() !== "";
+const textBlock = (key: string, text: string, o: { style?: PtBlock["style"]; listItem?: "bullet" } = {}): PtBlock => ({
+  _type: "block", _key: key, style: o.style ?? "normal", ...(o.listItem ? { listItem: o.listItem, level: 1 } : {}), markDefs: [],
+  children: [{ _type: "span", _key: `${key}s`, text, marks: [] }],
+});
+/** A closing call to action: the post's last h2 with a few short lines after it that ask the reader to call. Added sections go before it. */
+const CLOSING_CALL = /\b(call|contact|schedule|book|free (estimate|inspection)|get help|reach us)\b/i;
+
+/**
+ * A blog post or text page with its addition (the same contract as the section pages): the H1 is its title, the opening words its first
+ * paragraph (one sentence changed, matched as the visitor reads it, or a new sentence in front), new opening words replace the text before
+ * the first h2, and the added sections join the text before a closing call to action (else at the end). Its own copy is never edited in place.
+ */
+export function applyAdditionToBody<T extends { title: string; body: PtBlock[] }>(page: T, add: PageAdditionDoc | null | undefined): T {
+  if (!hasAddition(add)) return page;
+  const h1 = add.h1?.trim();
+  let body = [...(page.body ?? [])];
+  const intro = (add.intro ?? []).filter((b) => b && b._type === "block");
+  if (hasText(intro)) {
+    const firstH2 = body.findIndex((b) => b?.style === "h2");
+    body = [...intro, ...(firstH2 < 0 ? [] : body.slice(firstH2))];
+  } else {
+    const at = body.findIndex(isOpening);
+    if (at >= 0) {
+      const from = add.firstSentence?.from?.trim(), to = add.firstSentence?.to?.trim(), lead = add.leadSentence?.trim();
+      let b = body[at];
+      const hit = from && to ? findLoose(blockText(b), from) : null;
+      if (hit) b = { ...b, children: spliceSpans(b.children, hit.at, hit.end, literal(to!)) };
+      if (lead) b = { ...b, children: [{ _type: "span", _key: "add-lead", text: `${literal(lead)} `, marks: [] }, ...b.children] };
+      body[at] = b;
+    }
+  }
+  const extra = additionSections(add.sections).flatMap((s, i): PtBlock[] => [
+    textBlock(`add${i}h`, s.heading, { style: "h2" }),
+    ...s.body,
+    ...s.bullets.map((x, j) => textBlock(`add${i}b${j}`, x, { listItem: "bullet" })),
+    ...s.cards.flatMap((c, j) => [textBlock(`add${i}c${j}`, c.title, { style: "h3" }), ...(c.text ? [textBlock(`add${i}c${j}t`, c.text)] : [])]),
+  ]);
+  if (extra.length) {
+    const lastH2 = body.map((b) => b?.style ?? "").lastIndexOf("h2");
+    const tail = lastH2 >= 0 ? body.slice(lastH2 + 1) : [];
+    const closing = lastH2 > 0 && tail.length <= 3 && !tail.some((b) => b?.listItem) && CLOSING_CALL.test(tail.map(blockText).join(" "));
+    const at = closing ? lastH2 : body.length;
+    body = [...body.slice(0, at), ...extra, ...body.slice(at)];
+  }
+  return { ...page, title: h1 ? literal(h1) : page.title, body };
 }

@@ -4,7 +4,7 @@ import { test } from "node:test";
 import { readFileSync } from "node:fs";
 import { ADDITION_QUERY, additionPaths, additionSections, applyAddition, findLoose, hasAddition, type PageAdditionDoc } from "../lib/page-addition.ts";
 import { fallbackPages } from "../lib/data/pages.ts";
-import type { Page, PageHeroSection, HomeHeroSection } from "../lib/types.ts";
+import type { Page, PageHeroSection, HomeHeroSection, PtBlock } from "../lib/types.ts";
 
 const p = (text: string) => [{ _type: "block" as const, _key: text.slice(0, 5), style: "normal" as const, markDefs: [], children: [{ _type: "span" as const, _key: "s", text, marks: [] }] }];
 const page = (slug: string) => structuredClone(fallbackPages.find((x) => x.slug === slug)) as Page;
@@ -106,4 +106,38 @@ test("TTR-6090: the sentence read off the live page matches the banner's short f
   const first = sub.replace(/\*/g, "").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").split(/(?<=\.)\s/)[0];
   const out = hero(applyAddition(base, { _id: "a", firstSentence: { from: first.replace(/ /g, "\u00a0"), to: "Swapped." } })).sub;
   assert.ok(out.startsWith("Swapped."), out);
+});
+
+// TTR-6092: blog posts and text pages read the page addition too (the 21:47 row: /what-to-do-when-your-basement-floods/ showed no first sentence).
+test("a post's addition: the H1 is its title, one opening sentence changes, sections go before its closing call", async () => {
+  const { applyAdditionToBody } = await import("../lib/page-addition.ts");
+  const span = (_key: string, text: string, marks: string[] = []) => ({ _type: "span" as const, _key, text, marks });
+  const blk = (_key: string, style: "normal" | "h2", children: ReturnType<typeof span>[]) => ({ _type: "block" as const, _key, style, markDefs: [], children });
+  const post: { title: string; body: PtBlock[] } = {
+    title: "What To Do When Your Basement Floods",
+    body: [
+      blk("b0", "normal", [span("s0", "A flooded basement is stressful. "), span("s1", "Act fast", ["strong"]), span("s2", " to limit the damage.")]),
+      blk("b1", "h2", [span("s3", "Shut off the power")]),
+      blk("b2", "normal", [span("s4", "Stay out of standing water.")]),
+      blk("b3", "h2", [span("s5", "Need help now?")]),
+      blk("b4", "normal", [span("s6", "Call us any time for a free estimate.")]),
+    ],
+  };
+  const out = applyAdditionToBody(post, { _id: "pageAddition-x", h1: "Basement Flooding: What To Do First",
+    firstSentence: { from: "A flooded basement is stressful.", to: "A flooded basement in Northern Virginia needs fast, careful work." },
+    sections: [{ heading: "Who to call for basement water damage", body: p("A restoration crew dries the walls and floor."), bullets: ["Same-day visits"] }] });
+  assert.equal(out.title, "Basement Flooding: What To Do First");
+  assert.equal(out.body[0].children.map((c) => c.text).join(""), "A flooded basement in Northern Virginia needs fast, careful work. Act fast to limit the damage.");
+  assert.deepEqual(out.body[0].children.find((c) => c.text === "Act fast")?.marks, ["strong"], "the bold words keep their mark");
+  const heads = out.body.filter((b) => b.style === "h2").map((b) => b.children[0].text);
+  assert.deepEqual(heads, ["Shut off the power", "Who to call for basement water damage", "Need help now?"], "the section goes before the closing call");
+  assert.ok(out.body.some((b) => b.listItem === "bullet" && b.children[0].text === "Same-day visits"));
+  assert.equal(post.body[0].children[0].text, "A flooded basement is stressful. ", "the post's own copy is not edited in place");
+  // A sentence that isn't there changes nothing; a draft document never reaches the page.
+  assert.deepEqual(applyAdditionToBody(post, { _id: "a", firstSentence: { from: "Not on the page.", to: "New." } }).body, post.body);
+  assert.equal(applyAdditionToBody(post, { _id: "drafts.a", h1: "Draft only" }).title, post.title);
+  // A new sentence in front of the opening words; a text page with no h2 gets its sections at the end.
+  const text = applyAdditionToBody({ title: "Alexandria", body: p("We serve Alexandria.") }, { _id: "b", leadSentence: "Water damage help in Alexandria, VA.", sections: [{ heading: "Our crew", body: p("Local and licensed.") }] });
+  assert.equal(text.body[0].children.map((c) => c.text).join(""), "Water damage help in Alexandria, VA. We serve Alexandria.");
+  assert.equal(text.body.at(-2)?.children[0].text, "Our crew");
 });
