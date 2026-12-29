@@ -354,7 +354,8 @@ export function SiteScripts() {
      *  - head: a section head's hairline draws, the heading wipes up, the intro follows;
      *  - photo: a photo fades in while it settles from a slight zoom (never clipped: that would hold back its download);
      *  - stage: decoration only (icons draw, timeline circles fill, lines grow) in a group that may hold links;
-     *  - count: a number counts up to its own value, then the original text is put back.
+     *  - count: a whole number counts up to its own value, then the original text is put back. A rating (5.0) never
+     *    counts: on the way it would show a rating the business doesn't have.
      */
     if (!reduce && "IntersectionObserver" in window) {
       const actionable = (el: Element) =>
@@ -372,15 +373,16 @@ export function SiteScripts() {
         if (!node) return;
         const text = node.data;
         const m = text.match(/^(\D*?)(\d[\d,]*(?:\.\d+)?)([\s\S]*)$/);
-        if (!m || m[3].startsWith("/") || m[1].endsWith("/")) return;
+        if (!m || m[2].includes(".") || m[3].startsWith("/") || m[1].endsWith("/")) return;
         const target = parseFloat(m[2].replace(/,/g, ""));
         if (!(target > 0) || (target >= 1900 && !m[2].includes(","))) return;
-        const decimals = (m[2].split(".")[1] ?? "").length;
-        const fmt = (v: number) => m[1] + (m[2].includes(",") ? Math.round(v).toLocaleString("en-US") : v.toFixed(decimals)) + m[3];
+        const fmt = (v: number) => m[1] + (m[2].includes(",") ? Math.round(v).toLocaleString("en-US") : Math.round(v)) + m[3];
         el.style.minWidth = `${el.getBoundingClientRect().width}px`;
-        const t0 = performance.now();
+        // Timed from its own first frame: a busy page's frames can carry a time before "now", and the number would start below zero.
+        let t0 = 0;
         const n = node;
         const step = (now: number) => {
+          t0 ||= now;
           const p = Math.min(1, (now - t0) / 1700);
           n.data = p < 1 ? fmt(target * (1 - Math.pow(1 - p, 3))) : text;
           if (p < 1) requestAnimationFrame(step);
@@ -449,7 +451,7 @@ export function SiteScripts() {
           ".wdp-section-head, .wdp-split__img, .wdp-capacity__media, .wdp-insurance__media, .wdp-flow__stage",
         );
         pick(".wdp-benefits__grid, .wdp-causes, .wdp-cmethods, .wdp-steps, .wdp-insurance__steps", ["wdp-stage"], false, "", true);
-        scope.querySelectorAll<HTMLElement>(".wdp-proof__num, .wdp-abstat b, .wdp-cstat b, .wdp-reviews__big").forEach((el) => {
+        scope.querySelectorAll<HTMLElement>(".wdp-proof__num, .wdp-abstat b, .wdp-cstat b").forEach((el) => {
           if (within(el) && el.getBoundingClientRect().top > fold * 0.95) jobs.push({ el, count: true });
         });
         for (const j of jobs) {
