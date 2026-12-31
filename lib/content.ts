@@ -8,6 +8,7 @@ import { servedOnly } from "@/lib/service-area";
 import { fallbackSettings } from "@/lib/data/site";
 import { fallbackPages } from "@/lib/data/pages";
 import { fallbackCategories, fallbackPosts, fallbackTextPages } from "@/lib/data/posts";
+import { applySwaps, swapsFromCms, NO_SWAPS, type Swaps } from "@/lib/photo-swaps";
 import type { Category, ContentPage, Img, Page, Post, Section, SiteSettings, TextPage } from "@/lib/types";
 import { ADDITION_QUERY, additionPaths, type PageAdditionDoc } from "@/lib/page-addition";
 
@@ -233,3 +234,15 @@ export const getContentPages = cache(async (): Promise<ContentPage[]> => {
     });
   return fillMissingAlt(withFinalHrefs(pages));
 });
+
+/* ---------- Photo and word swaps (TTR-6226) ---------- */
+
+/** A built-in page's photo and word swaps (lib/photo-swaps.ts), published only. None when Sanity has none or can't be reached: the page shows as it is. */
+export const getSwaps = cache(async (path: string): Promise<Swaps> => {
+  const raw = await sanityFetch<Record<string, unknown>>(`*[_type == "photoSwaps" && path == $path && !(_id in path("drafts.**"))][0]{"swaps": swaps[]{_key, from, "image": image${IMG}}, textSwaps}`, { path }, ["photoSwaps"]);
+  return raw ? swapsFromCms(raw, (v) => (typeof v.src === "string" && v.src && Number(v.width) && Number(v.height) ? { src: v.src, alt: typeof v.alt === "string" ? v.alt : "", width: Number(v.width), height: Number(v.height) } : null)) : NO_SWAPS;
+});
+/** The page's shown content with its swaps applied. Never used for metadata or JSON-LD, which keep the built-in copy. */
+export async function swapped<T>(path: string, value: T): Promise<T> {
+  return applySwaps(value, await getSwaps(path));
+}

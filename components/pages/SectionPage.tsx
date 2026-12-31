@@ -1,5 +1,5 @@
 import type { Page, Section } from "@/lib/types";
-import { getPageAddition, getPages, getSiteSettings } from "@/lib/content";
+import { getPageAddition, getPages, getSiteSettings, swapped } from "@/lib/content";
 import { applyAddition, hasAddition } from "@/lib/page-addition";
 import { breadcrumbSchema, faqSchema, pageBreadcrumbs, pageFaqs } from "@/lib/schema";
 import { SiteShell } from "@/components/layout/SiteShell";
@@ -17,7 +17,9 @@ export async function SectionPage({ page: own }: { page: Page }) {
   const settings = await getSiteSettings();
   const faqs = pageFaqs(page);
   const crumbs = pageBreadcrumbs(page);
-  const sections = await withReviews(page);
+  // The client's photo and word swaps from Edit your website (lib/photo-swaps.ts, TTR-6226), on what the page shows only, after its FAQ and breadcrumb
+  // JSON-LD are read from its own copy. None until the client swaps one.
+  const sections = await swapped(page.slug ? `/${page.slug}/` : "/", await withReviews(page));
   return (
     <SiteShell path={page.slug ? `/${page.slug}/` : "/"} onHome={page.slug === ""} footerLinkLabels={page.footerLinkLabels}>
       {crumbs ? <JsonLd data={breadcrumbSchema(crumbs)} /> : null}

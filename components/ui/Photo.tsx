@@ -2,6 +2,7 @@
 import Image from "next/image";
 import { preload } from "react-dom";
 import type { Img } from "@/lib/types";
+import { ttrAttr } from "@/lib/photo-swaps";
 
 /**
  * A content photo. Built-in photos print the old site's markup exactly (a WebP <source> and the
@@ -37,6 +38,7 @@ export function Photo({ img, sizes, hero = false, className }: { img: Img; sizes
         src={img.src}
         srcSet={p.srcset}
         width={img.width}
+        {...ttrAttr(img)}
       />
     );
     if (!p.webp) return el;
@@ -63,6 +65,7 @@ export function Photo({ img, sizes, hero = false, className }: { img: Img; sizes
       loading={hero ? undefined : "lazy"}
       fetchPriority={hero ? "high" : undefined}
       decoding="async"
+      {...ttrAttr(img)}
     />
   );
 }
