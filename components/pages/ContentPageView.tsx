@@ -26,8 +26,8 @@ export { postAsPage } from "@/components/pages/v2/shared";
  *   > the footer with its call band.
  *
  * Everything shown comes from the site's pages (read through getPages(), so a Sanity edit shows here too)
- * or the page's own text; a missing part is left out, never made up. No rating claims on these pages
- * (the "5.0 Google" badges and the form's stars are left out), as in PR 16.
+ * or the page's own text; a missing part is left out, never made up. The "5.0 Google" badges and the form's stars
+ * stay out, as in PR 16; the real Google reviews band of the home page is shown before the cities (TTR-6238, TTR-5413).
  * Used by new pages (contentPage), posts TTR OS makes, and the old site's posts once TTR OS sets
  * ttrDesign "v2" on them (an approved update, so the page switches only when it is published).
  */
@@ -140,6 +140,7 @@ export async function ContentPageView({ page, post, category }: { page: ContentP
   const cities = find(pages, SOURCE, "cities");
   const help = find(pages, SOURCE, "help");
   const services = find(pages, "", "services");
+  const reviews = find(pages, "", "reviews");
 
   const { answer, intro, parts, faq } = splitBody(page.body);
   const photos = photosFor(page.title);
@@ -200,6 +201,7 @@ export async function ContentPageView({ page, post, category }: { page: ContentP
       {insuranceBand && insuranceAt === rest.length ? one(insuranceBand, 3) : null}
 
       {services ? one({ ...services, anchor: undefined, background: "paper" }, 4) : null}
+      {reviews ? one({ ...reviews, anchor: undefined }, 5) : null}
       {cities ? one(cities, 6) : null}
       {faq ? <FaqBand faq={faq} id="cfaq-h" /> : null}
       {help ? <div className="wdp-cpage-form">{one(help, 8)}</div> : null}
