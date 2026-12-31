@@ -17,12 +17,13 @@ import { AttributionCapture } from "@/components/forms/AttributionCapture";
  * labels differently (see Page.footerLinkLabels).
  */
 /** ttrDesign: set only by the TTR OS content page template (data-ttr-design on <main>, read by TTR OS's design check). */
-export async function SiteShell({ children, onHome = false, footerLinkLabels, ttrDesign }: { children: ReactNode; onHome?: boolean; footerLinkLabels?: Link[]; ttrDesign?: string }) {
+/** path: the page's address, for its structured data from seo/overrides.json (components/ui/JsonLd.tsx). */
+export async function SiteShell({ children, path, onHome = false, footerLinkLabels, ttrDesign }: { children: ReactNode; path?: string; onHome?: boolean; footerLinkLabels?: Link[]; ttrDesign?: string }) {
   const settings = await getSiteSettings();
   const nav = await getNav(settings);
   return (
     <>
-      <JsonLd data={businessSchema(settings)} />
+      <JsonLd data={businessSchema(settings)} path={path} />
       <a href="#main" className="wdp-skip">
         Skip to content
       </a>

@@ -16,7 +16,7 @@ export function Footer({ settings: s, linkLabels = [] }: { settings: SiteSetting
       <div className="wdp-footer__top">
         {/* The team in front of the truck: "certified technicians dispatched fast". */}
         <div className="wdp-footer__media" aria-hidden="true">
-          <Photo img={photo("team", { sizes: "(max-width:900px) 100vw, 50vw", alt: "" })} sizes="50vw" />
+          <Photo img={photo("team", { sizes: "(max-width:900px) 100vw, 50vw" })} sizes="50vw" />
         </div>
         <div className="wdp-container wdp-footer__top-in">
           <div>
