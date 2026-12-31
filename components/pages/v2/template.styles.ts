@@ -70,6 +70,22 @@ export const templateCss = minifyCss(`
 .wdp-cpage-form .wdp-form__rating {
   display: none;
 }
+/*
+ * The form's send button and the reviews' "Write a review" button are the site's red, like the hero's call button
+ * (TTR-6238): the page's main button is one colour from top to bottom, whichever button the design check reads first.
+ */
+.wdp-cpage-form .wdp-btn--primary,
+.wdp-reviews .wdp-btn--primary {
+  background: var(--wdp-red);
+  border-color: var(--wdp-red);
+  color: #fff;
+}
+.wdp-cpage-form .wdp-btn--primary:hover,
+.wdp-reviews .wdp-btn--primary:hover {
+  background: var(--wdp-red-ink);
+  border-color: var(--wdp-red-ink);
+  color: #fff;
+}
 
 /* The text beside a photo: the service page's split block (.wdp-split), with the article's own lists and links. */
 .wdp-csplit .wdp-split__body {
