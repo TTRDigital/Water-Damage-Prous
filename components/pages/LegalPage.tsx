@@ -9,7 +9,7 @@ import { SiteShell } from "@/components/layout/SiteShell";
 export async function LegalPage({ page }: { page: LegalData }) {
   const settings = await getSiteSettings();
   return (
-    <SiteShell>
+    <SiteShell path={`/${page.slug}/`}>
       <section className="wdp-legal-hero" aria-labelledby="wdp-legal-title">
         <div className="wdp-container">
           <p className="wdp-kicker">{page.kicker}</p>
