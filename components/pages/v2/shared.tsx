@@ -1,5 +1,6 @@
 import { preload } from "react-dom";
 import { LaterPicture } from "./LaterPicture";
+import { withoutRepeatedFaq } from "@/lib/faq-once";
 import type { Category, ContentPage, InsuranceSection, Page, Post, PtBlock, ReviewsSection, Section, ServicesSection, AreaMapSection, FaqSection, HelpSection, SiteSettings } from "@/lib/types";
 
 /*
@@ -33,6 +34,7 @@ const slugify = (s: string) =>
 /**
  * The text cut before each h2: the opening (before the first h2) and one part per h2. The opening's
  * first paragraph is the short answer at the top of the page; the rest of the opening stays as text.
+ * A second copy of the FAQ in the text is left out: the FAQ shows once, as the accordion.
  */
 export function splitBody(body: PtBlock[]) {
   const opening: PtBlock[] = [];
@@ -52,7 +54,7 @@ export function splitBody(body: PtBlock[]) {
   const intro = answer ? opening.filter((_, i) => i !== firstPara) : opening;
   const faqAt = parts.findIndex((p) => faqOf(p));
   const faq = faqAt >= 0 ? faqOf(parts[faqAt]) : null;
-  return { answer, intro, parts: parts.filter((_, i) => i !== faqAt), faq };
+  return withoutRepeatedFaq({ answer, intro, parts: parts.filter((_, i) => i !== faqAt), faq });
 }
 
 const isNote = (b: PtBlock) => b.style === "blockquote" || b.style === "small";

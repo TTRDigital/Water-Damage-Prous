@@ -80,8 +80,10 @@
   border-radius: 0 !important;
 }
 /* Desktop menu: tiny tracked uppercase links with a hairline underline. */
-.wdp-legacy .elementor-35 .elementor-element.elementor-element-3dcd426a .elementskit-menu-container {
-  background: transparent !important;
+@media (min-width: 1025px) {
+  .wdp-legacy .elementor-35 .elementor-element.elementor-element-3dcd426a .elementskit-menu-container {
+    background: transparent !important;
+  }
 }
 .wdp-legacy .elementor-element-3dcd426a .elementskit-navbar-nav > li > a {
   font-family: var(--wdp-sans) !important;
@@ -172,8 +174,27 @@
   transform: translateY(-50%);
 }
 @media (max-width: 1024px) {
+  /* White, like the phone menu of the other pages (app/styles/design.css). */
   .wdp-legacy .elementor-element-3dcd426a .elementskit-menu-offcanvas-elements.elementskit-menu-container {
-    background: var(--wdp-paper) !important;
+    background: var(--wdp-card) !important;
+  }
+  /* Its top row: the logo where the header has it, and the close button. */
+  .wdp-legacy .elementor-element-3dcd426a .elementskit-nav-identity-panel {
+    display: flex !important;
+    flex: none;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px var(--wdp-gutter) !important;
+    border-bottom: 1px solid var(--wdp-line);
+  }
+  .wdp-legacy .elementor-element-3dcd426a .elementskit-nav-logo {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .wdp-legacy .elementor-element-3dcd426a .elementskit-nav-logo img {
+    display: block;
+    width: auto !important;
+    height: 52px !important;
   }
   .wdp-legacy .elementor-element-3dcd426a .elementskit-navbar-nav > li > a {
     font-family: var(--wdp-serif) !important;
@@ -194,9 +215,19 @@
     border-radius: 999px !important;
     background: transparent !important;
     color: var(--wdp-ink) !important;
+    width: 46px !important;
+    height: 46px;
+    margin: 0 !important;
+    padding: 0 !important;
   }
   .wdp-legacy .elementor-element-4441054e img {
     height: 52px !important;
+  }
+}
+/* The call bar lies over the menu: the list ends above it, so its last links can be reached. */
+@media (max-width: 900px) {
+  .wdp-legacy .elementor-element-3dcd426a .elementskit-menu-offcanvas-elements.elementskit-menu-container {
+    padding-bottom: calc(70px + env(safe-area-inset-bottom)) !important;
   }
 }
 

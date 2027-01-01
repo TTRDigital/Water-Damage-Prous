@@ -11759,13 +11759,7 @@ export const fallbackPages: Page[] = [
     "seo": {
       "title": "Water Damage Restoration in Winchester, VA - Water Damage Pro",
       "description": "Water damage restoration in Winchester, VA: 24/7 flood, fire & storm cleanup. IICRC-certified & insured, and we bill insurance. Call (571) 210-2498."
-    },
-    "footerLinkLabels": [
-      {
-        "href": "/vienna/",
-        "label": "Winchester"
-      }
-    ]
+    }
   },
   {
     "slug": "fredericksburg",
@@ -12707,12 +12701,6 @@ export const fallbackPages: Page[] = [
     "seo": {
       "title": "Water Damage Restoration in Martinsburg, WV - Water Damage Pro",
       "description": "Water damage restoration in Martinsburg, WV: 24/7 flood, fire & storm cleanup. IICRC-certified & insured, and we bill insurance. Call (571) 210-2498."
-    },
-    "footerLinkLabels": [
-      {
-        "href": "/vienna/",
-        "label": "Martinsburg"
-      }
-    ]
+    }
   }
 ];
