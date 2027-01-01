@@ -14,7 +14,7 @@ export function Header({ settings, nav, onHome }: { settings: SiteSettings; nav:
   return (
     <header className="wdp-header" id="wdpHeader">
       <div className="wdp-container wdp-container--wide wdp-header__in">
-        {/* No aria-label: the link is named by its visible text (the logo is decorative), so speech users can say what they see. */}
+        {/* No aria-label: the link is named by its visible text and the logo's alt text, so speech users can say what they see. */}
         <Link className="wdp-brand" href="/" prefetch={false}>
           {/* Low priority: React would otherwise preload this small logo at high priority, next to the hero photo. */}
           {/* eslint-disable-next-line @next/next/no-img-element -- small PNG logo, no preload */}
